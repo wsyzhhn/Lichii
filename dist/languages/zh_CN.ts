@@ -8166,6 +8166,23 @@ UUID: %2</translation>
         <source>[waiting]</source>
         <translation>[请按键]</translation>
     </message>
+
+    <message>
+        <source>Map the flex sensor</source>
+        <translation>映射柔性传感器</translation>
+    </message>
+    <message>
+        <source>The current mapped device doesn't support the ring controller</source>
+        <translation>当前映射的设备不支持 Ring-Con 控制器</translation>
+    </message>
+    <message>
+        <source>The current mapped device doesn't have a ring attached</source>
+        <translation>当前映射的设备未连接 Ring-Con</translation>
+    </message>
+    <message>
+        <source>Enable Ring-Con with Joy-Con driver</source>
+        <translation>通过 Joy-Con 驱动启用 Ring-Con</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureSystem</name>
@@ -8270,6 +8287,11 @@ UUID: %2</translation>
         <location filename="../../src/lichii/configuration/configure_tas.cpp" line="55"/>
         <source>Select TAS Load Directory...</source>
         <translation>选择 TAS 载入目录...</translation>
+    </message>
+
+    <message>
+        <source>Tool-assisted input scripts</source>
+        <translation>工具辅助输入脚本</translation>
     </message>
 </context>
 <context>
