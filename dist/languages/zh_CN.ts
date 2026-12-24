@@ -3651,6 +3651,15 @@ Would you like to delete the old save data?</source>
         <source>Lichii</source>
         <translation>Lichii</translation>
     </message>
+
+    <message>
+        <source>Reset all settings?</source>
+        <translation>重置所有设置？</translation>
+    </message>
+    <message>
+        <source>Reset all settings</source>
+        <translation>重置所有设置</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureGraphics</name>
@@ -7856,6 +7865,23 @@ Debug Message: </source>
         <location filename="../../src/lichii/install_dialog.cpp" line="52"/>
         <source>Install Files to NAND</source>
         <translation>安装文件到 NAND</translation>
+    </message>
+
+    <message>
+        <source>Install to the system</source>
+        <translation>安装到系统存储</translation>
+    </message>
+    <message>
+        <source>Copies games, updates and DLC into Lichii’s system storage (NAND).</source>
+        <translation>将游戏、更新和 DLC 复制到 Lichii 的系统存储空间（NAND）。</translation>
+    </message>
+    <message>
+        <source>Add more files…</source>
+        <translation>添加更多文件…</translation>
+    </message>
+    <message>
+        <source>%1 of %2 selected · %3</source>
+        <translation>已选择 %1 / %2 · %3</translation>
     </message>
 </context>
 <context>
@@ -13767,6 +13793,39 @@ Would you like to manually select a portable folder to use?</source>
         <source>Lichii now uses the recommended settings, in every game.</source>
         <translation>Lichii 现在在所有游戏中都使用推荐设置。</translation>
     </message>
+
+    <message>
+        <source>Recommended settings</source>
+        <translation>推荐设置</translation>
+    </message>
+    <message>
+        <source>Use recommended</source>
+        <translation>使用推荐设置</translation>
+    </message>
+    <message>
+        <source>They improve performance for most games. You can go back any time.</source>
+        <translation>这些设置能够改善大多数游戏的运行表现。你可以随时恢复原来的设置。</translation>
+    </message>
+    <message>
+        <source>Your settings already match the recommended settings. Nothing changed.</source>
+        <translation>当前设置已经符合推荐设置，无需更改。</translation>
+    </message>
+    <message>
+        <source>To go back, use Help › Restore My Previous Settings.</source>
+        <translation>如需恢复，请使用“帮助”›“恢复我之前的设置”。</translation>
+    </message>
+    <message>
+        <source>Previous settings</source>
+        <translation>之前的设置</translation>
+    </message>
+    <message>
+        <source>Your settings already match your previous settings. Nothing changed.</source>
+        <translation>当前设置已经与之前的设置一致，无需更改。</translation>
+    </message>
+    <message>
+        <source>Lichii uses your previous settings again.</source>
+        <translation>Lichii 已恢复使用之前的设置。</translation>
+    </message>
 </context>
 <context>
     <name>WhatsNewDialog</name>
@@ -13834,6 +13893,19 @@ Would you like to manually select a portable folder to use?</source>
         <location line="+1"/>
         <source>Previous</source>
         <translation>上一个</translation>
+    </message>
+
+    <message>
+        <source>Got it</source>
+        <translation>知道了</translation>
+    </message>
+    <message>
+        <source>Coming in the next release (preview)</source>
+        <translation>计划在下个版本推出（预览）</translation>
+    </message>
+    <message>
+        <source>No release highlights were bundled.</source>
+        <translation>此版本没有附带更新说明。</translation>
     </message>
 </context>
 <context>
@@ -15895,6 +15967,142 @@ Try again without the recipe? The game still runs from the NX archive, but the o
     <message>
         <source>Copied</source>
         <translation>已复制</translation>
+    </message>
+</context>
+
+<context>
+    <name>SettingsTransferDialog</name>
+    <message>
+        <source>Each game's own settings from Game settings</source>
+        <translation>来自“游戏设置”的各游戏独立设置</translation>
+    </message>
+    <message>
+        <source>Games not in the file keep their settings</source>
+        <translation>文件中未包含的游戏将保留原有设置</translation>
+    </message>
+    <message>
+        <source>Game settings for 1 game</source>
+        <translation>1 款游戏的设置</translation>
+    </message>
+    <message>
+        <source>Game settings for %1 games</source>
+        <translation>%1 款游戏的设置</translation>
+    </message>
+    <message>
+        <source>1 input profile</source>
+        <translation>1 个输入配置</translation>
+    </message>
+    <message>
+        <source>%1 input profiles</source>
+        <translation>%1 个输入配置</translation>
+    </message>
+    <message>
+        <source>Saved controller mappings</source>
+        <translation>已保存的控制器映射</translation>
+    </message>
+    <message>
+        <source>nx2_switches.txt</source>
+        <translation>nx2_switches.txt</translation>
+    </message>
+    <message>
+        <source>The switches file in the settings folder</source>
+        <translation>设置文件夹中的 switches 文件</translation>
+    </message>
+    <message>
+        <source>A folder in %1</source>
+        <translation>%1 中的文件夹</translation>
+    </message>
+    <message>
+        <source>Game folder</source>
+        <translation>游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Update and DLC folder</source>
+        <translation>更新和 DLC 文件夹</translation>
+    </message>
+    <message>
+        <source>NAND folder</source>
+        <translation>NAND 文件夹</translation>
+    </message>
+    <message>
+        <source>SD card folder</source>
+        <translation>SD 卡文件夹</translation>
+    </message>
+    <message>
+        <source>Save data folder</source>
+        <translation>存档文件夹</translation>
+    </message>
+    <message>
+        <source>Mod folder</source>
+        <translation>Mod 文件夹</translation>
+    </message>
+    <message>
+        <source>Screenshots folder</source>
+        <translation>屏幕截图文件夹</translation>
+    </message>
+    <message>
+        <source>Linked Ryujinx folder</source>
+        <translation>关联的 Ryujinx 文件夹</translation>
+    </message>
+    <message>
+        <source>Folder setting %1</source>
+        <translation>文件夹设置 %1</translation>
+    </message>
+    <message>
+        <source>%1 is not on this PC, so it is left out</source>
+        <translation>此电脑上不存在 %1，因此将跳过该项</translation>
+    </message>
+    <message>
+        <source>%1 is not on this PC; keeps %2</source>
+        <translation>此电脑上不存在 %1；将保留 %2</translation>
+    </message>
+    <message>
+        <source>Exported from %1 on %2, %3</source>
+        <translation>由 %1 导出，时间：%2，%3</translation>
+    </message>
+    <message>
+        <source>Export settings</source>
+        <translation>导出设置</translation>
+    </message>
+    <message>
+        <source>Export...</source>
+        <translation>导出…</translation>
+    </message>
+    <message>
+        <source>Settings exported</source>
+        <translation>设置已导出</translation>
+    </message>
+    <message>
+        <source>Your settings are saved in this file:</source>
+        <translation>设置已保存到此文件：</translation>
+    </message>
+    <message>
+        <source>The settings could not be saved to %1. Pick another folder.</source>
+        <translation>无法将设置保存到 %1。请选择其他文件夹。</translation>
+    </message>
+    <message>
+        <source>Import settings</source>
+        <translation>导入设置</translation>
+    </message>
+    <message>
+        <source>Folders this PC doesn't have</source>
+        <translation>此电脑上不存在的文件夹</translation>
+    </message>
+    <message>
+        <source>Settings imported</source>
+        <translation>设置已导入</translation>
+    </message>
+    <message>
+        <source>Lichii now uses the imported settings.</source>
+        <translation>Lichii 现在已使用导入的设置。</translation>
+    </message>
+    <message>
+        <source>Undo settings import</source>
+        <translation>撤销设置导入</translation>
+    </message>
+    <message>
+        <source>Your settings from before the import are back.</source>
+        <translation>已恢复导入前的设置。</translation>
     </message>
 </context>
 </TS>
