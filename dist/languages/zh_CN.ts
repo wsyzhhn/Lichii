@@ -4969,6 +4969,151 @@ Off (accurate): the game waits for every shader, so nothing is ever missing, but
         <source>%1 folders added</source>
         <translation>已添加 %1 个文件夹</translation>
     </message>
+
+    <message>
+        <source>GPU unswizzle</source>
+        <translation>GPU 反置乱</translation>
+    </message>
+    <message>
+        <source>HDR</source>
+        <translation>HDR</translation>
+    </message>
+    <message>
+        <source>Post-processing</source>
+        <translation>后期处理</translation>
+    </message>
+    <message>
+        <source>Console mode</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级</translation>
+    </message>
+    <message>
+        <source>Game speed</source>
+        <translation>游戏速度</translation>
+    </message>
+    <message>
+        <source>100% is full speed</source>
+        <translation>100% 为正常速度</translation>
+    </message>
+    <message>
+        <source>Patch manager</source>
+        <translation>补丁管理器</translation>
+    </message>
+    <message>
+        <source>Cache game list metadata</source>
+        <translation>缓存游戏列表元数据</translation>
+    </message>
+    <message>
+        <source>Applet mode preference</source>
+        <translation>小程序模式偏好</translation>
+    </message>
+    <message>
+        <source>Lichii's own version of each console applet, or the real one</source>
+        <translation>使用 Lichii 自带的主机小程序，或使用主机原版小程序</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>错误</translation>
+    </message>
+    <message>
+        <source>Overlay applet</source>
+        <translation>覆盖层小程序</translation>
+    </message>
+    <message>
+        <source>This language isn't valid for this region</source>
+        <translation>此语言不适用于该地区</translation>
+    </message>
+    <message>
+        <source>Ask for a profile</source>
+        <translation>询问使用哪个配置</translation>
+    </message>
+    <message>
+        <source>Reset</source>
+        <translation>重置</translation>
+    </message>
+    <message>
+        <source>Edit</source>
+        <translation>编辑</translation>
+    </message>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Linux</source>
+        <translation>Linux</translation>
+    </message>
+    <message>
+        <source>Reset all settings</source>
+        <translation>重置所有设置</translation>
+    </message>
+    <message>
+        <source>Ask where to save</source>
+        <translation>询问保存位置</translation>
+    </message>
+    <message>
+        <source>Windows</source>
+        <translation>Windows</translation>
+    </message>
+    <message>
+        <source>Height</source>
+        <translation>高度</translation>
+    </message>
+    <message>
+        <source>Lichii Web Service</source>
+        <translation>Lichii 网络服务</translation>
+    </message>
+    <message>
+        <source>Mod Store</source>
+        <translation>Mod 商店</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source> → %1</source>
+        <translation> → %1</translation>
+    </message>
+    <message>
+        <source>Open</source>
+        <translation>打开</translation>
+    </message>
+    <message>
+        <source>Get Started</source>
+        <translation>开始使用</translation>
+    </message>
+    <message>
+        <source>Low</source>
+        <translation>低</translation>
+    </message>
+    <message>
+        <source>Mid</source>
+        <translation>中</translation>
+    </message>
+    <message>
+        <source>High</source>
+        <translation>高</translation>
+    </message>
+    <message>
+        <source>Anti-aliasing</source>
+        <translation>抗锯齿</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <source>Configure</source>
+        <translation>配置</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureFilesystem</name>
@@ -12171,6 +12316,75 @@ NUP 未发生更改。</translation>
         <source>%1 starts again when this finishes</source>
         <translation>完成后将重新启动 %1</translation>
     </message>
+
+    <message>
+        <source>Multiplayer</source>
+        <translation>多人游戏</translation>
+    </message>
+    <message>
+        <source>Graphics</source>
+        <translation>图形</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>The directory you have selected does not contain a 'main' file.</source>
+        <translation>所选目录中不包含“main”文件。</translation>
+    </message>
+    <message>
+        <source>Wait for the NX metadata edit to finish before browsing mods.</source>
+        <translation>请等待 NX 元数据编辑完成后再浏览 Mod。</translation>
+    </message>
+    <message>
+        <source>Raw amiibo images (%1);;All Files (*)</source>
+        <translation>Amiibo 原始图像（%1）；；所有文件（*）</translation>
+    </message>
+    <message>
+        <source>Lichii settings (*.%1)</source>
+        <translation>Lichii 设置（*.%1）</translation>
+    </message>
+    <message>
+        <source>Lichii settings (*.%1);;All files (*)</source>
+        <translation>Lichii 设置（*.%1）；；所有文件（*）</translation>
+    </message>
+    <message>
+        <source>ExeFS and RomFS of the dump</source>
+        <translation>导出文件中的 ExeFS 和 RomFS</translation>
+    </message>
+    <message>
+        <source>Stored next to the base, kept as dumped</source>
+        <translation>存放在基础游戏旁边，并保持导出时的原样</translation>
+    </message>
+    <message>
+        <source>v%1 · only the files it changes are stored</source>
+        <translation>v%1 · 仅存储发生更改的文件</translation>
+    </message>
+    <message>
+        <source>GPU accuracy: %1</source>
+        <translation>GPU 精度：%1</translation>
+    </message>
+    <message>
+        <source>Console mode: %1</source>
+        <translation>主机模式：%1</translation>
+    </message>
+    <message>
+        <source>Renderer: %1</source>
+        <translation>渲染器：%1</translation>
+    </message>
+    <message>
+        <source>Scaling filter: %1</source>
+        <translation>缩放滤镜：%1</translation>
+    </message>
+    <message>
+        <source>Anti-aliasing: %1</source>
+        <translation>抗锯齿：%1</translation>
+    </message>
+    <message>
+        <source>Yes</source>
+        <translation>是</translation>
+    </message>
 </context>
 <context>
     <name>MigrationWorker</name>
@@ -15151,6 +15365,19 @@ Restart now?</source>
         <source>Page %1 of %2</source>
         <translation>第 %1 页，共 %2 页</translation>
     </message>
+
+    <message>
+        <source>System</source>
+        <translation>系统</translation>
+    </message>
+    <message>
+        <source>Preview</source>
+        <translation>预览</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>取消</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureMicrophone</name>
@@ -15887,6 +16114,35 @@ Would you like to manually select a portable folder to use?</source>
     <message>
         <source>You can read or delete the report in Settings, under Diagnostics.</source>
         <translation>你可以在“设置”的“诊断”页面中查看或删除此报告。</translation>
+    </message>
+
+    <message>
+        <source>Privacy</source>
+        <translation>隐私</translation>
+    </message>
+    <message>
+        <source>Save</source>
+        <translation>保存</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>取消</translation>
+    </message>
+    <message>
+        <source>Don’t send</source>
+        <translation>不发送</translation>
+    </message>
+    <message>
+        <source>Report ID</source>
+        <translation>报告 ID</translation>
+    </message>
+    <message>
+        <source>Copy</source>
+        <translation>复制</translation>
+    </message>
+    <message>
+        <source>Copied</source>
+        <translation>已复制</translation>
     </message>
 </context>
 <context>
@@ -18064,6 +18320,35 @@ Try again without the recipe? The game still runs from the NX archive, but the o
     <message>
         <source>Deleted from this PC and from the report server.</source>
         <translation>已从这台电脑和报告服务器中删除。</translation>
+    </message>
+
+    <message>
+        <source>Game</source>
+        <translation>游戏</translation>
+    </message>
+    <message>
+        <source>Graphics</source>
+        <translation>图形</translation>
+    </message>
+    <message>
+        <source>System</source>
+        <translation>系统</translation>
+    </message>
+    <message>
+        <source>%1 on thread %2</source>
+        <translation>%1（线程 %2）</translation>
+    </message>
+    <message>
+        <source>%1 and %n more</source>
+        <translation>%1 等另外 %n 处</translation>
+    </message>
+    <message>
+        <source>%1, changed settings: %2</source>
+        <translation>%1，已更改的设置：%2</translation>
+    </message>
+    <message>
+        <source>The report could not be deleted from the server. Try again later.</source>
+        <translation>无法从服务器删除报告。请稍后重试。</translation>
     </message>
 </context>
 
