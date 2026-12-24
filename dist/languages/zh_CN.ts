@@ -10040,7 +10040,8 @@ Please go to Configure -&gt; System -&gt; Network and make a selection.</source>
         <location filename="../../src/lichii/multiplayer/host_room.cpp" line="187"/>
         <source>Failed to announce the room to the public lobby. In order to host a room publicly, you must have a valid Eden account configured in Emulation -&gt; Configure -&gt; Web. If you do not want to publish a room in the public lobby, then select Unlisted instead.
 Debug Message: </source>
-        <translation> </translation>
+        <translation>无法将房间发布到公共大厅。若要公开主持房间，必须在“模拟 → 配置 → 网络”中配置有效的 Eden 账户。如果不想将房间发布到公共大厅，请改选“不公开列出”。
+调试信息：</translation>
     </message>
 
     <message>
