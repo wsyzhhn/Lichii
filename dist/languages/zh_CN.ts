@@ -20354,6 +20354,18 @@ Try again without the recipe? The game still runs from the NX archive, but the o
         <source>Skip</source>
         <translation>跳过</translation>
     </message>
+    <message>
+        <source>Lichii needs the keys from your own Switch to read games. They stay on this computer.</source>
+        <translation>Lichii 需要使用你自己的 Switch 导出的密钥来读取游戏。密钥只会保存在这台电脑上。</translation>
+    </message>
+    <message>
+        <source>Some games need the system files from your own Switch. Choose the folder or ZIP you dumped.</source>
+        <translation>部分游戏需要使用你自己的 Switch 导出的系统文件。请选择转储得到的文件夹或 ZIP 文件。</translation>
+    </message>
+    <message>
+        <source>Sets resolution, scaling and anti-aliasing for this computer. Game overrides stay.</source>
+        <translation>设置这台电脑使用的分辨率、缩放和抗锯齿选项。各游戏单独设置的覆盖项不会受到影响。</translation>
+    </message>
 </context>
 
 
