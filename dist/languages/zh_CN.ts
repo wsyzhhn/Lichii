@@ -20629,6 +20629,10 @@ Try again without the recipe? The game still runs from the NX archive, but the o
         <source>Audio</source>
         <translation>音频</translation>
     </message>
+    <message>
+        <source>Presets change resolution, which applies from the next launch. Change them in Settings while no game runs.</source>
+        <translation>预设会更改分辨率，并从下次启动游戏时生效。请在没有游戏运行时前往“设置”中更改预设。</translation>
+    </message>
 </context>
 
 <context>
