@@ -22547,4 +22547,115 @@ Try again without the recipe? The game still runs from the NX archive, but the o
             <translation>取消</translation>
         </message>
     </context>
+    <context>
+        <name>BigPictureMenuOverlay</name>
+        <message>
+            <source>Lichii</source>
+            <translation>Lichii</translation>
+        </message>
+        <message>
+            <source>Big Picture Menu</source>
+            <translation>大屏幕模式菜单</translation>
+        </message>
+        <message>
+            <source>Console</source>
+            <translation>主机</translation>
+        </message>
+        <message>
+            <source>All</source>
+            <translation>全部</translation>
+        </message>
+        <message>
+            <source>Switch 2</source>
+            <translation>Switch 2</translation>
+        </message>
+        <message>
+            <source>Switch 1</source>
+            <translation>Switch 1</translation>
+        </message>
+        <message>
+            <source>Sort By</source>
+            <translation>排序方式</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>最近</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>名称</translation>
+        </message>
+        <message>
+            <source>Play Time</source>
+            <translation>游玩时间</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>大小</translation>
+        </message>
+        <message>
+            <source>Library</source>
+            <translation>游戏库</translation>
+        </message>
+        <message>
+            <source>Search Library</source>
+            <translation>搜索游戏库</translation>
+        </message>
+        <message>
+            <source>Add Game Folder…</source>
+            <translation>添加游戏文件夹…</translation>
+        </message>
+        <message>
+            <source>Load File…</source>
+            <translation>加载文件…</translation>
+        </message>
+        <message>
+            <source>Load Folder…</source>
+            <translation>加载文件夹…</translation>
+        </message>
+        <message>
+            <source>Install Files to NAND…</source>
+            <translation>安装文件到 NAND…</translation>
+        </message>
+        <message>
+            <source>Rescan Library</source>
+            <translation>重新扫描游戏库</translation>
+        </message>
+        <message>
+            <source>System</source>
+            <translation>系统</translation>
+        </message>
+        <message>
+            <source>Multiplayer</source>
+            <translation>多人游戏</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>设置</translation>
+        </message>
+        <message>
+            <source>Tools</source>
+            <translation>工具</translation>
+        </message>
+        <message>
+            <source>Help</source>
+            <translation>帮助</translation>
+        </message>
+        <message>
+            <source>Exit Big Picture Mode</source>
+            <translation>退出大屏幕模式</translation>
+        </message>
+        <message>
+            <source>Navigate</source>
+            <translation>导航</translation>
+        </message>
+        <message>
+            <source>Select</source>
+            <translation>选择</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>关闭</translation>
+        </message>
+    </context>
 </TS>
