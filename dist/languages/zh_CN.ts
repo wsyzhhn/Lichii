@@ -20808,4 +20808,84 @@ Try again without the recipe? The game still runs from the NX archive, but the o
         <translation>选择游戏</translation>
     </message>
 </context>
+
+<context>
+    <name>LibraryHeader</name>
+    <message>
+        <source>Grid view</source>
+        <translation>网格视图</translation>
+    </message>
+    <message>
+        <source>List view</source>
+        <translation>列表视图</translation>
+    </message>
+    <message>
+        <source>Sort library</source>
+        <translation>排序游戏库</translation>
+    </message>
+    <message>
+        <source>Recently played</source>
+        <translation>最近游玩</translation>
+    </message>
+    <message>
+        <source>Sort by</source>
+        <translation>排序依据</translation>
+    </message>
+    <message>
+        <source>Name (A–Z)</source>
+        <translation>名称（A–Z）</translation>
+    </message>
+    <message>
+        <source>Play time (most first)</source>
+        <translation>游玩时间（从长到短）</translation>
+    </message>
+    <message>
+        <source>Size (largest first)</source>
+        <translation>大小（从大到小）</translation>
+    </message>
+    <message>
+        <source>Artwork size</source>
+        <translation>美术图尺寸</translation>
+    </message>
+    <message>
+        <source>Change artwork size for this library view</source>
+        <translation>更改此游戏库视图的美术图尺寸</translation>
+    </message>
+</context>
+
+<context>
+    <name>ShaderChip</name>
+    <message>
+        <source>Precompile All Shaders for this game</source>
+        <translation>预编译此游戏的所有着色器</translation>
+    </message>
+    <message>
+        <source>Shader settings</source>
+        <translation>着色器设置</translation>
+    </message>
+    <message>
+        <source>Shaders %1</source>
+        <translation>着色器 %1</translation>
+    </message>
+    <message>
+        <source>Building: 1 shader</source>
+        <translation>正在编译：1 个着色器</translation>
+    </message>
+    <message>
+        <source>Building: %1 shaders</source>
+        <translation>正在编译：%1 个着色器</translation>
+    </message>
+    <message>
+        <source>%1, %2 left</source>
+        <translation>%1，剩余 %2</translation>
+    </message>
+</context>
+
+<context>
+    <name>StoppingOverlay</name>
+    <message>
+        <source>Closing software…</source>
+        <translation>正在关闭软件…</translation>
+    </message>
+</context>
 </TS>
