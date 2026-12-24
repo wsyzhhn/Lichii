@@ -5355,6 +5355,14 @@ To: %2</source>
 Would you like to delete the old save data?</source>
         <translation>存档已成功迁移。是否要删除旧存档数据？</translation>
     </message>
+    <message>
+        <source>Would you like to migrate your save data to the new location?</source>
+        <translation>是否将存档迁移到新位置？</translation>
+    </message>
+    <message>
+        <source>Save data has been migrated successfully.</source>
+        <translation>存档迁移成功。</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureGeneral</name>
@@ -5856,6 +5864,26 @@ Would you like to delete the old save data?</source>
         <location filename="../../src/lichii/configuration/configure_input.cpp" line="+149"/>
         <source>Microphone</source>
         <translation>麦克风</translation>
+    </message>
+    <message>
+        <source>Join Joy-Cons on P1</source>
+        <translation>将 Joy-Con 组合为玩家 1</translation>
+    </message>
+    <message>
+        <source>Split Joy-Cons across P1 and P2</source>
+        <translation>将 Joy-Con 拆分给玩家 1 和玩家 2</translation>
+    </message>
+    <message>
+        <source>Player</source>
+        <translation>玩家</translation>
+    </message>
+    <message>
+        <source>Controller view</source>
+        <translation>手柄视图</translation>
+    </message>
+    <message>
+        <source>Button list</source>
+        <translation>按键列表</translation>
     </message>
 </context>
 <context>
@@ -7436,6 +7464,22 @@ Current values are %1% and %2% respectively.</source>
         <source>Other host names don't resolve, and games can reach only this PC and the server address. Games get an id token Lichii makes for the current user. Multiplayer rooms are not affected.</source>
         <translation>其他主机名将无法解析，游戏只能访问这台电脑和服务器地址。游戏会获得由 Lichii 为当前用户生成的 ID 令牌。此设置不会影响多人游戏房间。</translation>
     </message>
+    <message>
+        <source>Which adapter online play uses</source>
+        <translation>联机功能使用的网络适配器</translation>
+    </message>
+    <message>
+        <source>Which adapter online play uses. "%1" isn't available, so Automatic is used.</source>
+        <translation>联机功能使用的网络适配器。“%1”不可用，因此改用自动选择。</translation>
+    </message>
+    <message>
+        <source>Automatic: %1</source>
+        <translation>自动：%1</translation>
+    </message>
+    <message>
+        <source>Remove friend?</source>
+        <translation>要删除好友吗？</translation>
+    </message>
 </context>
 <context>
     <name>ConfigurePerGame</name>
@@ -7995,6 +8039,10 @@ Once deleted, these can NOT be recovered. Are you 100% sure you want to delete t
     <message>
         <source>Effect values</source>
         <translation>特效参数</translation>
+    </message>
+    <message>
+        <source>No usable ReShade FX effects were found. Place .fx files in the </source>
+        <translation>未找到可用的 ReShade FX 特效。请将 .fx 文件放入指定目录。</translation>
     </message>
 </context>
 <context>
@@ -8631,6 +8679,14 @@ Drag points to change position, or double-click table cells to edit values.</sou
         <location filename="../../src/lichii/configuration/configure_ui.cpp" line="46"/>
         <source>Title Name</source>
         <translation>游戏名称</translation>
+    </message>
+    <message>
+        <source>Optional</source>
+        <translation>可选</translation>
+    </message>
+    <message>
+        <source>Screenshots Path:</source>
+        <translation>截图保存路径：</translation>
     </message>
 </context>
 <context>
@@ -16434,6 +16490,14 @@ Error code: %2.</source>
         <location line="+36"/>
         <source>%1%</source>
         <translation>%1%</translation>
+    </message>
+    <message>
+        <source>Choose the microphone used by games. Start a test and speak </source>
+        <translation>选择游戏使用的麦克风。开始测试并说话，</translation>
+    </message>
+    <message>
+        <source>Unable to open the microphone. Check the device and microphone </source>
+        <translation>无法打开麦克风。请检查设备和麦克风</translation>
     </message>
 </context>
 <context>
