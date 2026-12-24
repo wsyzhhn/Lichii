@@ -6069,6 +6069,39 @@ Would you like to delete the old save data?</source>
         <source>Requires restarting Lichii</source>
         <translation>需要重启 Lichii</translation>
     </message>
+
+    <message>
+        <source>Restart the game after changing hands. Hold middle-click to place and move the other Joy-Con 2 while the first stays down.</source>
+        <translation>更改手持方式后请重新启动游戏。按住鼠标中键，可在第一个 Joy-Con 2 保持按下时放置并移动另一个。</translation>
+    </message>
+    <message>
+        <source>Use left Joy-Con 2 for mouse mode</source>
+        <translation>使用左侧 Joy-Con 2 进入鼠标模式</translation>
+    </message>
+    <message>
+        <source>Both hands:</source>
+        <translation>双手模式：</translation>
+    </message>
+    <message>
+        <source>Hold this button to put both Joy-Con 2 mice down: moving forward or back drives both, moving sideways turns by moving one further. This approximates two-handed control with one mouse. </source>
+        <translation>按住此按钮可同时放下两个 Joy-Con 2 鼠标：前后移动会同时驱动两个鼠标，横向移动则通过让其中一个移动得更远来实现转向。这样可以用一个鼠标近似实现双手控制。</translation>
+    </message>
+    <message>
+        <source>Mouse back button</source>
+        <translation>鼠标后退键</translation>
+    </message>
+    <message>
+        <source>Mouse forward button</source>
+        <translation>鼠标前进键</translation>
+    </message>
+    <message>
+        <source>Right mouse button</source>
+        <translation>鼠标右键</translation>
+    </message>
+    <message>
+        <source>Enable JoyCon2Link Direct</source>
+        <translation>启用 JoyCon2Link 直连</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureInputPerGame</name>
@@ -6738,6 +6771,11 @@ To invert the axes, first move your joystick vertically, and then horizontally.<
         <source>Failed to save the input profile "%1"</source>
         <translation>无法保存输入配置“%1”</translation>
     </message>
+
+    <message>
+        <source>Right-click a binding for its options. Prefixes: $ turbo, ~ toggle, ! inverted button, - inverted axis.</source>
+        <translation>右键点击按键绑定可查看选项。前缀说明：$ 连发，~ 切换，! 按键反转，- 轴反转。</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureInputProfileDialog</name>
@@ -7005,6 +7043,31 @@ Current values are %1% and %2% respectively.</source>
         <location filename="../../src/lichii/configuration/configure_mouse_panning.cpp" line="84"/>
         <source>Real mouse input and mouse panning are incompatible. Please disable the emulated mouse in input advanced settings to allow mouse panning.</source>
         <translation>实体鼠标输入与鼠标平移不兼容。请在高级输入设置中禁用模拟鼠标以使用鼠标平移。</translation>
+    </message>
+
+    <message>
+        <source>Mouse panning</source>
+        <translation>鼠标平移</translation>
+    </message>
+    <message>
+        <source>Horizontal sensitivity</source>
+        <translation>水平灵敏度</translation>
+    </message>
+    <message>
+        <source>Vertical sensitivity</source>
+        <translation>垂直灵敏度</translation>
+    </message>
+    <message>
+        <source>Counteracts a game's built-in deadzone</source>
+        <translation>抵消游戏内置的死区</translation>
+    </message>
+    <message>
+        <source>Minimum decay</source>
+        <translation>最小衰减</translation>
+    </message>
+    <message>
+        <source>Defaults</source>
+        <translation>默认值</translation>
     </message>
 </context>
 <context>
@@ -7359,6 +7422,11 @@ Current values are %1% and %2% respectively.</source>
         <source>nextendo.network refused the request (HTTP %1).</source>
         <translation>nextendo.network 拒绝了该请求（HTTP %1）。</translation>
     </message>
+
+    <message>
+        <source>Other host names don't resolve, and games can reach only this PC and the server address. Games get an id token Lichii makes for the current user. Multiplayer rooms are not affected.</source>
+        <translation>其他主机名将无法解析，游戏只能访问这台电脑和服务器地址。游戏会获得由 Lichii 为当前用户生成的 ID 令牌。此设置不会影响多人游戏房间。</translation>
+    </message>
 </context>
 <context>
     <name>ConfigurePerGame</name>
@@ -7581,6 +7649,23 @@ Current values are %1% and %2% respectively.</source>
         <location line="+0"/>
         <source>The game name could not be saved.</source>
         <translation>无法保存游戏名。</translation>
+    </message>
+
+    <message>
+        <source>Preview a local icon next to the archive. Online lookup is optional. Saved when you close Game Settings.</source>
+        <translation>在归档旁预览本地图标。在线查找为可选项。关闭“游戏设置”时保存。</translation>
+    </message>
+    <message>
+        <source>Preview a local image as the game icon. Saved when you close Game Settings.</source>
+        <translation>将本地图片预览为游戏图标。关闭“游戏设置”时保存。</translation>
+    </message>
+    <message>
+        <source>Choose online artwork using your own iiDB API key. Saved when you close Game Settings.</source>
+        <translation>使用你自己的 iiDB API 密钥选择在线美术图。关闭“游戏设置”时保存。</translation>
+    </message>
+    <message>
+        <source>Show the game's own icon again. Saved when you close Game Settings.</source>
+        <translation>重新显示游戏自带图标。关闭“游戏设置”时保存。</translation>
     </message>
 </context>
 <context>
