@@ -4,6 +4,7 @@
 #include <utility>
 #include <QButtonGroup>
 #include <QCheckBox>
+#include <QCoreApplication>
 #include <QComboBox>
 #include <QDialogButtonBox>
 #include <QEvent>
@@ -25,6 +26,10 @@
 
 namespace Spotlight {
 namespace {
+
+QString QuickTr(const char* source) {
+    return QCoreApplication::translate("QuickSettings", source);
+}
 
 class Choice final : public QAbstractButton {
 public:
@@ -209,14 +214,14 @@ QWidget* Bind(ConfigurationShared::Widget* source, QWidget* editor, QWidget* con
 }
 
 QString SpeedLabel(bool limited, int speed) {
-    return limited ? SettingsPage::tr("%1%").arg(speed) : SettingsPage::tr("Unlimited");
+    return limited ? QuickTr("%1%").arg(speed) : QuickTr("Unlimited");
 }
 
 void EditNumber(QWidget* parent, QSpinBox* source, QCheckBox* speed_limit = nullptr) {
     auto* dialog = new Dialog(parent);
     dialog->setAttribute(Qt::WA_DeleteOnClose);
-    dialog->setWindowTitle(speed_limit ? SettingsPage::tr("Game speed")
-                                       : SettingsPage::tr("Custom limit"));
+    dialog->setWindowTitle(speed_limit ? QuickTr("Game speed")
+                                       : QuickTr("Custom limit"));
     dialog->SetCardWidth(390);
     auto* layout = new QVBoxLayout(dialog);
     layout->setContentsMargins(0, 0, 0, 0);
@@ -249,7 +254,7 @@ void EditNumber(QWidget* parent, QSpinBox* source, QCheckBox* speed_limit = null
         }
     }
     const auto field =
-        speed_limit ? SettingsPage::tr("Game speed (%)") : SettingsPage::tr("Custom FPS");
+        speed_limit ? QuickTr("Game speed (%)") : QuickTr("Custom FPS");
     layout->addWidget(SettingsPage::Text(field, 14, 600));
     auto* input = new QLineEdit;
     input->setAccessibleName(field);
@@ -264,7 +269,7 @@ void EditNumber(QWidget* parent, QSpinBox* source, QCheckBox* speed_limit = null
     const int minimum = speed_limit ? source->minimum() : 1;
     const int maximum = source->maximum();
     auto* error = SettingsPage::Text(
-        SettingsPage::tr("Enter a whole number from %1 to %2.").arg(minimum).arg(maximum), 13);
+        QuickTr("Enter a whole number from %1 to %2.").arg(minimum).arg(maximum), 13);
     error->setWordWrap(true);
     SetTextColor(error, Color::Accent());
     if (IsBigPictureActive()) {
@@ -275,13 +280,13 @@ void EditNumber(QWidget* parent, QSpinBox* source, QCheckBox* speed_limit = null
     error->hide();
     layout->addWidget(error);
     layout->addWidget(SettingsPage::Text(
-        (speed_limit ? SettingsPage::tr("%1–%2%") : SettingsPage::tr("%1–%2 FPS"))
+        (speed_limit ? QuickTr("%1–%2%") : QuickTr("%1–%2 FPS"))
             .arg(minimum)
             .arg(maximum),
         14, 400, true));
     layout->addSpacing(6);
     auto* buttons = new QDialogButtonBox(QDialogButtonBox::Cancel);
-    buttons->addButton(SettingsPage::tr("Apply"), QDialogButtonBox::AcceptRole);
+    buttons->addButton(QuickTr("Apply"), QDialogButtonBox::AcceptRole);
     layout->addWidget(buttons);
     QObject::connect(buttons, &QDialogButtonBox::rejected, dialog, &Dialog::reject);
     QObject::connect(input, &QLineEdit::textEdited, error, &QWidget::hide);
@@ -307,7 +312,7 @@ QWidget* ScaleControl(ConfigurationShared::Widget* source) {
     };
     auto* presets = new Presets({{index(Settings::ResolutionSetup::Res1X), QStringLiteral("1×")},
                                  {index(Settings::ResolutionSetup::Res2X), QStringLiteral("2×")}},
-                                SettingsPage::tr("More"));
+                                QuickTr("More"));
     const auto update = [presets, combo, source] {
         const int current = combo->currentIndex();
         presets->Select(current,
@@ -336,16 +341,16 @@ QWidget* ScaleControl(ConfigurationShared::Widget* source) {
     });
     Settings::ResolutionScalingInfo info{};
     Settings::TranslateResolutionInfo(Settings::values.resolution_setup.GetValue(true), info);
-    return Bind(source, combo, presets, SettingsPage::tr("%1×").arg(info.up_factor));
+    return Bind(source, combo, presets, QuickTr("%1×").arg(info.up_factor));
 }
 
 QWidget* FpsControl(ConfigurationShared::Widget* source) {
     auto* spin = source->spinbox;
-    auto* presets = new Presets({{0, SettingsPage::tr("Auto")},
+    auto* presets = new Presets({{0, QuickTr("Auto")},
                                  {30, QStringLiteral("30")},
                                  {60, QStringLiteral("60")},
                                  {120, QStringLiteral("120")}},
-                                SettingsPage::tr("Custom"));
+                                QuickTr("Custom"));
     const auto update = [presets](int value) { presets->Select(value, QString::number(value)); };
     update(spin->value());
     QObject::connect(spin, &QSpinBox::valueChanged, presets, update);
@@ -353,7 +358,7 @@ QWidget* FpsControl(ConfigurationShared::Widget* source) {
     QObject::connect(presets->more, &QAbstractButton::clicked, spin,
                      [presets, spin] { EditNumber(presets, spin); });
     const auto global = Settings::values.fps_limit.GetValue(true);
-    return Bind(source, spin, presets, global ? QString::number(global) : SettingsPage::tr("Auto"));
+    return Bind(source, spin, presets, global ? QString::number(global) : QuickTr("Auto"));
 }
 
 void AddDisplayRows(SettingsPage* page, int category, QWidget* graphics, bool resolution_locked,
@@ -363,11 +368,11 @@ void AddDisplayRows(SettingsPage* page, int category, QWidget* graphics, bool re
         return quick ? SettingsPage::AddRow(quick, title, hint, {}, {}, control)
                      : page->AddAdvancedRow(category, key, title, hint, control);
     };
-    const auto resolution = SettingsPage::tr("Resolution");
+    const auto resolution = QuickTr("Resolution");
     if (resolution_locked) {
         add(QStringLiteral("resolution_setup"), resolution,
-            SettingsPage::tr("Keeps turf points and special gauge gain accurate."),
-            SettingsPage::Badge(SettingsPage::tr("Locked to 1×"), Color::Control(), Color::Text()));
+            QuickTr("Keeps turf points and special gauge gain accurate."),
+            SettingsPage::Badge(QuickTr("Locked to 1×"), Color::Control(), Color::Text()));
     } else if (auto* source = SettingsPage::Editor(graphics, Settings::values.resolution_setup)) {
         auto* detail =
             add(QStringLiteral("resolution_setup"), resolution, {}, ScaleControl(source));
@@ -376,7 +381,7 @@ void AddDisplayRows(SettingsPage* page, int category, QWidget* graphics, bool re
                 Settings::ResolutionScalingInfo info{};
                 Settings::TranslateResolutionInfo(
                     static_cast<Settings::ResolutionSetup>(combo->currentData().toUInt()), info);
-                detail->setText(SettingsPage::tr("%1p handheld · %2p docked")
+                detail->setText(QuickTr("%1p handheld · %2p docked")
                                     .arg(qRound(720 * info.up_factor))
                                     .arg(qRound(1080 * info.up_factor)));
                 detail->show();
@@ -386,8 +391,8 @@ void AddDisplayRows(SettingsPage* page, int category, QWidget* graphics, bool re
         }
     }
     if (auto* source = SettingsPage::Editor(graphics, Settings::values.fps_limit)) {
-        add(QStringLiteral("fps_limit"), SettingsPage::tr("Max FPS"),
-            source->restore_button ? QString{} : SettingsPage::tr("Auto follows the game"),
+        add(QStringLiteral("fps_limit"), QuickTr("Max FPS"),
+            source->restore_button ? QString{} : QuickTr("Auto follows the game"),
             FpsControl(source));
     }
 }
@@ -410,9 +415,9 @@ void AddSpeed(QVBoxLayout* rows, QWidget* system) {
                      [speed, spin, check] { EditNumber(speed, spin, check); });
     const auto global = SpeedLabel(Settings::values.use_speed_limit.GetValue(true),
                                    Settings::values.speed_limit.GetValue(true));
-    SettingsPage::AddRow(rows, SettingsPage::tr("Game speed"),
+    SettingsPage::AddRow(rows, QuickTr("Game speed"),
                          source->restore_button ? QString{}
-                                                : SettingsPage::tr("100% is full speed"),
+                                                : QuickTr("100% is full speed"),
                          {}, {}, Bind(source, check, speed, global));
 }
 
@@ -429,7 +434,7 @@ void AddSwitch(QVBoxLayout* rows, QWidget* page, const Settings::SwitchableSetti
     QObject::connect(check, &QCheckBox::toggled, toggle, &QAbstractButton::setChecked);
     QObject::connect(toggle, &QAbstractButton::clicked, check, &QAbstractButton::click);
     auto* control = Bind(source, check, toggle,
-                         setting.GetValue(true) ? SettingsPage::tr("On") : SettingsPage::tr("Off"));
+                         setting.GetValue(true) ? QuickTr("On") : QuickTr("Off"));
     const bool inherited_hint =
         source->restore_button && setting.Id() == Settings::values.frame_gen.Id();
     SettingsPage::AddRow(rows, title, inherited_hint ? QString{} : hint, {}, {}, control);
@@ -441,24 +446,24 @@ void AddQuickSettings(SettingsPage* page, int category, QWidget* graphics, QWidg
                       QWidget* system, bool resolution_locked,
                       std::function<void()> open_frame_rate,
                       std::function<void()> open_advanced_graphics) {
-    auto* frame_rate = SettingsPage::SectionLink(SettingsPage::tr("Frame rate"));
+    auto* frame_rate = SettingsPage::SectionLink(QuickTr("Frame rate"));
     QObject::connect(frame_rate, &QAbstractButton::clicked, page, std::move(open_frame_rate));
     auto* picture =
-        page->AddSection(category, SettingsPage::tr("Picture & speed"), false, frame_rate);
+        page->AddSection(category, QuickTr("Picture & speed"), false, frame_rate);
     AddDisplayRows(page, category, graphics, resolution_locked, picture);
     AddSpeed(picture, system);
-    AddSwitch(picture, graphics, Settings::values.frame_gen, SettingsPage::tr("Frame generation"),
-              SettingsPage::tr("Adds frames between rendered frames"));
+    AddSwitch(picture, graphics, Settings::values.frame_gen, QuickTr("Frame generation"),
+              QuickTr("Adds frames between rendered frames"));
 
-    auto* advanced = SettingsPage::SectionLink(SettingsPage::tr("Advanced graphics"));
+    auto* advanced = SettingsPage::SectionLink(QuickTr("Advanced graphics"));
     QObject::connect(advanced, &QAbstractButton::clicked, page, std::move(open_advanced_graphics));
-    auto* tweaks = page->AddSection(category, SettingsPage::tr("Graphics"), false, advanced);
+    auto* tweaks = page->AddSection(category, QuickTr("Graphics"), false, advanced);
     AddSwitch(tweaks, extensions, Settings::values.use_asynchronous_shaders,
-              SettingsPage::tr("Async shader compilation"),
-              SettingsPage::tr("Less stutter, but objects may briefly disappear."));
+              QuickTr("Async shader compilation"),
+              QuickTr("Less stutter, but objects may briefly disappear."));
     AddSwitch(tweaks, extensions, Settings::values.skip_cpu_inner_invalidation,
-              SettingsPage::tr("Skip CPU inner invalidation"),
-              SettingsPage::tr("Reduces CPU work but can cause games to hang."));
+              QuickTr("Skip CPU inner invalidation"),
+              QuickTr("Reduces CPU work but can cause games to hang."));
 }
 
 void AddPictureAndFpsRows(SettingsPage* page, int category, QWidget* graphics,
