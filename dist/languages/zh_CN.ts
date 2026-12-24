@@ -3365,6 +3365,587 @@ Off (accurate): the game waits for every shader, so nothing is ever missing, but
         <source>Lichii Configuration</source>
         <translation>Lichii 设置</translation>
     </message>
+
+    <message>
+        <source>Defaults for every game</source>
+        <translation>所有游戏的默认设置</translation>
+    </message>
+    <message>
+        <source>Select a game in the library to edit its settings.</source>
+        <translation>在游戏库中选择一款游戏以编辑其设置。</translation>
+    </message>
+    <message>
+        <source>Diagnostics</source>
+        <translation>诊断</translation>
+    </message>
+    <message>
+        <source>Save &amp; review</source>
+        <translation>保存并查看</translation>
+    </message>
+    <message>
+        <source>Apply recommended settings</source>
+        <translation>应用推荐设置</translation>
+    </message>
+    <message>
+        <source>Stop the game to apply recommended settings.</source>
+        <translation>请先停止游戏，再应用推荐设置。</translation>
+    </message>
+    <message>
+        <source>best settings</source>
+        <translation>最佳设置</translation>
+    </message>
+    <message>
+        <source>Accuracy</source>
+        <translation>精度</translation>
+    </message>
+    <message>
+        <source>Custom CPU ticks</source>
+        <translation>自定义 CPU 时钟周期</translation>
+    </message>
+    <message>
+        <source>Off uses the game’s timing</source>
+        <translation>关闭时使用游戏自身的时序</translation>
+    </message>
+    <message>
+        <source>Backend</source>
+        <translation>后端</translation>
+    </message>
+    <message>
+        <source>Compile CPU code at startup</source>
+        <translation>启动时编译 CPU 代码</translation>
+    </message>
+    <message>
+        <source>Back off spinning threads</source>
+        <translation>降低忙等待线程的优先占用</translation>
+    </message>
+    <message>
+        <source>Output engine</source>
+        <translation>输出引擎</translation>
+    </message>
+    <message>
+        <source>Output device</source>
+        <translation>输出设备</translation>
+    </message>
+    <message>
+        <source>Mute when Lichii is in the background</source>
+        <translation>Lichii 在后台时静音</translation>
+    </message>
+    <message>
+        <source>Picture</source>
+        <translation>画面</translation>
+    </message>
+    <message>
+        <source>Textures &amp; video</source>
+        <translation>纹理与视频</translation>
+    </message>
+    <message>
+        <source>Effects</source>
+        <translation>特效</translation>
+    </message>
+    <message>
+        <source>Scaling filter</source>
+        <translation>缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Aspect ratio</source>
+        <translation>宽高比</translation>
+    </message>
+    <message>
+        <source>Fullscreen mode</source>
+        <translation>全屏模式</translation>
+    </message>
+    <message>
+        <source>Display refresh rate</source>
+        <translation>显示器刷新率</translation>
+    </message>
+    <message>
+        <source>VSync</source>
+        <translation>垂直同步（VSync）</translation>
+    </message>
+    <message>
+        <source>Upscaling</source>
+        <translation>超分辨率</translation>
+    </message>
+    <message>
+        <source>Target frame rate</source>
+        <translation>目标帧率</translation>
+    </message>
+    <message>
+        <source>Frame generation only. 0 uses the multiplier.</source>
+        <translation>仅用于帧生成。设为 0 时使用倍数。</translation>
+    </message>
+    <message>
+        <source>Keep the HUD still</source>
+        <translation>保持 HUD 稳定</translation>
+    </message>
+    <message>
+        <source>Precise motion</source>
+        <translation>精确运动</translation>
+    </message>
+    <message>
+        <source>GPU priority</source>
+        <translation>GPU 优先级</translation>
+    </message>
+    <message>
+        <source>GPU mode</source>
+        <translation>GPU 模式</translation>
+    </message>
+    <message>
+        <source>DMA accuracy</source>
+        <translation>DMA 精度</translation>
+    </message>
+    <message>
+        <source>Precache shaders before a game starts</source>
+        <translation>游戏启动前预缓存着色器</translation>
+    </message>
+    <message>
+        <source>Build all cached shaders first</source>
+        <translation>先编译所有已缓存的着色器</translation>
+    </message>
+    <message>
+        <source>Longer start, fewer hitches</source>
+        <translation>启动时间更长，但运行时卡顿更少</translation>
+    </message>
+    <message>
+        <source>Textures and memory</source>
+        <translation>纹理与内存</translation>
+    </message>
+    <message>
+        <source>ASTC decoding</source>
+        <translation>ASTC 解码</translation>
+    </message>
+    <message>
+        <source>ASTC recompression</source>
+        <translation>ASTC 重新压缩</translation>
+    </message>
+    <message>
+        <source>VRAM use</source>
+        <translation>显存占用</translation>
+    </message>
+    <message>
+        <source>Anisotropic filtering</source>
+        <translation>各向异性过滤</translation>
+    </message>
+    <message>
+        <source>Video decoding (NVDEC)</source>
+        <translation>视频解码（NVDEC）</translation>
+    </message>
+    <message>
+        <source>Sync and pacing</source>
+        <translation>同步与帧节奏</translation>
+    </message>
+    <message>
+        <source>Compute pipelines</source>
+        <translation>计算管线</translation>
+    </message>
+    <message>
+        <source>Force maximum GPU clocks</source>
+        <translation>强制 GPU 最高频率</translation>
+    </message>
+    <message>
+        <source>Uses more power</source>
+        <translation>会增加功耗</translation>
+    </message>
+    <message>
+        <source>Render thread</source>
+        <translation>渲染线程</translation>
+    </message>
+    <message>
+        <source>HDR output</source>
+        <translation>HDR 输出</translation>
+    </message>
+    <message>
+        <source>HDR format</source>
+        <translation>HDR 格式</translation>
+    </message>
+    <message>
+        <source>Reference white</source>
+        <translation>参考白色亮度</translation>
+    </message>
+    <message>
+        <source>Peak brightness</source>
+        <translation>峰值亮度</translation>
+    </message>
+    <message>
+        <source>Post-processing effects</source>
+        <translation>后期处理效果</translation>
+    </message>
+    <message>
+        <source>Vulkan extensions</source>
+        <translation>Vulkan 扩展</translation>
+    </message>
+    <message>
+        <source>Mesh shaders</source>
+        <translation>网格着色器</translation>
+    </message>
+    <message>
+        <source>Sample shading</source>
+        <translation>采样着色</translation>
+    </message>
+    <message>
+        <source>Player %1</source>
+        <translation>玩家 %1</translation>
+    </message>
+    <message>
+        <source>Joy-Con colours</source>
+        <translation>Joy-Con 颜色</translation>
+    </message>
+    <message>
+        <source>Emulated devices</source>
+        <translation>模拟设备</translation>
+    </message>
+    <message>
+        <source>Both hands</source>
+        <translation>双手模式</translation>
+    </message>
+    <message>
+        <source>Debug controller</source>
+        <translation>调试控制器</translation>
+    </message>
+    <message>
+        <source>XInput 8 player support</source>
+        <translation>XInput 八人支持</translation>
+    </message>
+    <message>
+        <source>UDP controllers</source>
+        <translation>UDP 控制器</translation>
+    </message>
+    <message>
+        <source>Direct Joy-Con driver</source>
+        <translation>Joy-Con 直连驱动</translation>
+    </message>
+    <message>
+        <source>Direct Pro Controller driver</source>
+        <translation>Pro 控制器直连驱动</translation>
+    </message>
+    <message>
+        <source>Add a profile</source>
+        <translation>添加配置</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>语言</translation>
+    </message>
+    <message>
+        <source>The language games use</source>
+        <translation>游戏使用的语言</translation>
+    </message>
+    <message>
+        <source>Time zone</source>
+        <translation>时区</translation>
+    </message>
+    <message>
+        <source>Custom clock</source>
+        <translation>自定义时钟</translation>
+    </message>
+    <message>
+        <source>RNG seed</source>
+        <translation>随机数生成器种子</translation>
+    </message>
+    <message>
+        <source>Device name</source>
+        <translation>设备名称</translation>
+    </message>
+    <message>
+        <source>CPU clocks</source>
+        <translation>CPU 频率</translation>
+    </message>
+    <message>
+        <source>GPU clocks</source>
+        <translation>GPU 频率</translation>
+    </message>
+    <message>
+        <source>Turbo speed</source>
+        <translation>加速速度</translation>
+    </message>
+    <message>
+        <source>Slow speed</source>
+        <translation>慢速</translation>
+    </message>
+    <message>
+        <source>Multicore CPU emulation</source>
+        <translation>多核 CPU 模拟</translation>
+    </message>
+    <message>
+        <source>Memory layout</source>
+        <translation>内存布局</translation>
+    </message>
+    <message>
+        <source>Airplane mode</source>
+        <translation>飞行模式</translation>
+    </message>
+    <message>
+        <source>Storage directories</source>
+        <translation>存储目录</translation>
+    </message>
+    <message>
+        <source>Moving these does not move the files</source>
+        <translation>更改这些目录不会移动现有文件</translation>
+    </message>
+    <message>
+        <source>SD card</source>
+        <translation>SD 卡</translation>
+    </message>
+    <message>
+        <source>Save data</source>
+        <translation>存档数据</translation>
+    </message>
+    <message>
+        <source>Mod load root</source>
+        <translation>Mod 加载根目录</translation>
+    </message>
+    <message>
+        <source>Region</source>
+        <translation>地区</translation>
+    </message>
+    <message>
+        <source>Network adapter</source>
+        <translation>网络适配器</translation>
+    </message>
+    <message>
+        <source>Reset metadata cache</source>
+        <translation>重置元数据缓存</translation>
+    </message>
+    <message>
+        <source>Rebuilds titles, icons and play data in the list</source>
+        <translation>重新生成列表中的游戏名称、图标和游玩数据</translation>
+    </message>
+    <message>
+        <source>Current</source>
+        <translation>当前</translation>
+    </message>
+    <message>
+        <source>Make current</source>
+        <translation>设为当前</translation>
+    </message>
+    <message>
+        <source>Edit %1</source>
+        <translation>编辑 %1</translation>
+    </message>
+    <message>
+        <source>Edit name and picture</source>
+        <translation>编辑名称和图片</translation>
+    </message>
+    <message>
+        <source>Clear all</source>
+        <translation>全部清除</translation>
+    </message>
+    <message>
+        <source>Restore defaults</source>
+        <translation>恢复默认值</translation>
+    </message>
+    <message>
+        <source>Display &amp; speed</source>
+        <translation>画面与速度</translation>
+    </message>
+    <message>
+        <source>Playing</source>
+        <translation>游玩中</translation>
+    </message>
+    <message>
+        <source>Window &amp; library</source>
+        <translation>窗口与游戏库</translation>
+    </message>
+    <message>
+        <source>Multiplayer &amp; TAS</source>
+        <translation>多人游戏与 TAS</translation>
+    </message>
+    <message>
+        <source>Behaviour</source>
+        <translation>行为</translation>
+    </message>
+    <message>
+        <source>Interface</source>
+        <translation>界面</translation>
+    </message>
+    <message>
+        <source>Add folder</source>
+        <translation>添加文件夹</translation>
+    </message>
+    <message>
+        <source>Ask before stopping a game</source>
+        <translation>停止游戏前询问</translation>
+    </message>
+    <message>
+        <source>Pause when Lichii is in the background</source>
+        <translation>Lichii 在后台时暂停游戏</translation>
+    </message>
+    <message>
+        <source>Hide the mouse when idle</source>
+        <translation>鼠标空闲时自动隐藏</translation>
+    </message>
+    <message>
+        <source>Show fullscreen controls hint</source>
+        <translation>显示全屏控制提示</translation>
+    </message>
+    <message>
+        <source>Use system title bar</source>
+        <translation>使用系统标题栏</translation>
+    </message>
+    <message>
+        <source>Updates</source>
+        <translation>更新</translation>
+    </message>
+    <message>
+        <source>Check for updates when Lichii starts</source>
+        <translation>Lichii 启动时检查更新</translation>
+    </message>
+    <message>
+        <source>Update channel</source>
+        <translation>更新通道</translation>
+    </message>
+    <message>
+        <source>Dark</source>
+        <translation>深色</translation>
+    </message>
+    <message>
+        <source>Light</source>
+        <translation>浅色</translation>
+    </message>
+    <message>
+        <source>Look</source>
+        <translation>外观</translation>
+    </message>
+    <message>
+        <source>Background brightness</source>
+        <translation>背景亮度</translation>
+    </message>
+    <message>
+        <source>Start in Big Picture mode</source>
+        <translation>启动时进入大屏幕模式</translation>
+    </message>
+    <message>
+        <source>Bug reports</source>
+        <translation>错误报告</translation>
+    </message>
+    <message>
+        <source>Log filter</source>
+        <translation>日志筛选</translation>
+    </message>
+    <message>
+        <source>Extended logging</source>
+        <translation>扩展日志记录</translation>
+    </message>
+    <message>
+        <source>Write the log on every line</source>
+        <translation>逐行写入日志</translation>
+    </message>
+    <message>
+        <source>Keeps the log after a crash</source>
+        <translation>崩溃后保留日志</translation>
+    </message>
+    <message>
+        <source>Show the log in a console</source>
+        <translation>在控制台中显示日志</translation>
+    </message>
+    <message>
+        <source>Hide your user name in logs</source>
+        <translation>在日志中隐藏用户名</translation>
+    </message>
+    <message>
+        <source>Send automatic reports</source>
+        <translation>发送自动报告</translation>
+    </message>
+    <message>
+        <source>View</source>
+        <translation>查看</translation>
+    </message>
+    <message>
+        <source>Deleted</source>
+        <translation>已删除</translation>
+    </message>
+    <message>
+        <source>Copy ID</source>
+        <translation>复制 ID</translation>
+    </message>
+    <message>
+        <source>Graphics preset</source>
+        <translation>图形预设</translation>
+    </message>
+    <message>
+        <source>Custom graphics settings</source>
+        <translation>自定义图形设置</translation>
+    </message>
+    <message>
+        <source>Fullscreen when a game starts</source>
+        <translation>游戏启动时进入全屏</translation>
+    </message>
+    <message>
+        <source>New profile</source>
+        <translation>新建配置</translation>
+    </message>
+    <message>
+        <source>Save profile</source>
+        <translation>保存配置</translation>
+    </message>
+    <message>
+        <source>All players</source>
+        <translation>所有玩家</translation>
+    </message>
+    <message>
+        <source>Rumble mode</source>
+        <translation>震动模式</translation>
+    </message>
+    <message>
+        <source>Vibration options</source>
+        <translation>震动选项</translation>
+    </message>
+    <message>
+        <source>Motion and touch</source>
+        <translation>体感与触控</translation>
+    </message>
+    <message>
+        <source>Left body</source>
+        <translation>左侧主体</translation>
+    </message>
+    <message>
+        <source>Left buttons</source>
+        <translation>左侧按键</translation>
+    </message>
+    <message>
+        <source>Right body</source>
+        <translation>右侧主体</translation>
+    </message>
+    <message>
+        <source>Right buttons</source>
+        <translation>右侧按键</translation>
+    </message>
+    <message>
+        <source>Microphone volume</source>
+        <translation>麦克风音量</translation>
+    </message>
+    <message>
+        <source>Input level</source>
+        <translation>输入电平</translation>
+    </message>
+    <message>
+        <source>Move up</source>
+        <translation>上移</translation>
+    </message>
+    <message>
+        <source>Move down</source>
+        <translation>下移</translation>
+    </message>
+    <message>
+        <source>Scan subfolders</source>
+        <translation>扫描子文件夹</translation>
+    </message>
+    <message>
+        <source>Built-in location</source>
+        <translation>内置位置</translation>
+    </message>
+    <message>
+        <source>Subfolders</source>
+        <translation>子文件夹</translation>
+    </message>
+    <message>
+        <source>Subfolders scanned</source>
+        <translation>已扫描子文件夹</translation>
+    </message>
+    <message>
+        <source>Select game folder</source>
+        <translation>选择游戏文件夹</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureFilesystem</name>
