@@ -2843,6 +2843,107 @@ Off (accurate): the game waits for every shader, so nothing is ever missing, but
         <source>Use system title bar</source>
         <translation>使用系统标题栏</translation>
     </message>
+    <message>
+        <location filename="../../src/qt_common/config/shared_translation.cpp" line="110"/>
+        <source>Compile parts of 64-bit games before they run. Requires the shared multicore Dynarmic cache. Increases startup time and memory use.</source>
+        <translation>在游戏运行前预编译 64 位游戏的部分代码。需要启用共享的 Dynarmic 多核缓存。此操作会增加启动时间和内存占用。</translation>
+    </message>
+    <message>
+        <location filename="../../src/qt_common/config/shared_translation.cpp" line="114"/>
+        <source>When a game thread keeps yielding with nothing else to run, briefly gives its host CPU core away instead of spinning.
+Saves CPU time and power, but on hosts that lower their clocks with the load it can cost some frame pacing.</source>
+        <translation>当游戏线程持续让出执行权且没有其他任务可运行时，短暂释放其所在的主机 CPU 核心，而不是让线程持续空转。
+这样可以节省 CPU 时间和电力；但在负载降低时会自动降频的设备上，可能影响帧 pacing（帧节奏）。</translation>
+    </message>
+    <message>
+        <location filename="../../src/qt_common/config/shared_translation.cpp" line="198"/>
+        <source>Rate of the Switch 2 VSync event that games start their frames on (default 60 Hz).
+Above 60 Hz most games run too fast; use it with a game patch that follows real time, such as "FPS Unlock (built-in)" for Ocarina of Time or Tears of the Kingdom.
+Takes effect when a game starts.</source>
+        <translation>游戏开始绘制每一帧时所依据的 Switch 2 垂直同步（VSync）事件频率（默认 60 Hz）。
+高于 60 Hz 时，大多数游戏会运行得过快；请搭配遵循真实时间的游戏补丁使用，例如《时之笛》或《王国之泪》的内置“FPS 解锁”补丁。
+重新启动游戏后生效。</translation>
+    </message>
+    <message>
+        <location filename="../../src/qt_common/config/shared_translation.cpp" line="207"/>
+        <source>Replaces Ocarina of Time's native upscaler using scene depth and camera motion. Works on any supported Vulkan GPU. NVIDIA DLSS takes precedence when enabled and available. RCAS Sharpness controls sharpening. Takes effect when a game starts.</source>
+        <translation>利用场景深度和摄像机运动信息，替代《时之笛》原生的超分辨率算法。适用于所有受支持的 Vulkan GPU。启用且可用时，NVIDIA DLSS 优先使用。RCAS 锐度用于控制锐化程度。
+启动游戏后生效。</translation>
+    </message>
+    <message>
+        <location filename="../../src/qt_common/config/shared_translation.cpp" line="314"/>
+        <source>Caps how often the game presents, so the game itself runs at this rate. 0 leaves the frame rate to the game and the display.</source>
+        <translation>限制游戏提交画面的频率，因此游戏本身也会以此帧率运行。设为 0 则由游戏和显示器决定帧率。</translation>
+    </message>
+    <message>
+        <location filename="../../src/qt_common/config/shared_translation.cpp" line="331"/>
+        <source>Lichii Optical Flow Frame Generation is built in and runs on any GPU.
+FlyHigh needs a compatible Vulkan driver and a one-time model download. It falls back to Lichii Optical Flow when unavailable.
+NVIDIA DLSS Frame Generation (Windows only) needs a GeForce RTX 40 series or newer GPU (3x and 4x need an RTX 50 series), Hardware-accelerated GPU scheduling on in Windows' graphics settings, "Use NVIDIA DLSS" on and NVIDIA's files from the NVIDIA DLSS panel. It takes the game's depth and motion vectors from the DLSS evaluation, so it runs in The Legend of Zelda: Ocarina of Time only, docked, with DLSS as its upscaler. Other games, and scRGB HDR output, use Lichii Optical Flow Frame Generation instead.
+VSync is off while it runs. Choosing it takes effect when a game starts.</source>
+        <translation>Lichii 光流帧生成内置于程序中，可在任何 GPU 上运行。
+FlyHigh 需要兼容的 Vulkan 驱动，并且首次使用时需要下载模型。不可用时会自动回退到 Lichii 光流帧生成。
+NVIDIA DLSS 帧生成（仅限 Windows）需要 GeForce RTX 40 系列或更新显卡（3 倍和 4 倍帧生成需要 RTX 50 系列）、在 Windows 图形设置中开启硬件加速 GPU 计划、开启“使用 NVIDIA DLSS”，并从 NVIDIA DLSS 面板获取所需文件。它会使用 DLSS 评估得到的游戏深度和运动矢量，因此仅在底座模式下、以 DLSS 作为超分辨率算法运行《塞尔达传说：时之笛》。其他游戏以及 scRGB HDR 输出会改用 Lichii 光流帧生成。
+运行期间 VSync 会关闭。选择此选项后，重新启动游戏生效。</translation>
+    </message>
+    <message>
+        <location filename="../../src/qt_common/config/shared_translation.cpp" line="347"/>
+        <source>Pixels that have not changed for several frames, such as a HUD, are shown as they are instead of being interpolated.</source>
+        <translation>对于连续数帧都没有变化的像素（例如 HUD 界面），直接显示原始内容，不进行帧插值。</translation>
+    </message>
+    <message>
+        <location filename="../../src/qt_common/config/shared_translation.cpp" line="350"/>
+        <source>Refines fast motion above 1280 px wide on 800 lines instead of 400. Costs more GPU time per pair.</source>
+        <translation>在宽度超过 1280 像素时，将快速运动区域的处理行数从 400 提高到 800，以改善画面效果。每对生成帧需要消耗更多 GPU 时间。</translation>
+    </message>
+    <message>
+        <location filename="../../src/qt_common/config/shared_translation.cpp" line="353"/>
+        <source>Windows only: Lichii's GPU work goes ahead of other programs', so the generated frames reach the screen in time. Needs no administrator rights.</source>
+        <translation>仅限 Windows：提高 Lichii 的 GPU 任务优先级，使生成的帧能够及时显示。无需管理员权限。</translation>
+    </message>
+    <message>
+        <location filename="../../src/qt_common/config/shared_translation.cpp" line="412"/>
+        <source>Pins the emulator's GPU threads to dedicated physical CPU cores and keeps the emulated CPU cores off them.
+Can hurt performance on CPUs with few cores. On Linux, a CPU of 4 cores with 8 threads, such as the Steam Deck's, gives only the back GPU thread a core of its own. Skipped on other CPUs with fewer than 6 physical performance cores.
+On Linux, when GameMode 1.8 or later is in use it undoes this within seconds: turn off GameMode in the emulator's settings, or set both pin_cores=no and park_cores=no under [cpu] in gamemode.ini.
+Windows and Linux only. Takes effect when a game starts.</source>
+        <translation>将模拟器的 GPU 线程固定到专用物理 CPU 核心，并避免模拟 CPU 核心占用这些核心。
+在核心数量较少的 CPU 上可能降低性能。在 Linux 上，对于 Steam Deck 这类 4 核 8 线程 CPU，只会为 GPU 后台线程单独分配一个核心。其他物理性能核心少于 6 个的 CPU 将跳过此设置。
+在 Linux 上，如果正在使用 GameMode 1.8 或更高版本，此设置会在数秒内被 GameMode 撤销：请在模拟器设置中关闭 GameMode，或在 gamemode.ini 的 [cpu] 部分将 pin_cores=no 和 park_cores=no 都设为 no。
+仅限 Windows 和 Linux。启动游戏后生效。</translation>
+    </message>
+    <message>
+        <location filename="../../src/qt_common/config/shared_translation.cpp" line="471"/>
+        <source>Forces the game to use its native 30 FPS mode at normal game speed. Takes effect after restarting the game.</source>
+        <translation>强制游戏以正常速度使用原生 30 FPS 模式。重新启动游戏后生效。</translation>
+    </message>
+    <message>
+        <location filename="../../src/qt_common/config/shared_translation.cpp" line="483"/>
+        <source>Lets the game adjust between 30 and 60 FPS using whole-frame timing to maintain normal game speed. Takes effect after restarting the game and takes precedence over the 30 FPS mode.</source>
+        <translation>允许游戏在 30 至 60 FPS 之间调整，并通过整帧计时保持正常游戏速度。重新启动游戏后生效，且优先于 30 FPS 模式。</translation>
+    </message>
+    <message>
+        <location filename="../../src/qt_common/config/shared_translation.cpp" line="500"/>
+        <source>The GPU render thread records Vulkan commands off the GPU back thread, so the two run side by side on Switch 2 games.
+Takes effect after restarting the game.</source>
+        <translation>GPU 渲染线程独立于 GPU 后台线程录制 Vulkan 命令，使两者能够在 Switch 2 游戏中并行运行。
+重新启动游戏后生效。</translation>
+    </message>
+    <message>
+        <location filename="../../src/qt_common/config/shared_translation.cpp" line="581"/>
+        <source>Shows a corner popup in fullscreen while shaders are building. When turned off, exit fullscreen and expand the in-game bar if collapsed to view shader progress.</source>
+        <translation>全屏运行时，在着色器编译期间显示屏幕角落的弹出提示。关闭此选项后，如需查看着色器编译进度，请退出全屏，并在游戏内工具栏处于折叠状态时将其展开。</translation>
+    </message>
+    <message>
+        <location filename="../../src/qt_common/config/shared_translation.cpp" line="587"/>
+        <source>Stable offers the numbered releases. Nightly offers the newest untested build of nx2, rebuilt when it changes, checked every 4 hours.</source>
+        <translation>Stable 通道提供带版本号的正式发行版。Nightly 通道提供 nx2 最新的未经测试构建；代码有变化时会重新构建，并每 4 小时检查一次更新。</translation>
+    </message>
+    <message>
+        <location filename="../../src/qt_common/config/shared_translation.cpp" line="590"/>
+        <source>Lets the window manager draw the title bar and window controls. Applies after a restart.</source>
+        <translation>允许窗口管理器绘制标题栏和窗口控制按钮。重新启动程序后生效。</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureApplets</name>
