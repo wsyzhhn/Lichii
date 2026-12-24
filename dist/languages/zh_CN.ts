@@ -7888,6 +7888,98 @@ Current values are %1% and %2% respectively.</source>
       <source>Looking for a banner…</source>
       <translation>正在查找横幅图片…</translation>
     </message>
+    <message>
+      <source>Upload an image or enable online lookup.</source>
+      <translation>请上传图片或启用在线查找。</translation>
+    </message>
+    <message>
+      <source>Only what you change here differs from global.</source>
+      <translation>此处仅覆盖与全局设置不同的项目。</translation>
+    </message>
+    <message>
+      <source>Choose a saved profile for each slot. Button mapping is in global Controls.</source>
+      <translation>为每个玩家槽位选择已保存的配置档。按键映射请在全局“控制器”设置中调整。</translation>
+    </message>
+    <message>
+      <source>How this game looks in your library. Icons go into the game file.</source>
+      <translation>设置游戏在游戏库中的显示效果。图标将写入游戏文件。</translation>
+    </message>
+    <message>
+      <source>How this game looks in your library. Stays on this PC.</source>
+      <translation>设置游戏在游戏库中的显示效果。仅保存在本机。</translation>
+    </message>
+    <message>
+      <source>Turn mods, cheats, updates and DLC on per game. Changes apply next launch.</source>
+      <translation>为此游戏单独启用 Mod、金手指、更新和 DLC。更改将在下次启动时生效。</translation>
+    </message>
+    <message>
+      <source>Reset all is unavailable while emulation runs.</source>
+      <translation>模拟运行期间无法重置全部设置。</translation>
+    </message>
+    <message>
+      <source>Reset game settings?</source>
+      <translation>要重置游戏设置吗？</translation>
+    </message>
+    <message>
+      <source>Opens the saves for the applicable profile.</source>
+      <translation>打开当前配置档对应的存档目录。</translation>
+    </message>
+    <message>
+      <source>Unavailable for files without a game title ID.</source>
+      <translation>没有游戏 Title ID 的文件无法使用此功能。</translation>
+    </message>
+    <message>
+      <source>Mario Kart World</source>
+      <translation>马力欧卡丁车 世界</translation>
+    </message>
+    <message>
+      <source>AMD FSR 3.1 upscaling</source>
+      <translation>AMD FSR 3.1 超分辨率</translation>
+    </message>
+    <message>
+      <source>Pick a compatible language and region if a game starts in the wrong locale</source>
+      <translation>如果游戏启动时语言或地区不正确，请选择兼容的语言和地区。</translation>
+    </message>
+    <message>
+      <source>Hypervisor requires multicore.</source>
+      <translation>Hypervisor 需要启用多核模拟。</translation>
+    </message>
+    <message>
+      <source>Uses your global settings.</source>
+      <translation>使用全局设置。</translation>
+    </message>
+    <message>
+      <source>Uses your global settings, except 1 change. Presets never overwrite these.</source>
+      <translation>使用全局设置，但有 1 项例外。预设不会覆盖这些自定义设置。</translation>
+    </message>
+    <message>
+      <source>Uses your global settings, except %n changes. Presets never overwrite these.</source>
+      <translation>使用全局设置，但有 %n 项例外。预设不会覆盖这些自定义设置。</translation>
+    </message>
+    <message>
+      <source>%1 file</source>
+      <translation>%1 个文件</translation>
+    </message>
+    <message>
+      <source>Lichii is looking for an icon. Wait for detection before closing Game Settings.</source>
+      <translation>Lichii 正在查找图标。请等待检测完成后再关闭游戏设置。</translation>
+    </message>
+    <message>
+      <source>Automatic artwork is off: turn it on in Settings, Library, Advanced.</source>
+      <translation>自动获取美术图片已关闭。请前往“设置 → 游戏库 → 高级”启用。</translation>
+    </message>
+    <message>
+      <source>Global clears resolution, scaling filter, anti-aliasing and frame generation </source>
+      <translation>全局设置会清除分辨率、缩放滤镜、抗锯齿和帧生成</translation>
+    </message>
+    <message>
+      <source>Select a PNG, JPEG, BMP or WebP image up to 8 MiB, </source>
+      <translation>选择 PNG、JPEG、BMP 或 WebP 图片，文件大小不得超过 8 MiB，</translation>
+    </message>
+    <message>
+      <source>Downloaded automatically, for the SteamGridDB game you chose.</source>
+      <translation>根据你选择的 SteamGridDB 游戏自动下载。</translation>
+    </message>
 </context>
 <context>
     <name>ConfigurePerGameAddons</name>
@@ -8065,6 +8157,30 @@ Once deleted, these can NOT be recovered. Are you 100% sure you want to delete t
     <message>
       <source>Detecting icon…</source>
       <translation>正在检测图标…</translation>
+    </message>
+    <message>
+      <source>Icons you pick are written into the NUP file when you close Game </source>
+      <translation>关闭游戏设置时，所选图标将写入 NUP 文件</translation>
+    </message>
+    <message>
+      <source>Icons you pick are written into the NX archive when you close Game </source>
+      <translation>关闭游戏设置时，所选图标将写入 NX 归档文件</translation>
+    </message>
+    <message>
+      <source>Icons you pick are saved for this PC only: %1 files are never </source>
+      <translation>所选图标仅保存在本机：不会修改 %1 文件</translation>
+    </message>
+    <message>
+      <source>The artwork could not be removed. Game Settings remains </source>
+      <translation>无法移除美术图片。游戏设置窗口将保持打开</translation>
+    </message>
+    <message>
+      <source>The artwork could not be saved. Game Settings remains </source>
+      <translation>无法保存美术图片。游戏设置窗口将保持打开</translation>
+    </message>
+    <message>
+      <source>The game name could not be saved. Game Settings remains open </source>
+      <translation>无法保存游戏名称。游戏设置窗口仍保持打开</translation>
     </message>
 </context>
 <context>
