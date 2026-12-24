@@ -4255,6 +4255,347 @@ Off (accurate): the game waits for every shader, so nothing is ever missing, but
         <source>Start a test and speak to check the input level</source>
         <translation>开始测试并说话，以检查输入电平</translation>
     </message>
+
+    <message>
+        <source>Global settings</source>
+        <translation>全局设置</translation>
+    </message>
+    <message>
+        <source>Frame rate</source>
+        <translation>帧率</translation>
+    </message>
+    <message>
+        <source>Advanced graphics</source>
+        <translation>高级图形</translation>
+    </message>
+    <message>
+        <source>UI</source>
+        <translation>界面</translation>
+    </message>
+    <message>
+        <source>Volume</source>
+        <translation>音量</translation>
+    </message>
+    <message>
+        <source>Mute</source>
+        <translation>静音</translation>
+    </message>
+    <message>
+        <source>Vulkan</source>
+        <translation>Vulkan</translation>
+    </message>
+    <message>
+        <source>Graphics API</source>
+        <translation>图形 API</translation>
+    </message>
+    <message>
+        <source>GPU</source>
+        <translation>GPU</translation>
+    </message>
+    <message>
+        <source>Max FPS</source>
+        <translation>最大 FPS</translation>
+    </message>
+    <message>
+        <source>Type</source>
+        <translation>类型</translation>
+    </message>
+    <message>
+        <source>Shaders</source>
+        <translation>着色器</translation>
+    </message>
+    <message>
+        <source>Video</source>
+        <translation>视频</translation>
+    </message>
+    <message>
+        <source>Performance</source>
+        <translation>性能</translation>
+    </message>
+    <message>
+        <source>Hacks</source>
+        <translation>兼容性修改</translation>
+    </message>
+    <message>
+        <source>Fix bloom effects</source>
+        <translation>修复泛光效果</translation>
+    </message>
+    <message>
+        <source>Vibration</source>
+        <translation>震动</translation>
+    </message>
+    <message>
+        <source>Motion</source>
+        <translation>体感</translation>
+    </message>
+    <message>
+        <source>Keyboard</source>
+        <translation>键盘</translation>
+    </message>
+    <message>
+        <source>Mouse</source>
+        <translation>鼠标</translation>
+    </message>
+    <message>
+        <source>Ring Controller</source>
+        <translation>Ring-Con 控制器</translation>
+    </message>
+    <message>
+        <source>Infrared Camera</source>
+        <translation>红外摄像头</translation>
+    </message>
+    <message>
+        <source>Other</source>
+        <translation>其他</translation>
+    </message>
+    <message>
+        <source>Controller navigation</source>
+        <translation>控制器导航</translation>
+    </message>
+    <message>
+        <source>Requires restarting Lichii</source>
+        <translation>需要重新启动 Lichii</translation>
+    </message>
+    <message>
+        <source>Microphone</source>
+        <translation>麦克风</translation>
+    </message>
+    <message>
+        <source>Console</source>
+        <translation>主机</translation>
+    </message>
+    <message>
+        <source>Core</source>
+        <translation>核心</translation>
+    </message>
+    <message>
+        <source>Users</source>
+        <translation>用户</translation>
+    </message>
+    <message>
+        <source>When a game starts</source>
+        <translation>游戏启动时</translation>
+    </message>
+    <message>
+        <source>LAN play</source>
+        <translation>局域网联机</translation>
+    </message>
+    <message>
+        <source>Host redirect</source>
+        <translation>主机重定向</translation>
+    </message>
+    <message>
+        <source>Host names</source>
+        <translation>主机名称</translation>
+    </message>
+    <message>
+        <source>Server address</source>
+        <translation>服务器地址</translation>
+    </message>
+    <message>
+        <source>CA certificate</source>
+        <translation>CA 证书</translation>
+    </message>
+    <message>
+        <source>Block all other network access</source>
+        <translation>阻止所有其他网络访问</translation>
+    </message>
+    <message>
+        <source>NAND</source>
+        <translation>NAND</translation>
+    </message>
+    <message>
+        <source>Caching</source>
+        <translation>缓存</translation>
+    </message>
+    <message>
+        <source>Amiibo editor</source>
+        <translation>Amiibo 编辑器</translation>
+    </message>
+    <message>
+        <source>Controller configuration</source>
+        <translation>控制器配置</translation>
+    </message>
+    <message>
+        <source>Player select</source>
+        <translation>玩家选择</translation>
+    </message>
+    <message>
+        <source>Software keyboard</source>
+        <translation>软件键盘</translation>
+    </message>
+    <message>
+        <source>Mii Edit</source>
+        <translation>Mii 编辑</translation>
+    </message>
+    <message>
+        <source>Online web</source>
+        <translation>在线网页</translation>
+    </message>
+    <message>
+        <source>Photo viewer</source>
+        <translation>图片查看器</translation>
+    </message>
+    <message>
+        <source>Offline web</source>
+        <translation>离线网页</translation>
+    </message>
+    <message>
+        <source>Clear</source>
+        <translation>清除</translation>
+    </message>
+    <message>
+        <source>Unsaved progress is lost when a game stops</source>
+        <translation>停止游戏会丢失所有未保存的进度</translation>
+    </message>
+    <message>
+        <source>The game waits while you use another window</source>
+        <translation>切换到其他窗口时，游戏将暂停等待</translation>
+    </message>
+    <message>
+        <source>Show shader building popup in fullscreen</source>
+        <translation>全屏时显示着色器编译弹窗</translation>
+    </message>
+    <message>
+        <source>Your desktop draws the title bar. Restart Lichii to apply.</source>
+        <translation>标题栏由桌面环境绘制。重新启动 Lichii 后生效。</translation>
+    </message>
+    <message>
+        <source>Gamemode</source>
+        <translation>游戏模式</translation>
+    </message>
+    <message>
+        <source>Force X11</source>
+        <translation>强制使用 X11</translation>
+    </message>
+    <message>
+        <source>Linux, when Wayland misbehaves</source>
+        <translation>适用于 Wayland 表现异常时的 Linux 环境</translation>
+    </message>
+    <message>
+        <source>Game folders</source>
+        <translation>游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Screenshots</source>
+        <translation>屏幕截图</translation>
+    </message>
+    <message>
+        <source>Game list</source>
+        <translation>游戏列表</translation>
+    </message>
+    <message>
+        <source>First line</source>
+        <translation>第一行</translation>
+    </message>
+    <message>
+        <source>Second line</source>
+        <translation>第二行</translation>
+    </message>
+    <message>
+        <source>Add-ons column</source>
+        <translation>附加内容列</translation>
+    </message>
+    <message>
+        <source>Size column</source>
+        <translation>大小列</translation>
+    </message>
+    <message>
+        <source>Format column</source>
+        <translation>格式列</translation>
+    </message>
+    <message>
+        <source>Play time column</source>
+        <translation>游玩时间列</translation>
+    </message>
+    <message>
+        <source>Show game banner</source>
+        <translation>显示游戏横幅</translation>
+    </message>
+    <message>
+        <source>Show console badges</source>
+        <translation>显示主机标记</translation>
+    </message>
+    <message>
+        <source>Download artwork automatically</source>
+        <translation>自动下载游戏美术图</translation>
+    </message>
+    <message>
+        <source>SteamGridDB API key</source>
+        <translation>SteamGridDB API 密钥</translation>
+    </message>
+    <message>
+        <source>Username</source>
+        <translation>用户名</translation>
+    </message>
+    <message>
+        <source>Discord Presence</source>
+        <translation>Discord 状态显示</translation>
+    </message>
+    <message>
+        <source>Show Current Game in your Discord Status</source>
+        <translation>在 Discord 状态中显示当前游戏</translation>
+    </message>
+    <message>
+        <source>Default</source>
+        <translation>默认</translation>
+    </message>
+    <message>
+        <source>Generate</source>
+        <translation>生成</translation>
+    </message>
+    <message>
+        <source>Logging</source>
+        <translation>日志记录</translation>
+    </message>
+    <message>
+        <source>Debugger</source>
+        <translation>调试器</translation>
+    </message>
+    <message>
+        <source>Port</source>
+        <translation>端口</translation>
+    </message>
+    <message>
+        <source>Homebrew</source>
+        <translation>自制软件</translation>
+    </message>
+    <message>
+        <source>Automatic</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Barrier feedback loops</source>
+        <translation>屏障反馈循环</translation>
+    </message>
+    <message>
+        <source>Dump ExeFS</source>
+        <translation>导出 ExeFS</translation>
+    </message>
+    <message>
+        <source>Connected</source>
+        <translation>已连接</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>无</translation>
+    </message>
+    <message>
+        <source>Strength</source>
+        <translation>强度</translation>
+    </message>
+    <message>
+        <source>Touchscreen</source>
+        <translation>触摸屏</translation>
+    </message>
+    <message>
+        <source>User NAND</source>
+        <translation>用户 NAND</translation>
+    </message>
+    <message>
+        <source>System NAND</source>
+        <translation>系统 NAND</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureFilesystem</name>
@@ -11294,6 +11635,127 @@ Remove and sign out those sign-ins? Keep them if the profiles are in another NAN
     <message>
         <source>Exit anyway</source>
         <translation>仍然退出</translation>
+    </message>
+
+    <message>
+        <source>Capture</source>
+        <translation>截图</translation>
+    </message>
+    <message>
+        <source>Console mode</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>GPU accuracy</source>
+        <translation>GPU 精度</translation>
+    </message>
+    <message>
+        <source>Anti-aliasing</source>
+        <translation>抗锯齿</translation>
+    </message>
+    <message>
+        <source>Frame generation</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>Post-processing</source>
+        <translation>后期处理</translation>
+    </message>
+    <message>
+        <source>Audio</source>
+        <translation>音频</translation>
+    </message>
+    <message>
+        <source>Volume down</source>
+        <translation>降低音量</translation>
+    </message>
+    <message>
+        <source>Volume up</source>
+        <translation>提高音量</translation>
+    </message>
+    <message>
+        <source>Emulation speed</source>
+        <translation>模拟速度</translation>
+    </message>
+    <message>
+        <source>Rescan library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Session status</source>
+        <translation>会话状态</translation>
+    </message>
+    <message>
+        <source>Install</source>
+        <translation>安装</translation>
+    </message>
+    <message>
+        <source>Done</source>
+        <translation>完成</translation>
+    </message>
+    <message>
+        <source>Scale: %1×</source>
+        <translation>缩放：%1×</translation>
+    </message>
+    <message>
+        <source>Speed %1%</source>
+        <translation>速度 %1%</translation>
+    </message>
+    <message>
+        <source>%1h %2m played</source>
+        <translation>已游玩 %1 小时 %2 分钟</translation>
+    </message>
+    <message>
+        <source>%1m played</source>
+        <translation>已游玩 %1 分钟</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开启</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Unavailable</source>
+        <translation>不可用</translation>
+    </message>
+    <message>
+        <source>%1 (idle)</source>
+        <translation>%1（空闲）</translation>
+    </message>
+    <message>
+        <source>No</source>
+        <translation>否</translation>
+    </message>
+    <message>
+        <source>Don't show again</source>
+        <translation>不再显示</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation>停止</translation>
+    </message>
+    <message>
+        <source>Dump RomFS</source>
+        <translation>导出 RomFS</translation>
+    </message>
+    <message>
+        <source>Firmware: %1</source>
+        <translation>固件：%1</translation>
+    </message>
+    <message>
+        <source>%1 ×%2</source>
+        <translation>%1 × %2</translation>
+    </message>
+    <message>
+        <source>%1 Auto</source>
+        <translation>%1 自动</translation>
     </message>
 </context>
 <context>
