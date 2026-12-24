@@ -8240,6 +8240,670 @@ Current values are %1% and %2% respectively.</source>
       <source>Downloaded automatically, for the SteamGridDB game you chose.</source>
       <translation>根据你选择的 SteamGridDB 游戏自动下载。</translation>
     </message>
+    <message>
+        <source>Artwork</source>
+        <translation>游戏封面</translation>
+    </message>
+    <message>
+        <source>Add-ons</source>
+        <translation>附加内容</translation>
+    </message>
+    <message>
+        <source>Frame rate</source>
+        <translation>帧率</translation>
+    </message>
+    <message>
+        <source>Advanced graphics</source>
+        <translation>高级图形</translation>
+    </message>
+    <message>
+        <source>Global settings</source>
+        <translation>全局设置</translation>
+    </message>
+    <message>
+        <source>Remove the custom configuration for %1 and return to global settings? Other games and saves are not affected.</source>
+        <translation>删除 %1 的自定义配置并恢复为全局设置？这不会影响其他游戏或存档。</translation>
+    </message>
+    <message>
+        <source>Reset game</source>
+        <translation>重置游戏设置</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>取消</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>打开文件夹</translation>
+    </message>
+    <message>
+        <source>Save data</source>
+        <translation>存档数据</translation>
+    </message>
+    <message>
+        <source>Save data folder</source>
+        <translation>存档文件夹</translation>
+    </message>
+    <message>
+        <source>Add folder</source>
+        <translation>添加文件夹</translation>
+    </message>
+    <message>
+        <source>Browse the Mod Store</source>
+        <translation>浏览 Mod 商店</translation>
+    </message>
+    <message>
+        <source>Mods and cheats</source>
+        <translation>模组与金手指</translation>
+    </message>
+    <message>
+        <source>Updates and DLC</source>
+        <translation>更新与 DLC</translation>
+    </message>
+    <message>
+        <source>Game version</source>
+        <translation>游戏版本</translation>
+    </message>
+    <message>
+        <source>Installed</source>
+        <translation>已安装</translation>
+    </message>
+    <message>
+        <source>Player %1 profile</source>
+        <translation>玩家 %1 配置</translation>
+    </message>
+    <message>
+        <source>If a profile no longer exists, Lichii falls back to its usual input configuration.</source>
+        <translation>如果配置文件已不存在，Lichii 将回退到常规输入配置。</translation>
+    </message>
+    <message>
+        <source>Airplane mode</source>
+        <translation>飞行模式</translation>
+    </message>
+    <message>
+        <source>Games see no network at all</source>
+        <translation>游戏将完全无法访问网络</translation>
+    </message>
+    <message>
+        <source>Picture</source>
+        <translation>画面</translation>
+    </message>
+    <message>
+        <source>Textures &amp; video</source>
+        <translation>纹理与视频</translation>
+    </message>
+    <message>
+        <source>Effects</source>
+        <translation>特效</translation>
+    </message>
+    <message>
+        <source>Vulkan</source>
+        <translation>Vulkan</translation>
+    </message>
+    <message>
+        <source>Anti-aliasing</source>
+        <translation>抗锯齿</translation>
+    </message>
+    <message>
+        <source>Scaling filter</source>
+        <translation>缩放滤镜</translation>
+    </message>
+    <message>
+        <source>RCAS sharpness</source>
+        <translation>RCAS 锐度</translation>
+    </message>
+    <message>
+        <source>Aspect ratio</source>
+        <translation>宽高比</translation>
+    </message>
+    <message>
+        <source>Fullscreen mode</source>
+        <translation>全屏模式</translation>
+    </message>
+    <message>
+        <source>Graphics API</source>
+        <translation>图形 API</translation>
+    </message>
+    <message>
+        <source>GPU</source>
+        <translation>GPU</translation>
+    </message>
+    <message>
+        <source>Max FPS</source>
+        <translation>最大帧率</translation>
+    </message>
+    <message>
+        <source>Auto follows the game</source>
+        <translation>自动跟随游戏设置</translation>
+    </message>
+    <message>
+        <source>Display refresh rate</source>
+        <translation>显示器刷新率</translation>
+    </message>
+    <message>
+        <source>Refresh rate reported to Switch 2 games, not a second FPS cap.</source>
+        <translation>向 Switch 2 游戏报告的刷新率，不是另一项帧率上限。</translation>
+    </message>
+    <message>
+        <source>Frame pacing override</source>
+        <translation>帧节奏覆盖</translation>
+    </message>
+    <message>
+        <source>VSync</source>
+        <translation>垂直同步</translation>
+    </message>
+    <message>
+        <source>Upscaling</source>
+        <translation>超分辨率</translation>
+    </message>
+    <message>
+        <source>NVIDIA DLSS</source>
+        <translation>NVIDIA DLSS</translation>
+    </message>
+    <message>
+        <source>NVIDIA DLSS quality</source>
+        <translation>NVIDIA DLSS 质量</translation>
+    </message>
+    <message>
+        <source>NVIDIA DLSS model preset</source>
+        <translation>NVIDIA DLSS 模型预设</translation>
+    </message>
+    <message>
+        <source>FSR 4</source>
+        <translation>FSR 4</translation>
+    </message>
+    <message>
+        <source>Frame generation</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>Adds frames between rendered frames</source>
+        <translation>在已渲染的帧之间插入额外帧</translation>
+    </message>
+    <message>
+        <source>Type</source>
+        <translation>类型</translation>
+    </message>
+    <message>
+        <source>Multiplier</source>
+        <translation>倍数</translation>
+    </message>
+    <message>
+        <source>Target frame rate</source>
+        <translation>目标帧率</translation>
+    </message>
+    <message>
+        <source>Flow scale</source>
+        <translation>光流缩放</translation>
+    </message>
+    <message>
+        <source>Queue target</source>
+        <translation>队列目标</translation>
+    </message>
+    <message>
+        <source>Keep the HUD still</source>
+        <translation>保持 HUD 静止</translation>
+    </message>
+    <message>
+        <source>FlyHigh only</source>
+        <translation>仅 FlyHigh 支持</translation>
+    </message>
+    <message>
+        <source>Precise motion</source>
+        <translation>精确运动</translation>
+    </message>
+    <message>
+        <source>GPU priority</source>
+        <translation>GPU 优先级</translation>
+    </message>
+    <message>
+        <source>FlyHigh only. Windows only</source>
+        <translation>仅 FlyHigh 支持，仅限 Windows</translation>
+    </message>
+    <message>
+        <source>Async shader compilation</source>
+        <translation>异步着色器编译</translation>
+    </message>
+    <message>
+        <source>Less stutter, but objects may briefly disappear.</source>
+        <translation>可减少卡顿，但物体可能会短暂消失。</translation>
+    </message>
+    <message>
+        <source>Skip CPU inner invalidation</source>
+        <translation>跳过 CPU 内部失效处理</translation>
+    </message>
+    <message>
+        <source>Reduces CPU work but can cause games to hang.</source>
+        <translation>可减少 CPU 开销，但可能导致游戏卡死。</translation>
+    </message>
+    <message>
+        <source>GPU mode</source>
+        <translation>GPU 模式</translation>
+    </message>
+    <message>
+        <source>The first thing to try for missing effects</source>
+        <translation>遇到特效缺失时优先尝试此项</translation>
+    </message>
+    <message>
+        <source>DMA accuracy</source>
+        <translation>DMA 精度</translation>
+    </message>
+    <message>
+        <source>GPU fence behaviour</source>
+        <translation>GPU Fence 行为</translation>
+    </message>
+    <message>
+        <source>Shaders</source>
+        <translation>着色器</translation>
+    </message>
+    <message>
+        <source>Precache shaders before a game starts</source>
+        <translation>在游戏启动前预缓存着色器</translation>
+    </message>
+    <message>
+        <source>Build all cached shaders first</source>
+        <translation>先编译所有缓存的着色器</translation>
+    </message>
+    <message>
+        <source>Switch 2 draws with unbuilt shaders</source>
+        <translation>使用尚未编译的着色器进行 Switch 2 绘制</translation>
+    </message>
+    <message>
+        <source>Wait per frame</source>
+        <translation>逐帧等待</translation>
+    </message>
+    <message>
+        <source>Skip Switch 2 mesh draws with unbuilt shaders</source>
+        <translation>跳过使用未编译着色器的 Switch 2 网格绘制</translation>
+    </message>
+    <message>
+        <source>Textures and memory</source>
+        <translation>纹理与内存</translation>
+    </message>
+    <message>
+        <source>ASTC decoding</source>
+        <translation>ASTC 解码</translation>
+    </message>
+    <message>
+        <source>ASTC recompression</source>
+        <translation>ASTC 重新压缩</translation>
+    </message>
+    <message>
+        <source>VRAM use</source>
+        <translation>显存占用</translation>
+    </message>
+    <message>
+        <source>Anisotropic filtering</source>
+        <translation>各向异性过滤</translation>
+    </message>
+    <message>
+        <source>Video</source>
+        <translation>视频</translation>
+    </message>
+    <message>
+        <source>Video decoding (NVDEC)</source>
+        <translation>视频解码（NVDEC）</translation>
+    </message>
+    <message>
+        <source>Match video playback frame rate</source>
+        <translation>匹配视频播放帧率</translation>
+    </message>
+    <message>
+        <source>Sync and pacing</source>
+        <translation>同步与帧节奏</translation>
+    </message>
+    <message>
+        <source>Sync memory operations</source>
+        <translation>同步内存操作</translation>
+    </message>
+    <message>
+        <source>Reactive flushing</source>
+        <translation>响应式刷新</translation>
+    </message>
+    <message>
+        <source>Buffer history</source>
+        <translation>缓冲历史</translation>
+    </message>
+    <message>
+        <source>Compute pipelines</source>
+        <translation>计算管线</translation>
+    </message>
+    <message>
+        <source>Performance</source>
+        <translation>性能</translation>
+    </message>
+    <message>
+        <source>Force maximum GPU clocks</source>
+        <translation>强制 GPU 最高频率</translation>
+    </message>
+    <message>
+        <source>Render thread</source>
+        <translation>渲染线程</translation>
+    </message>
+    <message>
+        <source>Splits Vulkan recording onto a separate core</source>
+        <translation>将 Vulkan 命令录制任务分配到独立核心</translation>
+    </message>
+    <message>
+        <source>Hacks</source>
+        <translation>兼容性选项</translation>
+    </message>
+    <message>
+        <source>Changing these from their default may cause issues</source>
+        <translation>修改这些选项可能导致问题</translation>
+    </message>
+    <message>
+        <source>Fix bloom effects</source>
+        <translation>修复泛光效果</translation>
+    </message>
+    <message>
+        <source>GPU unswizzle</source>
+        <translation>GPU 纹理反排列</translation>
+    </message>
+    <message>
+        <source>Pin GPU threads to their own cores</source>
+        <translation>将 GPU 线程固定到独立核心</translation>
+    </message>
+    <message>
+        <source>HDR</source>
+        <translation>HDR</translation>
+    </message>
+    <message>
+        <source>HDR output</source>
+        <translation>HDR 输出</translation>
+    </message>
+    <message>
+        <source>HDR format</source>
+        <translation>HDR 格式</translation>
+    </message>
+    <message>
+        <source>Reference white</source>
+        <translation>参考白色亮度</translation>
+    </message>
+    <message>
+        <source>Peak brightness</source>
+        <translation>峰值亮度</translation>
+    </message>
+    <message>
+        <source>Post-processing</source>
+        <translation>后期处理</translation>
+    </message>
+    <message>
+        <source>Post-processing effects</source>
+        <translation>后期处理效果</translation>
+    </message>
+    <message>
+        <source>Vulkan extensions</source>
+        <translation>Vulkan 扩展</translation>
+    </message>
+    <message>
+        <source>Extended dynamic state</source>
+        <translation>扩展动态状态</translation>
+    </message>
+    <message>
+        <source>Mesh shaders</source>
+        <translation>网格着色器</translation>
+    </message>
+    <message>
+        <source>Sample shading</source>
+        <translation>样本着色</translation>
+    </message>
+    <message>
+        <source>Console mode</source>
+        <translation>主机模式</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>语言</translation>
+    </message>
+    <message>
+        <source>Region</source>
+        <translation>地区</translation>
+    </message>
+    <message>
+        <source>Time zone</source>
+        <translation>时区</translation>
+    </message>
+    <message>
+        <source>RNG seed</source>
+        <translation>随机数生成器种子</translation>
+    </message>
+    <message>
+        <source>CPU clocks</source>
+        <translation>CPU 频率</translation>
+    </message>
+    <message>
+        <source>GPU clocks</source>
+        <translation>GPU 频率</translation>
+    </message>
+    <message>
+        <source>Console</source>
+        <translation>主机</translation>
+    </message>
+    <message>
+        <source>Multicore CPU emulation</source>
+        <translation>多核 CPU 模拟</translation>
+    </message>
+    <message>
+        <source>Memory layout</source>
+        <translation>内存布局</translation>
+    </message>
+    <message>
+        <source>Slow speed</source>
+        <translation>低速</translation>
+    </message>
+    <message>
+        <source>Turbo speed</source>
+        <translation>加速</translation>
+    </message>
+    <message>
+        <source>Core</source>
+        <translation>核心</translation>
+    </message>
+    <message>
+        <source>Backend</source>
+        <translation>后端</translation>
+    </message>
+    <message>
+        <source>Accuracy</source>
+        <translation>精度</translation>
+    </message>
+    <message>
+        <source>Custom CPU ticks</source>
+        <translation>自定义 CPU 时钟周期</translation>
+    </message>
+    <message>
+        <source>Compile CPU code at startup</source>
+        <translation>启动时编译 CPU 代码</translation>
+    </message>
+    <message>
+        <source>For 64-bit games with shared multicore Dynarmic. Uses more time and memory at startup.</source>
+        <translation>适用于使用共享多核 Dynarmic 的 64 位游戏。启动时会占用更多时间和内存。</translation>
+    </message>
+    <message>
+        <source>Back off spinning threads</source>
+        <translation>降低忙等线程的优先占用</translation>
+    </message>
+    <message>
+        <source>Gives the host CPU core away when a guest thread spins on empty yields</source>
+        <translation>当来宾线程因空让出而持续忙等时，将宿主 CPU 核心让给其他任务</translation>
+    </message>
+    <message>
+        <source>Output engine</source>
+        <translation>输出引擎</translation>
+    </message>
+    <message>
+        <source>Output device</source>
+        <translation>输出设备</translation>
+    </message>
+    <message>
+        <source>Input device</source>
+        <translation>输入设备</translation>
+    </message>
+    <message>
+        <source>Volume</source>
+        <translation>音量</translation>
+    </message>
+    <message>
+        <source>Applet mode preference</source>
+        <translation>应用程序模式偏好</translation>
+    </message>
+    <message>
+        <source>NX archive</source>
+        <translation>NX 存档文件</translation>
+    </message>
+    <message>
+        <source>Clear the custom name to use the name from the game file.</source>
+        <translation>清除自定义名称后，将使用游戏文件中的名称。</translation>
+    </message>
+    <message>
+        <source>Your image.</source>
+        <translation>你选择的图片。</translation>
+    </message>
+    <message>
+        <source>Downloaded automatically.</source>
+        <translation>自动下载。</translation>
+    </message>
+    <message>
+        <source>No banner found. Choose another match or an image of your own.</source>
+        <translation>未找到横幅图片。请尝试其他匹配项，或自行选择图片。</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Low</source>
+        <translation>低</translation>
+    </message>
+    <message>
+        <source>Mid</source>
+        <translation>中</translation>
+    </message>
+    <message>
+        <source>High</source>
+        <translation>高</translation>
+    </message>
+    <message>
+        <source>Graphics preset</source>
+        <translation>图形预设</translation>
+    </message>
+    <message>
+        <source>Global clears resolution, scaling filter, anti-aliasing and frame generation overrides.</source>
+        <translation>选择“全局”会清除分辨率、缩放滤镜、抗锯齿和帧生成的单独覆盖设置。</translation>
+    </message>
+    <message>
+        <source>Custom</source>
+        <translation>自定义</translation>
+    </message>
+    <message>
+        <source>Global (%1)</source>
+        <translation>全局（%1）</translation>
+    </message>
+    <message>
+        <source>Currently detected version</source>
+        <translation>当前检测到的版本</translation>
+    </message>
+    <message>
+        <source>%1 · %2</source>
+        <translation>%1 · %2</translation>
+    </message>
+    <message>
+        <source>Embedded</source>
+        <translation>内置</translation>
+    </message>
+    <message>
+        <source>Unverified</source>
+        <translation>未经验证</translation>
+    </message>
+    <message>
+        <source>Update</source>
+        <translation>更新</translation>
+    </message>
+    <message>
+        <source>More for %1</source>
+        <translation>更多 %1 相关内容</translation>
+    </message>
+    <message>
+        <source>Local mod actions</source>
+        <translation>本地模组操作</translation>
+    </message>
+    <message>
+        <source>Remove</source>
+        <translation>移除</translation>
+    </message>
+    <message>
+        <source>Mod Store</source>
+        <translation>模组商店</translation>
+    </message>
+    <message>
+        <source>by %1</source>
+        <translation>作者：%1</translation>
+    </message>
+    <message>
+        <source>Browse</source>
+        <translation>浏览</translation>
+    </message>
+    <message>
+        <source>No Mod Store mods yet</source>
+        <translation>模组商店中暂无模组</translation>
+    </message>
+    <message>
+        <source>Mods you install from the Mod Store show here.</source>
+        <translation>从模组商店安装的模组会显示在这里。</translation>
+    </message>
+    <message>
+        <source>No mods yet</source>
+        <translation>暂无模组</translation>
+    </message>
+    <message>
+        <source>Add a folder or ZIP, or browse the Mod Store.</source>
+        <translation>添加文件夹或 ZIP 压缩包，也可以浏览模组商店。</translation>
+    </message>
+    <message>
+        <source>No updates or DLC</source>
+        <translation>暂无更新或 DLC</translation>
+    </message>
+    <message>
+        <source>Use Install update or DLC… in the game's menu.</source>
+        <translation>请使用游戏菜单中的“安装更新或 DLC…”功能。</translation>
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation>未知</translation>
+    </message>
+    <message>
+        <source>Icons you pick are written into the NUP file when you close Game Settings, so they show on every PC.</source>
+        <translation>关闭“游戏设置”时，你选择的图标会写入 NUP 文件，因此在每台电脑上都会显示。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are written into the NX archive when you close Game Settings, so they show on every PC.</source>
+        <translation>关闭“游戏设置”时，你选择的图标会写入 NX 存档文件，因此在每台电脑上都会显示。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: %1 files are never changed.</source>
+        <translation>你选择的图标仅保存在此电脑上：不会修改 %1 文件。</translation>
+    </message>
+    <message>
+        <source>game</source>
+        <translation>游戏</translation>
+    </message>
+    <message>
+        <source>Detecting icon…</source>
+        <translation>正在识别图标…</translation>
+    </message>
+    <message>
+        <source>The artwork could not be removed. Game Settings remains open so you can try again.</source>
+        <translation>无法移除封面图片。“游戏设置”窗口仍保持打开，你可以重试。</translation>
+    </message>
+    <message>
+        <source>The artwork could not be saved. Game Settings remains open so you can try again.</source>
+        <translation>无法保存封面图片。“游戏设置”窗口仍保持打开，你可以重试。</translation>
+    </message>
+    <message>
+        <source>The game name could not be saved. Game Settings remains open so you can try again.</source>
+        <translation>无法保存游戏名称。“游戏设置”窗口仍保持打开，你可以重试。</translation>
+    </message>
 </context>
 <context>
     <name>ConfigurePerGameAddons</name>
