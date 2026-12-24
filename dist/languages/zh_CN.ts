@@ -7799,6 +7799,11 @@ Once deleted, these can NOT be recovered. Are you 100% sure you want to delete t
         <source>This update is part of the NUP and cannot be disabled here.</source>
         <translation>此更新包含在 NUP 之中，无法在这里禁用。</translation>
     </message>
+
+    <message>
+        <source>Browse Mods</source>
+        <translation>浏览 Mod</translation>
+    </message>
 </context>
 <context>
     <name>ConfigurePostProcessing</name>
@@ -8278,6 +8283,23 @@ UUID: %2</translation>
         <source>Enable Ring-Con with Joy-Con driver</source>
         <translation>通过 Joy-Con 驱动启用 Ring-Con</translation>
     </message>
+
+    <message>
+        <source>Ring-Con</source>
+        <translation>Ring-Con</translation>
+    </message>
+    <message>
+        <source>Deadzone</source>
+        <translation>死区</translation>
+    </message>
+    <message>
+        <source>Sensor</source>
+        <translation>传感器</translation>
+    </message>
+    <message>
+        <source>Defaults</source>
+        <translation>默认值</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureSystem</name>
@@ -8369,6 +8391,31 @@ UUID: %2</translation>
         <location filename="../../src/lichii/configuration/configure_tas.ui" line="111"/>
         <source>...</source>
         <translation>...</translation>
+    </message>
+
+    <message>
+        <source>Enable TAS</source>
+        <translation>启用 TAS</translation>
+    </message>
+    <message>
+        <source>Loop the script</source>
+        <translation>循环播放脚本</translation>
+    </message>
+    <message>
+        <source>Show the recording dialog</source>
+        <translation>显示录制对话框</translation>
+    </message>
+    <message>
+        <source>Script folder</source>
+        <translation>脚本文件夹</translation>
+    </message>
+    <message>
+        <source>Browse…</source>
+        <translation>浏览…</translation>
+    </message>
+    <message>
+        <source>Reads controller input from scripts in the same format as TAS-nx scripts.&lt;br/&gt;For a more detailed explanation, please consult the user handbook.</source>
+        <translation>读取与 TAS-nx 脚本格式相同的控制器输入脚本。&lt;br/&gt;如需更详细的说明，请参阅用户手册。</translation>
     </message>
 </context>
 <context>
@@ -8725,6 +8772,15 @@ Drag points to change position, or double-click table cells to edit values.</sou
         <location line="+60"/>
         <source>%1 - not in this build</source>
         <translation>%1 — 此版本不包含</translation>
+    </message>
+
+    <message>
+        <source>Show Game Banner</source>
+        <translation>显示游戏横幅</translation>
+    </message>
+    <message>
+        <source>Show Console Badges</source>
+        <translation>显示主机标记</translation>
     </message>
 </context>
 <context>
