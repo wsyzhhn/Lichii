@@ -2901,6 +2901,11 @@ Off (accurate): the game waits for every shader, so nothing is ever missing, but
         <source>CPU settings are available only when game is not running.</source>
         <translation>只有当游戏不在运行时，CPU 设置才可用。</translation>
     </message>
+
+    <message>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;For debugging only.&lt;/span&gt;&lt;br/&gt;If you're not sure what these do, keep all of these enabled. &lt;br/&gt;These settings, when disabled, only take effect when CPU Debugging is enabled. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;仅供调试使用。&lt;/span&gt;&lt;br/&gt;如果你不确定这些选项的作用，请保持全部启用。&lt;br/&gt;只有启用 CPU 调试时，禁用这些设置才会生效。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureDebug</name>
@@ -3228,6 +3233,11 @@ Off (accurate): the game waits for every shader, so nothing is ever missing, but
         <location line="+36"/>
         <source>**This will be reset automatically when Lichii closes.</source>
         <translation>**Lichii 关闭时会自动重置。</translation>
+    </message>
+
+    <message>
+        <source>When checked, it will dump the recompiler's output SPIR-V binaries (.spv) under LogDir/shaders/. Inspect via SPIRV-Tools (spirv-dis / spirv-cross / spirv-val) or RenderDoc.</source>
+        <translation>勾选后，会将重编译器输出的 SPIR-V 二进制文件（.spv）导出到 LogDir/shaders/。可使用 SPIRV-Tools（spirv-dis / spirv-cross / spirv-val）或 RenderDoc 检查。</translation>
     </message>
 </context>
 <context>
