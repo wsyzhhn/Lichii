@@ -9405,6 +9405,139 @@ Please go to Configure -&gt; System -&gt; Network and make a selection.</source>
         <source>%1 games</source>
         <translation>%1 个游戏</translation>
     </message>
+
+    <message>
+        <source>Game actions</source>
+        <translation>游戏操作</translation>
+    </message>
+    <message>
+        <source>Play	Enter</source>
+        <translation>开始游戏	Enter</translation>
+    </message>
+    <message>
+        <source>Play with a custom setup</source>
+        <translation>使用自定义设置启动</translation>
+    </message>
+    <message>
+        <source>Play with global settings</source>
+        <translation>使用全局设置启动</translation>
+    </message>
+    <message>
+        <source>Game settings	Ctrl+E</source>
+        <translation>游戏设置	Ctrl+E</translation>
+    </message>
+    <message>
+        <source>Mods and cheats</source>
+        <translation>Mod 和作弊</translation>
+    </message>
+    <message>
+        <source>Transferable pipeline cache</source>
+        <translation>可转移的管线缓存</translation>
+    </message>
+    <message>
+        <source>Updates and DLC</source>
+        <translation>更新和 DLC</translation>
+    </message>
+    <message>
+        <source>Install update or DLC…</source>
+        <translation>安装更新或 DLC…</translation>
+    </message>
+    <message>
+        <source>Remove installed update</source>
+        <translation>移除已安装的更新</translation>
+    </message>
+    <message>
+        <source>Remove all installed DLC</source>
+        <translation>移除所有已安装的 DLC</translation>
+    </message>
+    <message>
+        <source>Archive</source>
+        <translation>归档</translation>
+    </message>
+    <message>
+        <source>Convert to NUP…</source>
+        <translation>转换为 NUP…</translation>
+    </message>
+    <message>
+        <source>Convert to NX…</source>
+        <translation>转换为 NX…</translation>
+    </message>
+    <message>
+        <source>Dump NUP…</source>
+        <translation>导出 NUP…</translation>
+    </message>
+    <message>
+        <source>Edit title and icon…</source>
+        <translation>编辑标题和图标…</translation>
+    </message>
+    <message>
+        <source>Manage NX archive</source>
+        <translation>管理 NX 归档</translation>
+    </message>
+    <message>
+        <source>Add update or DLC…</source>
+        <translation>添加更新或 DLC…</translation>
+    </message>
+    <message>
+        <source>Remove update or DLC…</source>
+        <translation>移除更新或 DLC…</translation>
+    </message>
+    <message>
+        <source>Add to desktop</source>
+        <translation>添加到桌面</translation>
+    </message>
+    <message>
+        <source>Desktop</source>
+        <translation>桌面</translation>
+    </message>
+    <message>
+        <source>Applications menu</source>
+        <translation>应用程序菜单</translation>
+    </message>
+    <message>
+        <source>Add to favourites	F</source>
+        <translation>添加到收藏夹	F</translation>
+    </message>
+    <message>
+        <source>Copy title ID</source>
+        <translation>复制 Title ID</translation>
+    </message>
+    <message>
+        <source>Dump and verify</source>
+        <translation>导出并验证</translation>
+    </message>
+    <message>
+        <source>Set play time</source>
+        <translation>设置游玩时间</translation>
+    </message>
+    <message>
+        <source>Remove play time</source>
+        <translation>移除游玩时间</translation>
+    </message>
+    <message>
+        <source>Verify integrity</source>
+        <translation>验证完整性</translation>
+    </message>
+    <message>
+        <source>Artwork</source>
+        <translation>游戏美术图</translation>
+    </message>
+    <message>
+        <source>Clear favourites</source>
+        <translation>清除收藏夹</translation>
+    </message>
+    <message>
+        <source>Remove from library	Del</source>
+        <translation>从游戏库中移除	Del</translation>
+    </message>
+    <message>
+        <source>Remove data</source>
+        <translation>移除数据</translation>
+    </message>
+    <message>
+        <source>No games in your library yet</source>
+        <translation>游戏库中还没有游戏</translation>
+    </message>
 </context>
 <context>
     <name>GameListItemCompat</name>
@@ -9521,6 +9654,11 @@ Please go to Configure -&gt; System -&gt; Network and make a selection.</source>
         <location filename="../../src/lichii/game/search_field.cpp" line="123"/>
         <source>Enter pattern to filter</source>
         <translation>搜索游戏</translation>
+    </message>
+
+    <message>
+        <source>Clear search</source>
+        <translation>清除搜索</translation>
     </message>
 </context>
 <context>
@@ -17265,6 +17403,63 @@ Try again without the recipe? The game still runs from the NX archive, but the o
         <source>about %n minute(s)</source>
         <translation>约 %n 分钟</translation>
     </message>
+
+    <message>
+        <source>The NX tools need nxformat.dll next to the Lichii executable.
+
+%1</source>
+        <translation>NX 工具需要 nxformat.dll 与 Lichii 可执行文件放在同一目录中。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Updates and DLC</source>
+        <translation>更新和 DLC</translation>
+    </message>
+    <message>
+        <source>Base game · v%1</source>
+        <translation>基础游戏 · v%1</translation>
+    </message>
+    <message>
+        <source>DLC · %1</source>
+        <translation>DLC · %1</translation>
+    </message>
+    <message>
+        <source>Update v%1</source>
+        <translation>更新 v%1</translation>
+    </message>
+    <message>
+        <source>Version %1</source>
+        <translation>版本 %1</translation>
+    </message>
+    <message>
+        <source>Remove %1?</source>
+        <translation>要移除 %1 吗？</translation>
+    </message>
+    <message>
+        <source>%1 was removed from the NX archive.</source>
+        <translation>已从 NX 归档中移除 %1。</translation>
+    </message>
+    <message>
+        <source>Saving into the NX archive</source>
+        <translation>正在保存到 NX 归档</translation>
+    </message>
+    <message>
+        <source>Preparing</source>
+        <translation>正在准备</translation>
+    </message>
+    <message>
+        <source>Finishing</source>
+        <translation>正在完成</translation>
+    </message>
+    <message>
+        <source>%1 · %2 elapsed</source>
+        <translation>%1 · 已用时 %2</translation>
+    </message>
+    <message>
+        <source>Saved into the NX archive</source>
+        <translation>已保存到 NX 归档</translation>
+    </message>
 </context>
 
 
@@ -19264,6 +19459,30 @@ Try again without the recipe? The game still runs from the NX archive, but the o
     <message>
         <source>Enable</source>
         <translation>启用</translation>
+    </message>
+</context>
+
+<context>
+    <name>GameTree</name>
+    <message>
+        <source>Not played yet</source>
+        <translation>尚未游玩</translation>
+    </message>
+    <message>
+        <source>%1h %2m</source>
+        <translation>%1 小时 %2 分钟</translation>
+    </message>
+    <message>
+        <source>%1m</source>
+        <translation>%1 分钟</translation>
+    </message>
+    <message>
+        <source>%1 played</source>
+        <translation>已游玩 %1</translation>
+    </message>
+    <message>
+        <source>Columns</source>
+        <translation>列</translation>
     </message>
 </context>
 </TS>
