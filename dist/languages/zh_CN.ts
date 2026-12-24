@@ -9247,6 +9247,14 @@ Once deleted, these can NOT be recovered. Are you 100% sure you want to delete t
       <source>by %1</source>
       <translation>作者：%1</translation>
     </message>
+    <message>
+        <source>Failed to install the following mods:
+\t%1
+Check the log for details.</source>
+        <translation>以下模组安装失败：
+\t%1
+请查看日志了解详细信息。</translation>
+    </message>
 </context>
 <context>
     <name>ConfigurePostProcessing</name>
