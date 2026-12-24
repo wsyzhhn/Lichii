@@ -22678,6 +22678,10 @@ Try again without the recipe? The game still runs from the NX archive, but the o
         <source>%1, %2 left</source>
         <translation>%1，剩余 %2</translation>
     </message>
+    <message>
+        <source>Short stutters are normal while this runs. The next launch precaches them.</source>
+        <translation>运行期间出现短暂卡顿属于正常现象。下次启动时会对这些着色器进行预缓存。</translation>
+    </message>
 </context>
 
 <context>
