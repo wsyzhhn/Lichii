@@ -15946,6 +15946,11 @@ Error code: %2.</source>
         <source>Could not commit to %1.</source>
         <translation>无法提交到 %1。</translation>
     </message>
+
+    <message>
+        <source>Release notes</source>
+        <translation>发行说明</translation>
+    </message>
 </context>
 <context>
     <name>CompatibilityReporting::Dialog</name>
