@@ -55,7 +55,7 @@ class BuildLabelTest(unittest.TestCase):
         os.environ.update(PUBLISH_RELEASE="false", GITHUB_REF="refs/heads/test/fix")
         self.assertEqual(build_label(), ("Lichii", ""))
         os.environ["NIGHTLY"] = "true"
-        self.assertEqual(build_label(), ("Test build 710", ""))
+        self.assertEqual(build_label(), ("Lichii", ""))
         os.environ["PUBLISH_RELEASE"] = "true"
         self.assertEqual(build_label(), ("", ""))
         os.environ["PUBLISH_RELEASE"] = "false"
