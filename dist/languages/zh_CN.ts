@@ -10649,6 +10649,343 @@ Remove and sign out those sign-ins? Keep them if the profiles are in another NAN
 
 要移除并登出这些登录吗？如果这些账户档案在另一个 NAND 文件夹里，请保留它们。</translation>
     </message>
+
+    <message>
+        <source>Big Picture Mode</source>
+        <translation>大屏幕模式</translation>
+    </message>
+    <message>
+        <source>In-game Menu</source>
+        <translation>游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Quick controls</source>
+        <translation>快捷控制</translation>
+    </message>
+    <message>
+        <source>Renderer</source>
+        <translation>渲染器</translation>
+    </message>
+    <message>
+        <source>Scaling filter</source>
+        <translation>缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Cycle anti-aliasing</source>
+        <translation>切换抗锯齿</translation>
+    </message>
+    <message>
+        <source>Enable frame generation</source>
+        <translation>启用帧生成</translation>
+    </message>
+    <message>
+        <source>FlyHigh settings</source>
+        <translation>FlyHigh 设置</translation>
+    </message>
+    <message>
+        <source>Enable effects</source>
+        <translation>启用特效</translation>
+    </message>
+    <message>
+        <source>Configure Effects…</source>
+        <translation>配置特效…</translation>
+    </message>
+    <message>
+        <source>Reset volume</source>
+        <translation>重置音量</translation>
+    </message>
+    <message>
+        <source>Toggle speed limit</source>
+        <translation>切换速度限制</translation>
+    </message>
+    <message>
+        <source>Firmware not installed</source>
+        <translation>尚未安装固件</translation>
+    </message>
+    <message>
+        <source>No recent messages</source>
+        <translation>没有最近消息</translation>
+    </message>
+    <message>
+        <source>Emulation</source>
+        <translation>模拟</translation>
+    </message>
+    <message>
+        <source>View</source>
+        <translation>查看</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Send Logs...</source>
+        <translation>报告错误并发送日志…</translation>
+    </message>
+    <message>
+        <source>Report a Bug and Save Logs...</source>
+        <translation>报告错误并保存日志…</translation>
+    </message>
+    <message>
+        <source>This game does not support the requested Joy-Con layout.</source>
+        <translation>此游戏不支持所请求的 Joy-Con 布局。</translation>
+    </message>
+    <message>
+        <source>Could not apply the requested Joy-Con layout.</source>
+        <translation>无法应用所请求的 Joy-Con 布局。</translation>
+    </message>
+    <message>
+        <source>Joy-Cons split across P1 and P2</source>
+        <translation>Joy-Con 分配给玩家 1 和玩家 2</translation>
+    </message>
+    <message>
+        <source>Joy-Cons joined on P1</source>
+        <translation>Joy-Con 合并并分配给玩家 1</translation>
+    </message>
+    <message>
+        <source>Install firmware</source>
+        <translation>安装固件</translation>
+    </message>
+    <message>
+        <source>From your own console dump</source>
+        <translation>使用从自己的主机导出的文件</translation>
+    </message>
+    <message>
+        <source>From a folder</source>
+        <translation>从文件夹导入</translation>
+    </message>
+    <message>
+        <source>The folder with the .nca files</source>
+        <translation>包含 .nca 文件的文件夹</translation>
+    </message>
+    <message>
+        <source>From a ZIP</source>
+        <translation>从 ZIP 文件导入</translation>
+    </message>
+    <message>
+        <source>A zipped firmware dump</source>
+        <translation>已压缩的固件导出文件</translation>
+    </message>
+    <message>
+        <source>The next game starts when this finishes</source>
+        <translation>完成后将启动下一款游戏</translation>
+    </message>
+    <message>
+        <source>This game needs firmware</source>
+        <translation>此游戏需要固件</translation>
+    </message>
+    <message>
+        <source>Start anyway</source>
+        <translation>仍然启动</translation>
+    </message>
+    <message>
+        <source>Install firmware…</source>
+        <translation>安装固件…</translation>
+    </message>
+    <message>
+        <source>Content</source>
+        <translation>内容</translation>
+    </message>
+    <message>
+        <source>Full copy</source>
+        <translation>完整复制</translation>
+    </message>
+    <message>
+        <source>Folders only</source>
+        <translation>仅复制文件夹</translation>
+    </message>
+    <message>
+        <source>Mode</source>
+        <translation>模式</translation>
+    </message>
+    <message>
+        <source>Dump folder</source>
+        <translation>导出文件夹</translation>
+    </message>
+    <message>
+        <source>SD card (atmosphere)</source>
+        <translation>SD 卡（Atmosphère）</translation>
+    </message>
+    <message>
+        <source>Destination</source>
+        <translation>目标位置</translation>
+    </message>
+    <message>
+        <source>Dump</source>
+        <translation>导出</translation>
+    </message>
+    <message>
+        <source>What is this file?</source>
+        <translation>这是什么文件？</translation>
+    </message>
+    <message>
+        <source>An .nca needs a type before installing</source>
+        <translation>安装前必须指定 .nca 文件的类型</translation>
+    </message>
+    <message>
+        <source>In most instances, the default 'Game' is fine.</source>
+        <translation>大多数情况下，使用默认的“游戏”类型即可。</translation>
+    </message>
+    <message>
+        <source>Install Update or DLC</source>
+        <translation>安装更新或 DLC</translation>
+    </message>
+    <message>
+        <source>Different Game</source>
+        <translation>其他游戏</translation>
+    </message>
+    <message>
+        <source>Installing %1 of %2</source>
+        <translation>正在安装第 %1 项，共 %2 项</translation>
+    </message>
+    <message>
+        <source>Nothing was installed</source>
+        <translation>未安装任何内容</translation>
+    </message>
+    <message>
+        <source>File "%1" not found</source>
+        <translation>找不到文件“%1”</translation>
+    </message>
+    <message>
+        <source>Returning to the library</source>
+        <translation>正在返回游戏库</translation>
+    </message>
+    <message>
+        <source>Hardware requirements not met</source>
+        <translation>未满足硬件要求</translation>
+    </message>
+    <message>
+        <source>Missing Lichii Account</source>
+        <translation>缺少 Lichii 账户</translation>
+    </message>
+    <message>
+        <source>Unable to open the URL "%1".</source>
+        <translation>无法打开网址“%1”。</translation>
+    </message>
+    <message>
+        <source>Guide</source>
+        <translation>指南</translation>
+    </message>
+    <message>
+        <source>Running game</source>
+        <translation>正在运行的游戏</translation>
+    </message>
+    <message>
+        <source>Mod Store</source>
+        <translation>Mod 商店</translation>
+    </message>
+    <message>
+        <source>Wait for the game library to finish loading before browsing mods.</source>
+        <translation>请等待游戏库加载完成后再浏览 Mod。</translation>
+    </message>
+    <message>
+        <source>The selected file could not be opened</source>
+        <translation>无法打开所选文件</translation>
+    </message>
+    <message>
+        <source>Export Settings</source>
+        <translation>导出设置</translation>
+    </message>
+    <message>
+        <source>Import Settings</source>
+        <translation>导入设置</translation>
+    </message>
+    <message>
+        <source>Resume conversion</source>
+        <translation>继续转换</translation>
+    </message>
+    <message>
+        <source>Resume</source>
+        <translation>继续</translation>
+    </message>
+    <message>
+        <source>Base game</source>
+        <translation>基础游戏</translation>
+    </message>
+    <message>
+        <source>Update %1</source>
+        <translation>更新 %1</translation>
+    </message>
+    <message>
+        <source>DLC %1</source>
+        <translation>DLC %1</translation>
+    </message>
+    <message>
+        <source>Add-on content</source>
+        <translation>附加内容</translation>
+    </message>
+    <message>
+        <source>This game cannot be read.</source>
+        <translation>无法读取此游戏。</translation>
+    </message>
+    <message>
+        <source>This game cannot be converted: %1</source>
+        <translation>无法转换此游戏：%1</translation>
+    </message>
+    <message>
+        <source>Update</source>
+        <translation>更新</translation>
+    </message>
+    <message>
+        <source>DLC</source>
+        <translation>DLC</translation>
+    </message>
+    <message>
+        <source>Step 1 of 2 · Reading the game</source>
+        <translation>第 1 步，共 2 步 · 正在读取游戏</translation>
+    </message>
+    <message>
+        <source>Step 2 of 2 · Packing the NUP</source>
+        <translation>第 2 步，共 2 步 · 正在打包 NUP</translation>
+    </message>
+    <message>
+        <source>Stop the game before changing its file.</source>
+        <translation>更改游戏文件前，请先停止游戏。</translation>
+    </message>
+    <message>
+        <source>Edit title and icon</source>
+        <translation>编辑标题和图标</translation>
+    </message>
+    <message>
+        <source>Saving into the NUP</source>
+        <translation>正在保存到 NUP</translation>
+    </message>
+    <message>
+        <source>Saved into the NUP</source>
+        <translation>已保存到 NUP</translation>
+    </message>
+    <message>
+        <source>Saving into the NUP failed</source>
+        <translation>保存到 NUP 失败</translation>
+    </message>
+    <message>
+        <source>Speed unlocked</source>
+        <translation>速度限制已解除</translation>
+    </message>
+    <message>
+        <source>Speed locked to 100% for online play</source>
+        <translation>联机游戏时速度锁定为 100%</translation>
+    </message>
+    <message>
+        <source>Close Lichii?</source>
+        <translation>关闭 Lichii？</translation>
+    </message>
+    <message>
+        <source>The game is still running. Any unsaved progress will be lost.</source>
+        <translation>游戏仍在运行。所有未保存的进度都将丢失。</translation>
+    </message>
+    <message>
+        <source>Stop the game?</source>
+        <translation>停止游戏？</translation>
+    </message>
+    <message>
+        <source>Any unsaved progress will be lost.</source>
+        <translation>所有未保存的进度都将丢失。</translation>
+    </message>
+    <message>
+        <source>Exit anyway?</source>
+        <translation>仍要退出吗？</translation>
+    </message>
+    <message>
+        <source>Exit anyway</source>
+        <translation>仍然退出</translation>
+    </message>
 </context>
 <context>
     <name>MigrationWorker</name>
