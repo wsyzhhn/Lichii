@@ -14699,37 +14699,37 @@ Install them anyway?</source>
     </message>
     <message numerus="yes">
         <source>%n new</source>
-        <translation numerus="yes">
+        <translation>
             <numerusform>新增 %n 项</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n replaced</source>
-        <translation numerus="yes">
+        <translation>
             <numerusform>替换 %n 项</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n partly installed</source>
-        <translation numerus="yes">
+        <translation>
             <numerusform>部分安装 %n 项</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n failed</source>
-        <translation numerus="yes">
+        <translation>
             <numerusform>失败 %n 项</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Installed %n file(s)</source>
-        <translation numerus="yes">
+        <translation>
             <numerusform>已安装 %n 个文件</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Installed part of %n file(s)</source>
-        <translation numerus="yes">
+        <translation>
             <numerusform>已部分安装 %n 个文件</numerusform>
         </translation>
     </message>
