@@ -26,6 +26,13 @@ on:
         description: Build for the nightly channel; with publish_release, update today's nightly pre-release or roll over on a new UTC day (nx2 only)
         type: boolean
         default: false
+      build_target:
+        description: Select which platform to build. The default is the Windows x64 PGO release binary.
+        type: choice
+        options:
+          - windows-x86_64-pgo
+          - all
+        default: windows-x86_64-pgo
   push:
     branches:
       - nx2-experimental
@@ -186,7 +193,7 @@ jobs:
       # A pgo_train run builds only the PGO entries. The runner is looked up from the platform
       # above, because an include entry for a platform the list leaves out would add it back.
       matrix:
-        platform: ${{ fromJSON(inputs.pgo_train && '["linux-x86_64-pgo","windows-x86_64-pgo"]' || '["linux-x86_64","linux-x86_64-pgo","windows-x86_64","windows-x86_64-pgo","linux-aarch64","macos-arm64"]') }}
+        platform: ${{ fromJSON(inputs.pgo_train && '["linux-x86_64-pgo","windows-x86_64-pgo"]' || (inputs.build_target == 'all' && '["linux-x86_64","linux-x86_64-pgo","windows-x86_64","windows-x86_64-pgo","linux-aarch64","macos-arm64"]' || '["windows-x86_64-pgo"]')) }}
         include:
           # Linux x86-64 PGO builds the same programs with clang against eglantine.profdata (see
           # docs/CI.md). Eden's profile (Eden-CI/PGO) comes from Switch 1 games: with it Mario
