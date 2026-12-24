@@ -7813,6 +7813,15 @@ Once deleted, these can NOT be recovered. Are you 100% sure you want to delete t
         <source>Browse Mods</source>
         <translation>浏览 Mod</translation>
     </message>
+
+    <message>
+        <source>Update (%1)</source>
+        <translation>更新（%1）</translation>
+    </message>
+    <message>
+        <source>This update is part of the game file.</source>
+        <translation>此更新已包含在游戏文件中。</translation>
+    </message>
 </context>
 <context>
     <name>ConfigurePostProcessing</name>
