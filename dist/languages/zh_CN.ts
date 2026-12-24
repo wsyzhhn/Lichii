@@ -3946,6 +3946,315 @@ Off (accurate): the game waits for every shader, so nothing is ever missing, but
         <source>Select game folder</source>
         <translation>选择游戏文件夹</translation>
     </message>
+
+    <message>
+        <source>For 64-bit games with shared multicore Dynarmic. Uses more time and memory at startup.</source>
+        <translation>适用于使用共享多核 Dynarmic 的 64 位游戏。会增加启动时的时间和内存开销。</translation>
+    </message>
+    <message>
+        <source>Gives the host CPU core away when a guest thread spins on empty yields</source>
+        <translation>当客户线程因空让出而忙等时，将宿主 CPU 核心让出。</translation>
+    </message>
+    <message>
+        <source>Auto picks an available audio backend</source>
+        <translation>自动选择可用的音频后端</translation>
+    </message>
+    <message>
+        <source>Every game; a game can set its own</source>
+        <translation>应用于所有游戏；单个游戏可以单独设置</translation>
+    </message>
+    <message>
+        <source>RCAS sharpness</source>
+        <translation>RCAS 锐化强度</translation>
+    </message>
+    <message>
+        <source>Refresh rate reported to Switch 2 games, not a second FPS cap.</source>
+        <translation>向 Switch 2 游戏报告的刷新率，不会额外限制 FPS。</translation>
+    </message>
+    <message>
+        <source>Frame pacing override</source>
+        <translation>帧节奏覆盖</translation>
+    </message>
+    <message>
+        <source>Overrides the host presenter. Auto follows Max FPS.</source>
+        <translation>覆盖宿主呈现器。自动模式会跟随最大 FPS。</translation>
+    </message>
+    <message>
+        <source>NVIDIA DLSS quality</source>
+        <translation>NVIDIA DLSS 质量</translation>
+    </message>
+    <message>
+        <source>NVIDIA DLSS model preset</source>
+        <translation>NVIDIA DLSS 模型预设</translation>
+    </message>
+    <message>
+        <source>Multiplier</source>
+        <translation>倍数</translation>
+    </message>
+    <message>
+        <source>Flow scale</source>
+        <translation>光流缩放</translation>
+    </message>
+    <message>
+        <source>With Auto off, set the scale manually</source>
+        <translation>关闭自动后，可手动设置缩放比例</translation>
+    </message>
+    <message>
+        <source>Queue target</source>
+        <translation>队列目标</translation>
+    </message>
+    <message>
+        <source>FlyHigh only</source>
+        <translation>仅 FlyHigh 可用</translation>
+    </message>
+    <message>
+        <source>FlyHigh only. More GPU time per pair</source>
+        <translation>仅 FlyHigh 可用。为每一对帧分配更多 GPU 时间</translation>
+    </message>
+    <message>
+        <source>FlyHigh only. Windows only</source>
+        <translation>仅 FlyHigh 可用。仅限 Windows</translation>
+    </message>
+    <message>
+        <source>The first thing to try for missing effects</source>
+        <translation>遇到特效缺失时，建议首先尝试此选项</translation>
+    </message>
+    <message>
+        <source>GPU fence behaviour</source>
+        <translation>GPU fence 行为</translation>
+    </message>
+    <message>
+        <source>Match video playback frame rate</source>
+        <translation>匹配视频播放帧率</translation>
+    </message>
+    <message>
+        <source>Intel Vulkan driver only</source>
+        <translation>仅适用于 Intel Vulkan 驱动</translation>
+    </message>
+    <message>
+        <source>Splits Vulkan recording onto a separate core</source>
+        <translation>将 Vulkan 命令录制任务分配到独立 CPU 核心</translation>
+    </message>
+    <message>
+        <source>Changing these from their default may cause issues</source>
+        <translation>将这些选项更改为非默认值可能导致问题</translation>
+    </message>
+    <message>
+        <source>For games with incorrect bloom</source>
+        <translation>适用于泛光效果异常的游戏</translation>
+    </message>
+    <message>
+        <source>Pin GPU threads to their own cores</source>
+        <translation>将 GPU 线程固定到独立 CPU 核心</translation>
+    </message>
+    <message>
+        <source>Needs an HDR-capable display and Vulkan</source>
+        <translation>需要支持 HDR 的显示器和 Vulkan</translation>
+    </message>
+    <message>
+        <source>Unavailable on macOS</source>
+        <translation>macOS 上不可用</translation>
+    </message>
+    <message>
+        <source>Restart the game after changing</source>
+        <translation>更改后请重新启动游戏</translation>
+    </message>
+    <message>
+        <source>Emulate analog with keyboard input</source>
+        <translation>使用键盘输入模拟摇杆</translation>
+    </message>
+    <message>
+        <source>Disables the web applet. Requires restarting Lichii.</source>
+        <translation>禁用网页小程序。需要重新启动 Lichii。</translation>
+    </message>
+    <message>
+        <source>Not needed for motion</source>
+        <translation>体感功能不需要此项</translation>
+    </message>
+    <message>
+        <source>JoyCon2Link Direct</source>
+        <translation>JoyCon2Link 直连</translation>
+    </message>
+    <message>
+        <source>Experimental. Requires restarting Lichii.</source>
+        <translation>实验性功能。需要重新启动 Lichii。</translation>
+    </message>
+    <message>
+        <source>Synchronise core speed</source>
+        <translation>同步核心频率</translation>
+    </message>
+    <message>
+        <source>Off is for diagnosing crashes</source>
+        <translation>关闭此项可用于排查崩溃问题</translation>
+    </message>
+    <message>
+        <source>Switch 1 games. Switch 2 games always get 12 GB.</source>
+        <translation>适用于 Switch 1 游戏。Switch 2 游戏始终使用 12 GB。</translation>
+    </message>
+    <message>
+        <source>Changes reach the running game after it restarts</source>
+        <translation>重启游戏后，更改才会生效</translation>
+    </message>
+    <message>
+        <source>Games see no network at all</source>
+        <translation>游戏将完全无法访问网络</translation>
+    </message>
+    <message>
+        <source>Find players on your network and in rooms</source>
+        <translation>在本地网络和房间中查找玩家</translation>
+    </message>
+    <message>
+        <source>Unavailable while a game runs</source>
+        <translation>游戏运行期间不可用</translation>
+    </message>
+    <message>
+        <source>Updates and DLC without installing them</source>
+        <translation>无需安装即可使用更新和 DLC</translation>
+    </message>
+    <message>
+        <source>Also scan game folders for updates and DLC</source>
+        <translation>同时扫描游戏文件夹中的更新和 DLC</translation>
+    </message>
+    <message>
+        <source>For updates and DLC kept next to the games</source>
+        <translation>用于存放在游戏文件旁边的更新和 DLC</translation>
+    </message>
+    <message>
+        <source>Picks for your GPU</source>
+        <translation>根据你的 GPU 推荐</translation>
+    </message>
+    <message>
+        <source>Older or integrated GPUs</source>
+        <translation>较旧或集成显卡</translation>
+    </message>
+    <message>
+        <source>Most gaming laptops</source>
+        <translation>大多数游戏笔记本电脑</translation>
+    </message>
+    <message>
+        <source>Desktop GPUs</source>
+        <translation>桌面显卡</translation>
+    </message>
+    <message>
+        <source>No GPU identified</source>
+        <translation>未识别到 GPU</translation>
+    </message>
+    <message>
+        <source>Run the first-start setup again: keys, firmware, folders</source>
+        <translation>重新运行首次启动设置：密钥、固件和文件夹</translation>
+    </message>
+    <message>
+        <source>Dark or Light</source>
+        <translation>深色或浅色</translation>
+    </message>
+    <message>
+        <source>Menus and settings. Games use System › Language.</source>
+        <translation>菜单和设置使用此语言。游戏语言由“系统 › 语言”控制。</translation>
+    </message>
+    <message>
+        <source>Play the Lichii intro animation when entering Big Picture mode</source>
+        <translation>进入大屏幕模式时播放 Lichii 开场动画</translation>
+    </message>
+    <message>
+        <source>Can only change while you are not hosting a public room</source>
+        <translation>仅在未主持公共房间时才能更改</translation>
+    </message>
+    <message>
+        <source>Where the Mod Store downloads mods from</source>
+        <translation>Mod 商店下载 Mod 的来源地址</translation>
+    </message>
+    <message>
+        <source>Mention an ID if you ask about a report</source>
+        <translation>咨询报告时请提供对应 ID</translation>
+    </message>
+    <message>
+        <source>Resets when Lichii closes</source>
+        <translation>关闭 Lichii 后重置</translation>
+    </message>
+    <message>
+        <source>For modders</source>
+        <translation>供 Mod 制作者使用</translation>
+    </message>
+    <message>
+        <source>Lets a debugger attach to the game</source>
+        <translation>允许调试器附加到游戏进程</translation>
+    </message>
+    <message>
+        <source>Needs the Vulkan SDK; slows everything</source>
+        <translation>需要 Vulkan SDK；会降低整体性能</translation>
+    </message>
+    <message>
+        <source>Change only when support asks</source>
+        <translation>仅在技术支持人员要求时更改</translation>
+    </message>
+    <message>
+        <source>A small anonymized report when a game crashes or doesn’t start</source>
+        <translation>游戏崩溃或无法启动时发送简短匿名报告</translation>
+    </message>
+    <message>
+        <source>Keeps a pipeline cache on disk</source>
+        <translation>在磁盘上保留管线缓存</translation>
+    </message>
+    <message>
+        <source>Use the driver pipeline cache</source>
+        <translation>使用驱动程序的管线缓存</translation>
+    </message>
+    <message>
+        <source>CPU fastmem, used with Unsafe CPU accuracy</source>
+        <translation>CPU 快速内存；与“不安全”CPU 精度模式配合使用</translation>
+    </message>
+    <message>
+        <source>Dump decompressed NSOs</source>
+        <translation>导出解压后的 NSO 文件</translation>
+    </message>
+    <message>
+        <source>%1: %2 resolution, %3, %4. Game overrides stay.</source>
+        <translation>%1：%2 分辨率，%3，%4。游戏单独设置的覆盖项保持不变。</translation>
+    </message>
+    <message>
+        <source>Replaces the upscaler a game ships with. Only what this PC supports.</source>
+        <translation>替换游戏自带的超分辨率方案。仅使用此电脑支持的方案。</translation>
+    </message>
+    <message>
+        <source>Select a binding, then press a controller button</source>
+        <translation>选择一个按键绑定，然后按下控制器上的对应按键</translation>
+    </message>
+    <message>
+        <source>Click a binding, then press the button on your controller</source>
+        <translation>点击一个按键绑定，然后按下控制器上的对应按键</translation>
+    </message>
+    <message>
+        <source>What the game sees</source>
+        <translation>游戏识别到的设备类型</translation>
+    </message>
+    <message>
+        <source>All players · Standard fallback per controller</source>
+        <translation>所有玩家 · 每个控制器使用标准回退设置</translation>
+    </message>
+    <message>
+        <source>Rumble strength for this player</source>
+        <translation>此玩家的震动强度</translation>
+    </message>
+    <message>
+        <source>Per-controller strength and tests</source>
+        <translation>分别设置各控制器的震动强度并进行测试</translation>
+    </message>
+    <message>
+        <source>UDP servers, touch from button</source>
+        <translation>UDP 服务器、按键触发触控</translation>
+    </message>
+    <message>
+        <source>The microphone games hear</source>
+        <translation>游戏使用的麦克风</translation>
+    </message>
+    <message>
+        <source>Gain applied to the input</source>
+        <translation>应用于输入信号的增益</translation>
+    </message>
+    <message>
+        <source>Start a test and speak to check the input level</source>
+        <translation>开始测试并说话，以检查输入电平</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureFilesystem</name>
