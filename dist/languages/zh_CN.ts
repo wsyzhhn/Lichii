@@ -2695,6 +2695,154 @@ Off (accurate): the game waits for every shader, so nothing is ever missing, but
         <source>Nightly</source>
         <translation>每夜版</translation>
     </message>
+    <message>
+        <source>Compile CPU code at startup</source>
+        <translation>启动时编译 CPU 代码</translation>
+    </message>
+    <message>
+        <source>Back off spinning threads</source>
+        <translation>降低自旋线程的运行频率</translation>
+    </message>
+    <message>
+        <source>Use the game's own DLSS</source>
+        <translation>使用游戏自带的 DLSS</translation>
+    </message>
+    <message>
+        <source>Frame rate limit (Switch 2):</source>
+        <translation>帧率限制（Switch 2）：</translation>
+    </message>
+    <message>
+        <source>RCAS Sharpness:</source>
+        <translation>RCAS 锐化度：</translation>
+    </message>
+    <message>
+        <source>Use AMD FSR 3.1 upscaling in Ocarina of Time</source>
+        <translation>在《塞尔达传说：时之笛》中使用 AMD FSR 3.1 超分辨率</translation>
+    </message>
+    <message>
+        <source>Use AMD FSR 4 in place of FSR 3.1</source>
+        <translation>使用 AMD FSR 4 替代 FSR 3.1</translation>
+    </message>
+    <message>
+        <source>Use NVIDIA DLSS in place of a game's DLSS (experimental)</source>
+        <translation>使用 NVIDIA DLSS 替代游戏自带的 DLSS（实验性）</translation>
+    </message>
+    <message>
+        <source>NVIDIA DLSS quality:</source>
+        <translation>NVIDIA DLSS 画质：</translation>
+    </message>
+    <message>
+        <source>NVIDIA DLSS model preset:</source>
+        <translation>NVIDIA DLSS 模型预设：</translation>
+    </message>
+    <message>
+        <source>Ocarina of Time anti-aliasing:</source>
+        <translation>《塞尔达传说：时之笛》抗锯齿：</translation>
+    </message>
+    <message>
+        <source>FPS Limit</source>
+        <translation>帧率限制</translation>
+    </message>
+    <message>
+        <source>Enable Frame Generation</source>
+        <translation>启用帧生成</translation>
+    </message>
+    <message>
+        <source>Frame Generation Type</source>
+        <translation>帧生成类型</translation>
+    </message>
+    <message>
+        <source>Frame Generation Multiplier</source>
+        <translation>帧生成倍数</translation>
+    </message>
+    <message>
+        <source>Target Frame Rate</source>
+        <translation>目标帧率</translation>
+    </message>
+    <message>
+        <source>Auto Flow Scale</source>
+        <translation>自动光流缩放</translation>
+    </message>
+    <message>
+        <source>Flow Scale</source>
+        <translation>光流缩放</translation>
+    </message>
+    <message>
+        <source>Queue Target</source>
+        <translation>队列目标</translation>
+    </message>
+    <message>
+        <source>Keep HUD Still (FlyHigh)</source>
+        <translation>保持 HUD 稳定（FlyHigh）</translation>
+    </message>
+    <message>
+        <source>Precise Motion (FlyHigh)</source>
+        <translation>精确运动（FlyHigh）</translation>
+    </message>
+    <message>
+        <source>GPU Priority (FlyHigh)</source>
+        <translation>GPU 优先级（FlyHigh）</translation>
+    </message>
+    <message>
+        <source>Dump Optical Flow</source>
+        <translation>转储光流数据</translation>
+    </message>
+    <message>
+        <source>Native compute write mark:</source>
+        <translation>原生计算写入标记：</translation>
+    </message>
+    <message>
+        <source>Pin GPU threads to their own cores</source>
+        <translation>将 GPU 线程固定到独立 CPU 核心</translation>
+    </message>
+    <message>
+        <source>Precache shaders before game start:</source>
+        <translation>游戏启动前预缓存着色器：</translation>
+    </message>
+    <message>
+        <source>Pipeline wait per frame (ms):</source>
+        <translation>每帧管线等待时间（毫秒）：</translation>
+    </message>
+    <message>
+        <source>Mario Kart World: 30 FPS mode</source>
+        <translation>《马力欧赛车：世界》30 FPS 模式</translation>
+    </message>
+    <message>
+        <source>Mario Kart World: dynamic FPS (experimental)</source>
+        <translation>《马力欧赛车：世界》动态帧率（实验性）</translation>
+    </message>
+    <message>
+        <source>Render thread</source>
+        <translation>渲染线程</translation>
+    </message>
+    <message>
+        <source>Airplane mode</source>
+        <translation>飞行模式</translation>
+    </message>
+    <message>
+        <source>Games see no network at all</source>
+        <translation>游戏将完全无法访问网络</translation>
+    </message>
+    <message>
+        <source>Show fullscreen controls hint</source>
+        <translation>显示全屏操作提示</translation>
+    </message>
+    <message>
+        <source>Shows the controls hint when entering fullscreen.</source>
+        <translation>进入全屏时显示操作提示。</translation>
+    </message>
+    <message>
+        <source>Show shader compilation toast</source>
+        <translation>显示着色器编译通知</translation>
+    </message>
+    <message>
+        <source>Update channel</source>
+        <translation>更新通道</translation>
+    </message>
+    <message>
+        <source>Use system title bar</source>
+        <translation>使用系统标题栏</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureApplets</name>
@@ -9151,6 +9299,46 @@ Drag points to change position, or double-click table cells to edit values.</sou
     <message>
         <source>Screenshots Path:</source>
         <translation>截图保存路径：</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Download artwork automatically</source>
+        <translation>自动下载游戏封面</translation>
+    </message>
+    <message>
+        <source>Looks up a banner for every game, and an icon for games without one, on steamgriddb.com. Art you choose yourself is never replaced, and art already downloaded is kept when this is off.</source>
+        <translation>在 steamgriddb.com 为每款游戏查找横幅；没有横幅的游戏则查找图标。不会替换你手动选择的图片；关闭此选项后，已下载的图片也会保留。</translation>
+    </message>
+    <message>
+        <source>SteamGridDB API key:</source>
+        <translation>SteamGridDB API 密钥：</translation>
+    </message>
+    <message>
+        <source>Optional. Without a key, artwork comes through a shared proxy that needs none. With your own key, Lichii asks steamgriddb.com directly.</source>
+        <translation>此项可选。不填写密钥时，将通过无需密钥的共享代理获取图片。使用自己的密钥时，Lichii 会直接向 steamgriddb.com 请求图片。</translation>
+    </message>
+    <message>
+        <source>&lt;a href=&quot;%1&quot;&gt;Get a key&lt;/a&gt;</source>
+        <translation>&lt;a href=&quot;%1&quot;&gt;获取密钥&lt;/a&gt;</translation>
+    </message>
+    <message>
+        <source>Select Screenshots Path...</source>
+        <translation>选择截图保存路径……</translation>
+    </message>
+    <message>
+        <source>%1 - not in this build</source>
+        <translation>%1 - 此版本未包含</translation>
+    </message>
+    <message>
+        <source>&lt;System&gt;</source>
+        <translation>&lt;跟随系统&gt;</translation>
+    </message>
+    <message>
+        <source>Auto (%1 x %2, %3 x %4)</source>
+        <translation>自动（%1 × %2，%3 × %4）</translation>
     </message>
 </context>
 <context>
