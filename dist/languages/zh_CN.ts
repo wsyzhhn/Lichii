@@ -19860,7 +19860,103 @@ Try again without the recipe? The game still runs from the NX archive, but the o
         <source>Tools &amp; Help</source>
         <translation>工具与帮助</translation>
     </message>
-    </context>
+        <message>
+        <source>Lichii</source>
+        <translation>Lichii</translation>
+    </message>
+    <message>
+        <source>Console</source>
+        <translation>主机</translation>
+    </message>
+    <message>
+        <source>All</source>
+        <translation>全部</translation>
+    </message>
+    <message>
+        <source>Switch 2</source>
+        <translation>Switch 2</translation>
+    </message>
+    <message>
+        <source>Switch 1</source>
+        <translation>Switch 1</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近游玩</translation>
+    </message>
+    <message>
+        <source>Name</source>
+        <translation>名称</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时长</translation>
+    </message>
+    <message>
+        <source>Size</source>
+        <translation>大小</translation>
+    </message>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>System</source>
+        <translation>系统</translation>
+    </message>
+    <message>
+        <source>Multiplayer</source>
+        <translation>联机</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Select</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+</context>
 <context>
     <name>SettingsPage</name>
     <message>
