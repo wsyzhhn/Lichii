@@ -20680,4 +20680,132 @@ Try again without the recipe? The game still runs from the NX archive, but the o
         <translation>服务器拒绝了此报告。</translation>
     </message>
 </context>
+
+<context>
+    <name>ControllerHints</name>
+    <message>
+        <source>D-pad</source>
+        <translation>方向键</translation>
+    </message>
+</context>
+
+<context>
+    <name>BigPictureNav</name>
+    <message>
+        <source>Adjust</source>
+        <translation>调整</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+    <message>
+        <source>Choose a game</source>
+        <translation>选择游戏</translation>
+    </message>
+    <message>
+        <source>Play</source>
+        <translation>开始游戏</translation>
+    </message>
+</context>
+
+<context>
+    <name>QDialog</name>
+    <message>
+        <source>Enter text</source>
+        <translation>输入文字</translation>
+    </message>
+    <message>
+        <source>Invalid input</source>
+        <translation>输入无效</translation>
+    </message>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+    <message>
+        <source>Move left</source>
+        <translation>左移</translation>
+    </message>
+    <message>
+        <source>Move right</source>
+        <translation>右移</translation>
+    </message>
+    <message>
+        <source>Space</source>
+        <translation>空格</translation>
+    </message>
+    <message>
+        <source>Return</source>
+        <translation>回车</translation>
+    </message>
+    <message>
+        <source>Choose</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Confirm</source>
+        <translation>确认</translation>
+    </message>
+</context>
+
+<context>
+    <name>FullscreenHint</name>
+    <message>
+        <source>Building 1 shader</source>
+        <translation>正在编译 1 个着色器</translation>
+    </message>
+    <message>
+        <source>Building %1 shaders</source>
+        <translation>正在编译 %1 个着色器</translation>
+    </message>
+    <message>
+        <source>Open the in-game menu</source>
+        <translation>打开游戏内菜单</translation>
+    </message>
+    <message>
+        <source>Leave fullscreen</source>
+        <translation>退出全屏</translation>
+    </message>
+    <message>
+        <source>· leave fullscreen</source>
+        <translation>· 退出全屏</translation>
+    </message>
+</context>
+
+<context>
+    <name>Hero</name>
+    <message>
+        <source>Play</source>
+        <translation>开始游戏</translation>
+    </message>
+    <message>
+        <source>Add game folder</source>
+        <translation>添加游戏文件夹</translation>
+    </message>
+    <message>
+        <source>Selected game actions</source>
+        <translation>所选游戏的操作</translation>
+    </message>
+    <message>
+        <source>Resize banner</source>
+        <translation>调整横幅大小</translation>
+    </message>
+    <message>
+        <source>Drag to resize the banner. Double-click to reset it.</source>
+        <translation>拖动以调整横幅大小。双击可恢复默认尺寸。</translation>
+    </message>
+    <message>
+        <source>Add your games</source>
+        <translation>添加你的游戏</translation>
+    </message>
+    <message>
+        <source>No games found</source>
+        <translation>未找到游戏</translation>
+    </message>
+    <message>
+        <source>Select a game</source>
+        <translation>选择游戏</translation>
+    </message>
+</context>
 </TS>
