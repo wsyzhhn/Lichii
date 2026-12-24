@@ -15220,6 +15220,47 @@ Choose which save both emulators should use. Replaced saves are kept as backups.
         <source>From Lichii</source>
         <translation>来自 Lichii</translation>
     </message>
+
+    <message>
+        <source>No save yet</source>
+        <translation>尚无存档</translation>
+    </message>
+    <message>
+        <source>today %1</source>
+        <translation>今天 %1</translation>
+    </message>
+    <message>
+        <source>Saved %1 · %2</source>
+        <translation>已保存 %1 · %2</translation>
+    </message>
+    <message>
+        <source>Share saves with Ryujinx</source>
+        <translation>与 Ryujinx 共用存档</translation>
+    </message>
+    <message>
+        <source>Both apps will use one save. The one you don’t pick is kept as a backup.</source>
+        <translation>两个应用将共用同一份存档。未选择的存档将作为备份保留。</translation>
+    </message>
+    <message>
+        <source>Ryujinx save %1</source>
+        <translation>Ryujinx 存档 %1</translation>
+    </message>
+    <message>
+        <source>Keep Lichii’s save</source>
+        <translation>保留 Lichii 的存档</translation>
+    </message>
+    <message>
+        <source>Keep Ryujinx’s save</source>
+        <translation>保留 Ryujinx 的存档</translation>
+    </message>
+    <message>
+        <source>Close the game in both apps first.</source>
+        <translation>请先关闭两个应用中的游戏。</translation>
+    </message>
+    <message>
+        <source>Link saves</source>
+        <translation>关联存档</translation>
+    </message>
 </context>
 <context>
     <name>SequenceDialog</name>
@@ -15255,6 +15296,23 @@ Choose which save both emulators should use. Replaced saves are kept as backups.
         <location filename="../../src/lichii/set_play_time_dialog.cpp" line="49"/>
         <source>Total play time reached maximum.</source>
         <translation>总计游戏时间已到达最大值。</translation>
+    </message>
+
+    <message>
+        <source>Hours</source>
+        <translation>小时</translation>
+    </message>
+    <message>
+        <source>Minutes</source>
+        <translation>分钟</translation>
+    </message>
+    <message>
+        <source>Seconds</source>
+        <translation>秒</translation>
+    </message>
+    <message>
+        <source>Reset to zero…</source>
+        <translation>重置为零…</translation>
     </message>
 </context>
 <context>
@@ -15462,6 +15520,69 @@ Restart now?</source>
         <location line="+1"/>
         <source>The downloaded file does not match the checksum GitHub published for it, so it was discarded. Try again later.</source>
         <translation>下载的文件与 GitHub 发布的校验和不符，已被丢弃。请稍后再试。</translation>
+    </message>
+
+    <message>
+        <source>Switch to Nightly</source>
+        <translation>切换到 Nightly</translation>
+    </message>
+    <message>
+        <source>Install the nightly build?</source>
+        <translation>要安装 Nightly 构建版本吗？</translation>
+    </message>
+    <message>
+        <source>Switch to Stable</source>
+        <translation>切换到稳定版</translation>
+    </message>
+    <message>
+        <source>Install %1 even if it is older?</source>
+        <translation>即使 %1 版本较旧，也要安装吗？</translation>
+    </message>
+    <message>
+        <source>%1 is available. Nightly builds are untested.</source>
+        <translation>%1 已可用。Nightly 构建版本未经测试。</translation>
+    </message>
+    <message>
+        <source>&lt;a href="%1" style="color: #8fb5ff; text-decoration: none"&gt;View on GitHub&lt;/a&gt;</source>
+        <translation>&lt;a href="%1" style="color: #8fb5ff; text-decoration: none"&gt;在 GitHub 上查看&lt;/a&gt;</translation>
+    </message>
+    <message>
+        <source>The new version is installed. The previous version was kept as %1. Restart now?</source>
+        <translation>新版本已安装。旧版本已保留为 %1。现在重新启动吗？</translation>
+    </message>
+    <message>
+        <source>Could not unpack the update.</source>
+        <translation>无法解压更新文件。</translation>
+    </message>
+    <message>
+        <source>The download does not hold a Lichii package.</source>
+        <translation>下载内容中不包含 Lichii 安装包。</translation>
+    </message>
+    <message>
+        <source>Could not replace the files in %1. Your installation was not changed.</source>
+        <translation>无法替换 %1 中的文件。当前安装未发生更改。</translation>
+    </message>
+    <message>
+        <source>The new version is installed. The previous one is kept in %1. Restart now?</source>
+        <translation>新版本已安装。旧版本保留在 %1 中。现在重新启动吗？</translation>
+    </message>
+    <message>
+        <source>Could not open %1 for writing.</source>
+        <translation>无法以写入模式打开 %1。</translation>
+    </message>
+    <message>
+        <source>Could not write to %1.</source>
+        <translation>无法写入 %1。</translation>
+    </message>
+    <message>
+        <source>Could not download %1.
+Error code: %2.</source>
+        <translation>无法下载 %1。
+错误代码：%2。</translation>
+    </message>
+    <message>
+        <source>Could not commit to %1.</source>
+        <translation>无法提交到 %1。</translation>
     </message>
 </context>
 <context>
@@ -17039,6 +17160,27 @@ Would you like to manually select a portable folder to use?</source>
         <location line="+5"/>
         <source>Close</source>
         <translation>关闭</translation>
+    </message>
+
+    <message>
+        <source>Preparing shaders</source>
+        <translation>正在准备着色器</translation>
+    </message>
+    <message>
+        <source>%1 · fewer hitches the first time you play</source>
+        <translation>%1 · 首次游玩时卡顿更少</translation>
+    </message>
+    <message>
+        <source>Closing this stops the build</source>
+        <translation>关闭此窗口将停止编译</translation>
+    </message>
+    <message>
+        <source>Stopping…</source>
+        <translation>正在停止…</translation>
+    </message>
+    <message>
+        <source>%L1</source>
+        <translation>%L1</translation>
     </message>
 </context>
 <context>
@@ -19483,6 +19625,38 @@ Try again without the recipe? The game still runs from the NX archive, but the o
     <message>
         <source>Columns</source>
         <translation>列</translation>
+    </message>
+</context>
+
+<context>
+    <name>UserDataMigrator</name>
+    <message>
+        <source>Bring your data along</source>
+        <translation>迁移你的数据</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>来源</translation>
+    </message>
+    <message>
+        <source>Keeps the old folder as it is. Uses the most space.</source>
+        <translation>保留旧文件夹不变，但占用空间最多。</translation>
+    </message>
+    <message>
+        <source>Moves the data and keeps a backup.</source>
+        <translation>移动数据并保留备份。</translation>
+    </message>
+    <message>
+        <source>Share the folder</source>
+        <translation>共用文件夹</translation>
+    </message>
+    <message>
+        <source>Both apps use the same folder.</source>
+        <translation>两个应用使用同一个文件夹。</translation>
+    </message>
+    <message>
+        <source>Clear the shader cache (recommended when coming from Yuzu or Suyu)</source>
+        <translation>清除着色器缓存（从 Yuzu 或 Suyu 迁移时建议执行）</translation>
     </message>
 </context>
 </TS>
