@@ -4596,6 +4596,379 @@ Off (accurate): the game waits for every shader, so nothing is ever missing, but
         <source>System NAND</source>
         <translation>系统 NAND</translation>
     </message>
+
+    <message>
+        <source>Frame generation</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>Adds frames between rendered frames</source>
+        <translation>在已渲染的帧之间插入额外帧</translation>
+    </message>
+    <message>
+        <source>Auto follows the game</source>
+        <translation>自动跟随游戏</translation>
+    </message>
+    <message>
+        <source>Async shader compilation</source>
+        <translation>异步着色器编译</translation>
+    </message>
+    <message>
+        <source>Less stutter, but objects may briefly disappear.</source>
+        <translation>减少卡顿，但物体可能会短暂消失。</translation>
+    </message>
+    <message>
+        <source>Skip CPU inner invalidation</source>
+        <translation>跳过 CPU 内部失效处理</translation>
+    </message>
+    <message>
+        <source>Reduces CPU work but can cause games to hang.</source>
+        <translation>减少 CPU 开销，但可能导致游戏卡死。</translation>
+    </message>
+    <message>
+        <source>Switch 2 draws with unbuilt shaders</source>
+        <translation>Switch 2 使用尚未编译的着色器进行绘制</translation>
+    </message>
+    <message>
+        <source>Wait per frame</source>
+        <translation>每帧等待</translation>
+    </message>
+    <message>
+        <source>Skip Switch 2 mesh draws with unbuilt shaders</source>
+        <translation>跳过 Switch 2 尚未编译着色器的网格绘制</translation>
+    </message>
+    <message>
+        <source>Sync memory operations</source>
+        <translation>同步内存操作</translation>
+    </message>
+    <message>
+        <source>Reactive flushing</source>
+        <translation>响应式刷新</translation>
+    </message>
+    <message>
+        <source>Buffer history</source>
+        <translation>缓冲历史记录</translation>
+    </message>
+    <message>
+        <source>Extended dynamic state</source>
+        <translation>扩展动态状态</translation>
+    </message>
+    <message>
+        <source>Left body, left buttons, right body, right buttons</source>
+        <translation>左侧主体、左侧按键、右侧主体、右侧按键</translation>
+    </message>
+    <message>
+        <source>Use left Joy-Con 2 for mouse mode</source>
+        <translation>使用左侧 Joy-Con 2 进入鼠标模式</translation>
+    </message>
+    <message>
+        <source>Random amiibo ID</source>
+        <translation>随机 Amiibo ID</translation>
+    </message>
+    <message>
+        <source>Disable SDL WGI/XInput</source>
+        <translation>禁用 SDL WGI/XInput</translation>
+    </message>
+    <message>
+        <source>Pick who plays each time a game starts</source>
+        <translation>每次启动游戏时选择玩家</translation>
+    </message>
+    <message>
+        <source>Restore default</source>
+        <translation>恢复默认值</translation>
+    </message>
+    <message>
+        <source>Not set</source>
+        <translation>未设置</translation>
+    </message>
+    <message>
+        <source>Keyboard: %1</source>
+        <translation>键盘：%1</translation>
+    </message>
+    <message>
+        <source>not set</source>
+        <translation>未设置</translation>
+    </message>
+    <message>
+        <source>Controller: %1</source>
+        <translation>控制器：%1</translation>
+    </message>
+    <message>
+        <source>Binding actions</source>
+        <translation>按键绑定操作</translation>
+    </message>
+    <message>
+        <source>Over the game window, after a few seconds</source>
+        <translation>位于游戏窗口上方，数秒后显示</translation>
+    </message>
+    <message>
+        <source>How to open the in-game menu and leave fullscreen</source>
+        <translation>如何打开游戏内菜单并退出全屏</translation>
+    </message>
+    <message>
+        <source>When turned off, exit fullscreen and expand the in-game bar if collapsed to view shader progress</source>
+        <translation>关闭后，将退出全屏；如果游戏内状态栏已折叠，则会展开以查看着色器编译进度。</translation>
+    </message>
+    <message>
+        <source>Nightly: the newest nx2 build, checked every 4 hours. Untested.</source>
+        <translation>Nightly：最新的 nx2 构建版本，每 4 小时检查一次。未经测试。</translation>
+    </message>
+    <message>
+        <source>Lichii scans these for games</source>
+        <translation>Lichii 会在这些位置扫描游戏</translation>
+    </message>
+    <message>
+        <source>External content</source>
+        <translation>外部内容</translation>
+    </message>
+    <message>
+        <source>Also removes every game’s own settings</source>
+        <translation>同时删除每款游戏各自的设置</translation>
+    </message>
+    <message>
+        <source>Banner and background artwork above the library</source>
+        <translation>显示在游戏库上方的横幅和背景图片</translation>
+    </message>
+    <message>
+        <source>Marks Switch 1 and Switch 2 games in the All library</source>
+        <translation>在“全部”游戏库中标记 Switch 1 和 Switch 2 游戏</translation>
+    </message>
+    <message>
+        <source>Banners and missing icons from SteamGridDB</source>
+        <translation>从 SteamGridDB 下载横幅和缺失的图标</translation>
+    </message>
+    <message>
+        <source>Optional: not needed for artwork</source>
+        <translation>可选；下载游戏美术图无需此项</translation>
+    </message>
+    <message>
+        <source>Used when you host or join a public room</source>
+        <translation>主持或加入公共房间时使用</translation>
+    </message>
+    <message>
+        <source>4–20 characters</source>
+        <translation>4–20 个字符</translation>
+    </message>
+    <message>
+        <source>Requires a running Discord desktop client</source>
+        <translation>需要运行 Discord 桌面客户端</translation>
+    </message>
+    <message>
+        <source>More for %1</source>
+        <translation>%1 的更多内容</translation>
+    </message>
+    <message>
+        <source>Open location</source>
+        <translation>打开所在位置</translation>
+    </message>
+    <message>
+        <source>Remove folder</source>
+        <translation>移除文件夹</translation>
+    </message>
+    <message>
+        <source>Updates and DLC here apply without installing</source>
+        <translation>此处的更新和 DLC 无需安装即可生效</translation>
+    </message>
+    <message>
+        <source>No update and DLC folders</source>
+        <translation>没有更新和 DLC 文件夹</translation>
+    </message>
+    <message>
+        <source>Lichii reads updates and DLC from them without installing</source>
+        <translation>Lichii 会直接从这些文件夹读取更新和 DLC，无需安装</translation>
+    </message>
+    <message>
+        <source>Lift the dark look towards grey, or soften the light look's white</source>
+        <translation>让深色外观更接近灰色，或降低浅色外观的白色亮度</translation>
+    </message>
+    <message>
+        <source>Open the fullscreen couch and controller library view on launch (or toggle from View → Big Picture Mode or Hotkeys)</source>
+        <translation>启动时打开全屏客厅式控制器游戏库界面（也可通过“查看 → 大屏幕模式”或快捷键切换）</translation>
+    </message>
+    <message>
+        <source>Big Picture boot animation</source>
+        <translation>大屏幕模式启动动画</translation>
+    </message>
+    <message>
+        <source>Launcher language</source>
+        <translation>启动器语言</translation>
+    </message>
+    <message>
+        <source>Change</source>
+        <translation>更改</translation>
+    </message>
+    <message>
+        <source>Folder</source>
+        <translation>文件夹</translation>
+    </message>
+    <message>
+        <source>iiDB artwork API key</source>
+        <translation>iiDB 美术图 API 密钥</translation>
+    </message>
+    <message>
+        <source>Add key</source>
+        <translation>添加密钥</translation>
+    </message>
+    <message>
+        <source>Token</source>
+        <translation>令牌</translation>
+    </message>
+    <message>
+        <source>API base URL</source>
+        <translation>API 基础网址</translation>
+    </message>
+    <message>
+        <source>GPU logging level</source>
+        <translation>GPU 日志级别</translation>
+    </message>
+    <message>
+        <source>FS access log</source>
+        <translation>文件系统访问日志</translation>
+    </message>
+    <message>
+        <source>GDB stub</source>
+        <translation>GDB 调试存根</translation>
+    </message>
+    <message>
+        <source>Arguments</source>
+        <translation>参数</translation>
+    </message>
+    <message>
+        <source>Vulkan validation</source>
+        <translation>Vulkan 验证</translation>
+    </message>
+    <message>
+        <source>RenderDoc hotkey</source>
+        <translation>RenderDoc 快捷键</translation>
+    </message>
+    <message>
+        <source>Dump guest shaders</source>
+        <translation>导出客户着色器</translation>
+    </message>
+    <message>
+        <source>Dump SPIR-V shaders</source>
+        <translation>导出 SPIR-V 着色器</translation>
+    </message>
+    <message>
+        <source>Dump Maxwell macros</source>
+        <translation>导出 Maxwell 宏</translation>
+    </message>
+    <message>
+        <source>Disable macro JIT</source>
+        <translation>禁用宏 JIT</translation>
+    </message>
+    <message>
+        <source>Disable macro HLE</source>
+        <translation>禁用宏 HLE</translation>
+    </message>
+    <message>
+        <source>Graphics debug</source>
+        <translation>图形调试</translation>
+    </message>
+    <message>
+        <source>Driver workarounds</source>
+        <translation>驱动兼容性修正</translation>
+    </message>
+    <message>
+        <source>Check Vulkan at startup</source>
+        <translation>启动时检查 Vulkan</translation>
+    </message>
+    <message>
+        <source>Log folder</source>
+        <translation>日志文件夹</translation>
+    </message>
+    <message>
+        <source>Keep a pipeline cache on disk</source>
+        <translation>在磁盘上保留管线缓存</translation>
+    </message>
+    <message>
+        <source>Vertex input dynamic state</source>
+        <translation>顶点输入动态状态</translation>
+    </message>
+    <message>
+        <source>Asynchronous presentation</source>
+        <translation>异步呈现</translation>
+    </message>
+    <message>
+        <source>Switch 2 compute write mark</source>
+        <translation>Switch 2 计算写入标记</translation>
+    </message>
+    <message>
+        <source>GPU unswizzle texture size</source>
+        <translation>GPU 纹理反置乱大小</translation>
+    </message>
+    <message>
+        <source>GPU unswizzle stream size</source>
+        <translation>GPU 流反置乱大小</translation>
+    </message>
+    <message>
+        <source>GPU unswizzle chunk size</source>
+        <translation>GPU 反置乱数据块大小</translation>
+    </message>
+    <message>
+        <source>Host MMU emulation</source>
+        <translation>宿主 MMU 模拟</translation>
+    </message>
+    <message>
+        <source>Dump root</source>
+        <translation>导出根目录</translation>
+    </message>
+    <message>
+        <source>Game DLSS</source>
+        <translation>游戏 DLSS</translation>
+    </message>
+    <message>
+        <source>NVIDIA DLSS</source>
+        <translation>NVIDIA DLSS</translation>
+    </message>
+    <message>
+        <source>FSR 4</source>
+        <translation>FSR 4</translation>
+    </message>
+    <message>
+        <source>Game upscaling</source>
+        <translation>游戏超分辨率</translation>
+    </message>
+    <message>
+        <source>Map buttons</source>
+        <translation>映射按键</translation>
+    </message>
+    <message>
+        <source>Standard</source>
+        <translation>标准</translation>
+    </message>
+    <message>
+        <source>HD rumble (RenHDrum)</source>
+        <translation>HD 震动（RenHDrum）</translation>
+    </message>
+    <message>
+        <source>Controller type</source>
+        <translation>控制器类型</translation>
+    </message>
+    <message>
+        <source>Input device</source>
+        <translation>输入设备</translation>
+    </message>
+    <message>
+        <source>Player %1 profile</source>
+        <translation>玩家 %1 配置</translation>
+    </message>
+    <message>
+        <source>Retro controller types</source>
+        <translation>复古控制器类型</translation>
+    </message>
+    <message>
+        <source>NES, SNES, N64, Genesis and Poké Ball Plus. Listed after reopening Settings.</source>
+        <translation>NES、SNES、N64、Genesis 和精灵球 Plus。重新打开设置后显示。</translation>
+    </message>
+    <message>
+        <source>1 folder added</source>
+        <translation>已添加 1 个文件夹</translation>
+    </message>
+    <message>
+        <source>%1 folders added</source>
+        <translation>已添加 %1 个文件夹</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureFilesystem</name>
@@ -11757,6 +12130,47 @@ Remove and sign out those sign-ins? Keep them if the profiles are in another NAN
         <source>%1 Auto</source>
         <translation>%1 自动</translation>
     </message>
+
+    <message>
+        <source>Sign in again in Settings › System › Network.</source>
+        <translation>请前往“设置 › 系统 › 网络”重新登录。</translation>
+    </message>
+    <message>
+        <source>%1 · %2</source>
+        <translation>%1 · %2</translation>
+    </message>
+    <message>
+        <source>%1×</source>
+        <translation>%1×</translation>
+    </message>
+    <message>
+        <source>Wayland can cause performance problems. Use X11 for future launches?</source>
+        <translation>Wayland 可能导致性能问题。是否在之后启动时改用 X11？</translation>
+    </message>
+    <message>
+        <source>%1
+
+The NUP was not changed.</source>
+        <translation>%1
+
+NUP 未发生更改。</translation>
+    </message>
+    <message>
+        <source>Another archive job is running. Pick the icon again when it finishes.</source>
+        <translation>另一个归档任务正在运行。完成后请重新选择图标。</translation>
+    </message>
+    <message>
+        <source>Applet doesn't map to a known value.</source>
+        <translation>小程序无法映射到已知值。</translation>
+    </message>
+    <message>
+        <source>GitHub answered with HTTP error %1. Try again later.</source>
+        <translation>GitHub 返回 HTTP 错误 %1。请稍后重试。</translation>
+    </message>
+    <message>
+        <source>%1 starts again when this finishes</source>
+        <translation>完成后将重新启动 %1</translation>
+    </message>
 </context>
 <context>
     <name>MigrationWorker</name>
@@ -13985,6 +14399,11 @@ This is recommended if you want to share data between emulators.</source>
         <source>Sega Genesis</source>
         <translation>世嘉创世纪</translation>
     </message>
+
+    <message>
+        <source>Joy-Con 2 Pair (emulated)</source>
+        <translation>Joy-Con 2 双手柄组合（模拟）</translation>
+    </message>
 </context>
 <context>
     <name>QtErrorDisplay</name>
@@ -14021,6 +14440,11 @@ Please try again or contact the developer of the software.</source>
 %1
 
 %2</translation>
+    </message>
+
+    <message>
+        <source>Error Code: %1-%2</source>
+        <translation>错误代码：%1-%2</translation>
     </message>
 </context>
 <context>
