@@ -12843,6 +12843,19 @@ If you wish to clean up the files which were left in the old data location, you 
         <source>The specified folder or archive contains the following mods. Select which ones to install.</source>
         <translation>指定的文件夹或归档包含以下模组。选择安装哪些。</translation>
     </message>
+
+    <message>
+        <source>Select mods to import</source>
+        <translation>选择要导入的 Mod</translation>
+    </message>
+    <message>
+        <source>Lichii found more than one mod in this file or folder.</source>
+        <translation>Lichii 在此文件或文件夹中找到了多个 Mod。</translation>
+    </message>
+    <message>
+        <source>Discovered mods</source>
+        <translation>发现的 Mod</translation>
+    </message>
 </context>
 <context>
     <name>ModerationDialog</name>
@@ -13832,6 +13845,35 @@ Close this window to decide on the next launch.</source>
     <message>
         <source>Done</source>
         <translation>完成</translation>
+    </message>
+
+    <message>
+        <source>%1 (%2)</source>
+        <translation>%1（%2）</translation>
+    </message>
+    <message>
+        <source>%1, verified</source>
+        <translation>%1，已验证</translation>
+    </message>
+    <message>
+        <source>Choose the SteamGridDB Game</source>
+        <translation>选择 SteamGridDB 游戏</translation>
+    </message>
+    <message>
+        <source>Use the automatic match</source>
+        <translation>使用自动匹配</translation>
+    </message>
+    <message>
+        <source>SteamGridDB is busy. Try again in a minute.</source>
+        <translation>SteamGridDB 当前繁忙，请稍后再试。</translation>
+    </message>
+    <message>
+        <source>SteamGridDB could not be reached.</source>
+        <translation>无法连接到 SteamGridDB。</translation>
+    </message>
+    <message>
+        <source>No games found. Try another name.</source>
+        <translation>未找到游戏，请尝试其他名称。</translation>
     </message>
 </context>
 <context>
@@ -20110,6 +20152,66 @@ Try again without the recipe? The game still runs from the NX archive, but the o
     <message>
         <source>Needs about %1 · %2 free</source>
         <translation>约需 %1 · 剩余 %2</translation>
+    </message>
+</context>
+
+<context>
+    <name>FlyHighDialog</name>
+    <message>
+        <source>FlyHigh configuration</source>
+        <translation>FlyHigh 配置</translation>
+    </message>
+    <message>
+        <source>In-game menu → Frame Generation</source>
+        <translation>游戏内菜单 → 帧生成</translation>
+    </message>
+    <message>
+        <source>One generated frame per game frame.</source>
+        <translation>每个游戏帧生成一帧。</translation>
+    </message>
+    <message>
+        <source>0–240 FPS. Off uses the multiplier.</source>
+        <translation>0–240 FPS。关闭时使用倍数设置。</translation>
+    </message>
+    <message>
+        <source> FPS</source>
+        <translation> FPS</translation>
+    </message>
+    <message>
+        <source>Keep HUD still</source>
+        <translation>保持 HUD 稳定</translation>
+    </message>
+    <message>
+        <source>Use FlyHigh</source>
+        <translation>使用 FlyHigh</translation>
+    </message>
+</context>
+
+<context>
+    <name>ArtworkDialog</name>
+    <message>
+        <source>No artwork to show yet.</source>
+        <translation>暂无可显示的美术图。</translation>
+    </message>
+    <message>
+        <source>Lichii crops and scales the original to a 256 × 256 icon.</source>
+        <translation>Lichii 会裁剪并缩放原图，生成 256 × 256 的图标。</translation>
+    </message>
+    <message>
+        <source>iiDB</source>
+        <translation>iiDB</translation>
+    </message>
+    <message>
+        <source>Libretro Database</source>
+        <translation>Libretro 数据库</translation>
+    </message>
+    <message>
+        <source>CC BY-SA 4.0</source>
+        <translation>CC BY-SA 4.0</translation>
+    </message>
+    <message>
+        <source>Artwork and catalog licensing</source>
+        <translation>美术图和目录许可协议</translation>
     </message>
 </context>
 </TS>
