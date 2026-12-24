@@ -18627,6 +18627,16 @@ Try again without the recipe? The game still runs from the NX archive, but the o
         <translation>搜索游戏…</translation>
     </message>
 
+
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+
+    <message>
+        <source>Tools &amp; Help</source>
+        <translation>工具与帮助</translation>
+    </message>
 </context>
 <context>
     <name>SettingsPage</name>
@@ -18907,6 +18917,11 @@ Try again without the recipe? The game still runs from the NX archive, but the o
         <source>Graphics</source>
         <translation>图形</translation>
     </message>
+
+    <message>
+        <source>Quick Settings</source>
+        <translation>快捷设置</translation>
+    </message>
 </context>
 
 <context>
@@ -19165,6 +19180,11 @@ Try again without the recipe? The game still runs from the NX archive, but the o
     <message>
         <source>Settings</source>
         <translation>设置</translation>
+    </message>
+
+    <message>
+        <source>Tools &amp; Help</source>
+        <translation>工具与帮助</translation>
     </message>
 </context>
 <context>
