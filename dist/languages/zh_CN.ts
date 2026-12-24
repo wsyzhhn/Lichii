@@ -2583,6 +2583,118 @@ Off (accurate): the game waits for every shader, so nothing is ever missing, but
         <source>Hypervisor (requires multicore)</source>
         <translation>Hypervisor（需要多核）</translation>
     </message>
+    <message>
+        <source>Automatic (game resolution)</source>
+        <translation>自动（跟随游戏分辨率）</translation>
+    </message>
+    <message>
+        <source>Native (DLAA)</source>
+        <translation>原生（DLAA）</translation>
+    </message>
+    <message>
+        <source>Quality</source>
+        <translation>画质优先</translation>
+    </message>
+    <message>
+        <source>Performance</source>
+        <translation>性能优先</translation>
+    </message>
+    <message>
+        <source>Ultra Performance</source>
+        <translation>超高性能</translation>
+    </message>
+    <message>
+        <source>M (DLSS 4.5, default)</source>
+        <translation>M（DLSS 4.5，默认）</translation>
+    </message>
+    <message>
+        <source>NVIDIA default</source>
+        <translation>NVIDIA 默认</translation>
+    </message>
+    <message>
+        <source>E (legacy CNN)</source>
+        <translation>E（旧版 CNN 模型）</translation>
+    </message>
+    <message>
+        <source>F (legacy CNN)</source>
+        <translation>F（旧版 CNN 模型）</translation>
+    </message>
+    <message>
+        <source>J (DLSS 4)</source>
+        <translation>J（DLSS 4）</translation>
+    </message>
+    <message>
+        <source>K (DLSS 4)</source>
+        <translation>K（DLSS 4）</translation>
+    </message>
+    <message>
+        <source>L (DLSS 4.5)</source>
+        <translation>L（DLSS 4.5）</translation>
+    </message>
+    <message>
+        <source>Auto (shader extent)</source>
+        <translation>自动（着色器范围）</translation>
+    </message>
+    <message>
+        <source>Full binding</source>
+        <translation>完整绑定</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG)</source>
+        <translation>无损缩放（LSFG）</translation>
+    </message>
+    <message>
+        <source>FlyHigh</source>
+        <translation>FlyHigh</translation>
+    </message>
+    <message>
+        <source>AMD FidelityFX Super Resolution 1 (FSR 1)</source>
+        <translation>AMD FidelityFX 超分辨率 1（FSR 1）</translation>
+    </message>
+    <message>
+        <source>AMD FidelityFX Super Resolution 1, softer sharpening</source>
+        <translation>AMD FidelityFX 超分辨率 1（柔和锐化）</translation>
+    </message>
+    <message>
+        <source>Game</source>
+        <translation>游戏原生</translation>
+    </message>
+    <message>
+        <source>No sharpening</source>
+        <translation>不锐化</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Force 32:9</source>
+        <translation>强制 32:9</translation>
+    </message>
+    <message>
+        <source>Ask</source>
+        <translation>询问</translation>
+    </message>
+    <message>
+        <source>Wait</source>
+        <translation>等待</translation>
+    </message>
+    <message>
+        <source>Bounded wait</source>
+        <translation>有限等待</translation>
+    </message>
+    <message>
+        <source>Skip</source>
+        <translation>跳过</translation>
+    </message>
+    <message>
+        <source>Stable</source>
+        <translation>稳定版</translation>
+    </message>
+    <message>
+        <source>Nightly</source>
+        <translation>每夜版</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureApplets</name>
