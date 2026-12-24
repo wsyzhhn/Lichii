@@ -4,6 +4,7 @@
 #include <algorithm>
 
 #include <QApplication>
+#include <QCoreApplication>
 #include <QFileInfo>
 #include <QAbstractButton>
 #include <QFrame>
@@ -124,6 +125,8 @@ protected:
 
 class BigPictureMenuOverlay final : public QWidget {
 public:
+    Q_DECLARE_TR_FUNCTIONS(BigPictureMenuOverlay)
+
     struct Callbacks {
         std::function<void(Lichii::LibraryPlatform)> set_platform;
         std::function<void(Lichii::LibrarySort)> set_sort;
