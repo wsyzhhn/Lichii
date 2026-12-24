@@ -14665,6 +14665,132 @@ NUP 未发生更改。</translation>
         <source>Show Console &amp;Badges</source>
         <translation>显示主机标记(&amp;B)</translation>
     </message>
+    <message>
+        <source>Nextendo online play is on, but you aren't signed in. Sign in in Settings › System › Network.</source>
+        <translation>Nextendo 在线游戏功能已开启，但你尚未登录。请前往“设置 › 系统 › 网络”登录。</translation>
+    </message>
+    <message>
+        <source>This game plays online through NextRupees. Sign in to Nextendo again in Settings › System › Network and allow it, then turn on Online play on the NextRupees page of the Nextendo App.</source>
+        <translation>此游戏通过 NextRupees 进行在线游戏。请前往“设置 › 系统 › 网络”重新登录 Nextendo 并允许连接，然后在 Nextendo 应用的 NextRupees 页面开启“在线游戏”。</translation>
+    </message>
+    <message>
+        <source>This game may use system files from firmware, and none is installed. Install firmware, or start without it.</source>
+        <translation>此游戏可能需要使用固件中的系统文件，但当前尚未安装固件。请安装固件，或选择不使用固件启动。</translation>
+    </message>
+    <message>
+        <source>Full copy copies every file into the new folder; folders only creates the folder structure.</source>
+        <translation>“完整复制”会将所有文件复制到新文件夹；“仅复制文件夹”只会创建文件夹结构。</translation>
+    </message>
+    <message>
+        <source>There is not enough free space at %1 to extract the RomFS. Please free up space or select a different dump directory at Settings › General › Debug › Dump root</source>
+        <translation>%1 的可用空间不足，无法提取 RomFS。请释放空间，或前往“设置 › 常规 › 调试 › 转储根目录”选择其他转储目录。</translation>
+    </message>
+    <message>
+        <source>These files belong to a different game and install for that game:
+
+%1
+
+Install them anyway?</source>
+        <translation>以下文件属于其他游戏，安装后也会应用于对应游戏：
+
+%1
+
+仍要安装吗？</translation>
+    </message>
+    <message numerus="yes">
+        <source>%n new</source>
+        <translation numerus="yes">
+            <numerusform>新增 %n 项</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>%n replaced</source>
+        <translation numerus="yes">
+            <numerusform>替换 %n 项</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>%n partly installed</source>
+        <translation numerus="yes">
+            <numerusform>部分安装 %n 项</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>%n failed</source>
+        <translation numerus="yes">
+            <numerusform>失败 %n 项</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>Installed %n file(s)</source>
+        <translation numerus="yes">
+            <numerusform>已安装 %n 个文件</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>Installed part of %n file(s)</source>
+        <translation numerus="yes">
+            <numerusform>已部分安装 %n 个文件</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Select a raw amiibo image (532, 540 or 572 bytes). Text-based NFC files are not supported.</source>
+        <translation>请选择原始 amiibo 图像文件（532、540 或 572 字节）。不支持基于文本的 NFC 文件。</translation>
+    </message>
+    <message>
+        <source>An earlier conversion of this game was interrupted. Pick up where it stopped?</source>
+        <translation>此游戏之前的转换过程意外中断。是否从中断处继续？</translation>
+    </message>
+    <message>
+        <source>The NUP was created:
+%1
+
+The original files are untouched; delete them if you no longer need them.</source>
+        <translation>NUP 已创建：
+%1
+
+原始文件未作任何修改；如果不再需要，可以将其删除。</translation>
+    </message>
+    <message>
+        <source>The shaders of this game are not precached yet. Precache them now?
+
+The game starts when they are done. The first time, the game files are read and their compute shaders are built on every CPU thread, which takes a few minutes. Later launches only build what is new, until the GPU driver changes. The loading screen has a Skip button.
+
+You can change this in Settings › Graphics › Advanced › Shaders.</source>
+        <translation>此游戏的着色器尚未预缓存。现在进行预缓存吗？
+
+预缓存完成后游戏才会启动。首次预缓存时，程序会读取游戏文件，并使用所有 CPU 线程编译计算着色器，这需要几分钟。之后启动时只会编译新增内容，直到 GPU 驱动程序发生变化。加载界面提供“跳过”按钮。
+
+可以在“设置 › 图形 › 高级 › 着色器”中更改此选项。</translation>
+    </message>
+    <message>
+        <source>Saving into the NUP writes a new copy of it next to the old one first: %1 MB is needed and %2 MB is free on its drive.</source>
+        <translation>保存到 NUP 时，会先在原文件旁边写入一份新副本：需要 %1 MB 空间，而所在磁盘仅剩 %2 MB。</translation>
+    </message>
+    <message>
+        <source>The new details were written into the NUP file, so they show on every PC that opens it.</source>
+        <translation>新的详细信息已写入 NUP 文件，因此在任何电脑上打开该文件时都会显示这些信息。</translation>
+    </message>
+    <message>
+        <source>This test or development build (%1) has no published release tag. Download a release from GitHub to get updates.</source>
+        <translation>此测试版或开发版（%1）没有对应的正式发行标签。请从 GitHub 下载正式发行版以获取更新。</translation>
+    </message>
+    <message>
+        <source>No nightly build is published yet. Try again later, or switch the update channel back to Stable.</source>
+        <translation>目前尚未发布 Nightly 构建。请稍后重试，或将更新通道切回 Stable。</translation>
+    </message>
+    <message>
+        <source>GitHub is limiting requests from your network right now. Try again later.</source>
+        <translation>GitHub 当前正在限制来自你所在网络的请求。请稍后重试。</translation>
+    </message>
+    <message>
+        <source> FlyHigh can't run yet (its model is not downloaded, or the log says why), so Lichii Optical Flow runs instead. Use the gear next to FlyHigh to open its settings.</source>
+        <translation> FlyHigh 目前无法运行（可能尚未下载模型，或日志中记录了原因），因此将改用 Lichii 光流帧生成。点击 FlyHigh 旁边的齿轮按钮可打开其设置。</translation>
+    </message>
+    <message>
+        <source>The running game asked Lichii not to exit. Any unsaved progress will be lost.</source>
+        <translation>正在运行的游戏要求 Lichii 不要退出。未保存的进度将会丢失。</translation>
+    </message>
 </context>
 <context>
     <name>MigrationWorker</name>
