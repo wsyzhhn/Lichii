@@ -69,6 +69,19 @@ This software should not be used to play games you have not legally obtained.</s
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-size:7pt;"&gt;&amp;quot;Nintendo Switch&amp;quot; is a trademark of Nintendo. Lichii is not affiliated with Nintendo in any way.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-size:7pt;"&gt;「Nintendo Switch」是任天堂的商标。Lichii 与任天堂没有任何关联。&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
+
+    <message>
+        <source>Source Code</source>
+        <translation>源代码</translation>
+    </message>
+    <message>
+        <source>Report an Issue</source>
+        <translation>报告问题</translation>
+    </message>
+    <message>
+        <source>Credits and License</source>
+        <translation>致谢与许可证</translation>
+    </message>
 </context>
 <context>
     <name>CalibrationConfigurationDialog</name>
@@ -6920,6 +6933,11 @@ Drag points to change position, or double-click table cells to edit values.</sou
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The projects that make Lichii possible&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;成就了 Lichii 的这些项目&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
+
+    <message>
+        <source>The projects that make Lichii possible</source>
+        <translation>让 Lichii 得以实现的项目</translation>
+    </message>
 </context>
 <context>
     <name>DirectConnect</name>
@@ -12953,6 +12971,47 @@ Restart now?</source>
         <source>GPU</source>
         <translation>GPU</translation>
     </message>
+
+    <message>
+        <source>Catalog game</source>
+        <translation>目录中的游戏</translation>
+    </message>
+    <message>
+        <source>Search sends only this text to lichii.zortos.me, not your local title ID or files.</source>
+        <translation>搜索只会将这段文字发送到 lichii.zortos.me，不会发送本地游戏 Title ID 或文件。</translation>
+    </message>
+    <message>
+        <source>Catalog results</source>
+        <translation>目录搜索结果</translation>
+    </message>
+    <message>
+        <source>GPU driver</source>
+        <translation>显卡驱动程序</translation>
+    </message>
+    <message>
+        <source>Submit compatibility report · %1</source>
+        <translation>提交兼容性报告 · %1</translation>
+    </message>
+    <message>
+        <source>Use 1–15 letters, digits or underscores, with an optional @.</source>
+        <translation>请输入 1–15 个字母、数字或下划线，可选带一个 @。</translation>
+    </message>
+    <message>
+        <source>Searching catalog… Cancel closes the dialog and stops the request.</source>
+        <translation>正在搜索目录…点击“取消”可关闭对话框并停止请求。</translation>
+    </message>
+    <message>
+        <source>Wait %1 seconds, then retry explicitly. Nothing will be retried automatically.</source>
+        <translation>请等待 %1 秒后手动重试。系统不会自动重试。</translation>
+    </message>
+    <message>
+        <source>Check your connection and retry explicitly.</source>
+        <translation>请检查网络连接，然后手动重试。</translation>
+    </message>
+    <message>
+        <source>Page %1 of %2</source>
+        <translation>第 %1 页，共 %2 页</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureMicrophone</name>
@@ -13572,6 +13631,123 @@ Would you like to manually select a portable folder to use?</source>
         <location line="+4"/>
         <source>Left out to fit the size limit: %1</source>
         <translation>为满足大小限制而未包含：%1</translation>
+    </message>
+
+    <message>
+        <source>Taking a screenshot…</source>
+        <translation>正在截取屏幕…</translation>
+    </message>
+    <message>
+        <source>Report a bug</source>
+        <translation>报告错误</translation>
+    </message>
+    <message>
+        <source>What went wrong? (optional)</source>
+        <translation>发生了什么问题？（可选）</translation>
+    </message>
+    <message>
+        <source>Save a smaller ZIP to share yourself</source>
+        <translation>保存较小的 ZIP 文件，以便自行分享</translation>
+    </message>
+    <message>
+        <source>Send</source>
+        <translation>发送</translation>
+    </message>
+    <message>
+        <source>the screenshot, the game’s images and shaders from this frame, %1</source>
+        <translation>此帧的屏幕截图、游戏图像和着色器，%1</translation>
+    </message>
+    <message>
+        <source>the game’s images and shaders if it still shows a frame, %1</source>
+        <translation>如果游戏仍能显示画面，则包含游戏图像和着色器，%1</translation>
+    </message>
+    <message>
+        <source>Up to %1 MiB</source>
+        <translation>最大 %1 MiB</translation>
+    </message>
+    <message>
+        <source>Bug report</source>
+        <translation>错误报告</translation>
+    </message>
+    <message>
+        <source>Try again</source>
+        <translation>重试</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>打开文件夹</translation>
+    </message>
+    <message>
+        <source>View report</source>
+        <translation>查看报告</translation>
+    </message>
+    <message>
+        <source>Getting the report ready</source>
+        <translation>正在准备报告</translation>
+    </message>
+    <message>
+        <source>You can keep playing.</source>
+        <translation>你可以继续游玩。</translation>
+    </message>
+    <message>
+        <source>Sending</source>
+        <translation>正在发送</translation>
+    </message>
+    <message>
+        <source>You can keep playing. If you close Lichii, it continues next time.</source>
+        <translation>你可以继续游玩。即使关闭 Lichii，报告也会在下次启动时继续发送。</translation>
+    </message>
+    <message>
+        <source>%1 of %2 MiB</source>
+        <translation>%1 / %2 MiB</translation>
+    </message>
+    <message>
+        <source>Saved for later</source>
+        <translation>已保存，稍后发送</translation>
+    </message>
+    <message>
+        <source>No connection right now. Lichii sends it when you’re back online.</source>
+        <translation>当前没有网络连接。恢复联网后，Lichii 会自动发送。</translation>
+    </message>
+    <message>
+        <source>The server can’t take it right now. Lichii tries again by itself.</source>
+        <translation>服务器暂时无法接收。Lichii 会自动重试。</translation>
+    </message>
+    <message>
+        <source>Sent</source>
+        <translation>已发送</translation>
+    </message>
+    <message>
+        <source>Mention this ID if you ask about it. It’s also in Settings, under Diagnostics.</source>
+        <translation>如需咨询此报告，请提供此 ID。也可以在“设置”的“诊断”页面中找到。</translation>
+    </message>
+    <message>
+        <source>Saved</source>
+        <translation>已保存</translation>
+    </message>
+    <message>
+        <source>Not sent</source>
+        <translation>未发送</translation>
+    </message>
+    <message>
+        <source>The ZIP is still on this PC.</source>
+        <translation>ZIP 文件仍保存在这台电脑上。</translation>
+    </message>
+    <message>
+        <source>Couldn’t send it</source>
+        <translation>发送失败</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in 1 second.</source>
+        <translation>Lichii 将在 1 秒后发送一份简短的匿名报告。</translation>
+    </message>
+    <message>
+        <source>Lichii sends a small anonymized report in %1 seconds.</source>
+        <translation>Lichii 将在 %1 秒后发送一份简短的匿名报告。</translation>
+    </message>
+    <message>
+        <source>You can read or delete the report in Settings, under Diagnostics.</source>
+        <translation>你可以在“设置”的“诊断”页面中查看或删除此报告。</translation>
     </message>
 </context>
 <context>
@@ -15583,6 +15759,142 @@ Try again without the recipe? The game still runs from the NX archive, but the o
     <message>
         <source>Close</source>
         <translation>关闭</translation>
+    </message>
+</context>
+
+<context>
+    <name>AutomaticReportsQuestion</name>
+    <message>
+        <source>Help fix Lichii automatically?</source>
+        <translation>帮助自动改进 Lichii？</translation>
+    </message>
+    <message>
+        <source>Highly recommended</source>
+        <translation>强烈推荐</translation>
+    </message>
+    <message>
+        <source>Turn on (recommended)</source>
+        <translation>开启（推荐）</translation>
+    </message>
+    <message>
+        <source>Not now</source>
+        <translation>暂不</translation>
+    </message>
+    <message>
+        <source>You can change this or see sent reports any time in Settings. %1</source>
+        <translation>你可以随时在“设置”中更改此选项或查看已发送的报告。%1</translation>
+    </message>
+    <message>
+        <source>What’s sent</source>
+        <translation>发送的内容</translation>
+    </message>
+    <message>
+        <source>What went wrong and where in Lichii’s code</source>
+        <translation>发生了什么问题，以及 Lichii 代码中出错的位置</translation>
+    </message>
+    <message>
+        <source>The game and version</source>
+        <translation>游戏及其版本</translation>
+    </message>
+    <message>
+        <source>The Lichii settings that affect games</source>
+        <translation>影响游戏运行的 Lichii 设置</translation>
+    </message>
+    <message>
+        <source>Your processor, memory size, graphics card, driver and system type</source>
+        <translation>处理器、内存容量、显卡、驱动程序和系统类型</translation>
+    </message>
+    <message>
+        <source>Never included</source>
+        <translation>绝不会包含</translation>
+    </message>
+    <message>
+        <source>Your name, PC user name, file paths, screenshots, save files or accounts.</source>
+        <translation>你的姓名、电脑用户名、文件路径、屏幕截图、存档或账户信息。</translation>
+    </message>
+    <message>
+        <source>We don’t store your IP address.</source>
+        <translation>我们不会存储你的 IP 地址。</translation>
+    </message>
+</context>
+
+<context>
+    <name>AutomaticReportView</name>
+    <message>
+        <source>Automatic report</source>
+        <translation>自动报告</translation>
+    </message>
+    <message>
+        <source>Report %1</source>
+        <translation>报告 %1</translation>
+    </message>
+    <message>
+        <source>The graphics driver stopped working</source>
+        <translation>显卡驱动程序停止工作</translation>
+    </message>
+    <message>
+        <source>The graphics driver ran out of memory</source>
+        <translation>显卡驱动程序显存不足</translation>
+    </message>
+    <message>
+        <source>The game didn’t start (%1)</source>
+        <translation>游戏未能启动（%1）</translation>
+    </message>
+    <message>
+        <source>Crash %1</source>
+        <translation>崩溃 %1</translation>
+    </message>
+    <message>
+        <source>Problem</source>
+        <translation>问题</translation>
+    </message>
+    <message>
+        <source>Where</source>
+        <translation>位置</translation>
+    </message>
+    <message>
+        <source>driver %1</source>
+        <translation>驱动程序 %1</translation>
+    </message>
+    <message>
+        <source>%1 GB of memory</source>
+        <translation>%1 GB 内存</translation>
+    </message>
+    <message>
+        <source>Don’t send</source>
+        <translation>不发送</translation>
+    </message>
+    <message>
+        <source>Delete report</source>
+        <translation>删除报告</translation>
+    </message>
+    <message>
+        <source>Show everything</source>
+        <translation>显示全部</translation>
+    </message>
+    <message>
+        <source>Show less</source>
+        <translation>收起</translation>
+    </message>
+    <message>
+        <source>Deleted from this PC and from the report server.</source>
+        <translation>已从这台电脑和报告服务器中删除。</translation>
+    </message>
+</context>
+
+<context>
+    <name>BugReportCard</name>
+    <message>
+        <source>Report ID</source>
+        <translation>报告 ID</translation>
+    </message>
+    <message>
+        <source>Copy</source>
+        <translation>复制</translation>
+    </message>
+    <message>
+        <source>Copied</source>
+        <translation>已复制</translation>
     </message>
 </context>
 </TS>
