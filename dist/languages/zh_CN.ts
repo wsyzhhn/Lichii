@@ -9150,6 +9150,27 @@ Drag points to change position, or double-click table cells to edit values.</sou
         <source>Calculating...</source>
         <translation>正在计算...</translation>
     </message>
+
+    <message>
+        <source>Open · Export · Import · Clear</source>
+        <translation>打开 · 导出 · 导入 · 清除</translation>
+    </message>
+    <message>
+        <source>Open</source>
+        <translation>打开</translation>
+    </message>
+    <message>
+        <source>Import</source>
+        <translation>导入</translation>
+    </message>
+    <message>
+        <source>Clear</source>
+        <translation>清除</translation>
+    </message>
+    <message>
+        <source>%1 · %2</source>
+        <translation>%1 · %2</translation>
+    </message>
 </context>
 <context>
     <name>DepsDialog</name>
@@ -20679,6 +20700,15 @@ Try again without the recipe? The game still runs from the NX archive, but the o
         <source>The server refused it.</source>
         <translation>服务器拒绝了此报告。</translation>
     </message>
+
+    <message>
+        <source>The report could not be written: %1</source>
+        <translation>无法写入报告：%1</translation>
+    </message>
+    <message>
+        <source>The ZIP is still on this PC.</source>
+        <translation>ZIP 文件仍保存在这台电脑上。</translation>
+    </message>
 </context>
 
 <context>
@@ -20850,6 +20880,31 @@ Try again without the recipe? The game still runs from the NX archive, but the o
     <message>
         <source>Change artwork size for this library view</source>
         <translation>更改此游戏库视图的美术图尺寸</translation>
+    </message>
+
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Name</source>
+        <translation>名称</translation>
+    </message>
+    <message>
+        <source>Play time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Size</source>
+        <translation>大小</translation>
+    </message>
+    <message>
+        <source>1 game</source>
+        <translation>1 款游戏</translation>
+    </message>
+    <message>
+        <source>%1 games</source>
+        <translation>%1 款游戏</translation>
     </message>
 </context>
 
