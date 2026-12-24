@@ -13790,6 +13790,27 @@ Close this window to decide on the next launch.</source>
         <source>%1 (update)</source>
         <translation>%1（更新）</translation>
     </message>
+
+    <message>
+        <source>%1 GB</source>
+        <translation>%1 GB</translation>
+    </message>
+    <message>
+        <source>%1 MB</source>
+        <translation>%1 MB</translation>
+    </message>
+    <message>
+        <source>%1 KB</source>
+        <translation>%1 KB</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Done</source>
+        <translation>完成</translation>
+    </message>
 </context>
 <context>
     <name>QtAmiiboSettingsDialog</name>
@@ -15978,6 +15999,23 @@ Error code: %2.</source>
 or click to browse</source>
         <translation>将图标拖到此处\n或点击浏览</translation>
     </message>
+
+    <message>
+        <source>Drop an image here or click to choose one</source>
+        <translation>将图片拖到此处，或点击选择图片</translation>
+    </message>
+    <message>
+        <source>Drop to use</source>
+        <translation>松开以使用</translation>
+    </message>
+    <message>
+        <source>Release to use</source>
+        <translation>松开以使用</translation>
+    </message>
+    <message>
+        <source>Add an icon</source>
+        <translation>添加图标</translation>
+    </message>
 </context>
 <context>
     <name>IconSearch</name>
@@ -16323,6 +16361,35 @@ or click to browse</source>
         <location line="+23"/>
         <source>%1%</source>
         <translation>%1%</translation>
+    </message>
+
+    <message>
+        <source>Preparing…</source>
+        <translation>正在准备…</translation>
+    </message>
+    <message>
+        <source>%1 of %2</source>
+        <translation>%1 / %2</translation>
+    </message>
+    <message>
+        <source> · %1 of %2 files</source>
+        <translation> · %1 / %2 个文件</translation>
+    </message>
+    <message>
+        <source> · %1 MB/s</source>
+        <translation> · %1 MB/s</translation>
+    </message>
+    <message>
+        <source>About %1 s left</source>
+        <translation>剩余约 %1 秒</translation>
+    </message>
+    <message>
+        <source>About %1 min left</source>
+        <translation>剩余约 %1 分钟</translation>
+    </message>
+    <message>
+        <source>Cancelling…</source>
+        <translation>正在取消…</translation>
     </message>
 </context>
 <context>
@@ -19657,6 +19724,370 @@ Try again without the recipe? The game still runs from the NX archive, but the o
     <message>
         <source>Clear the shader cache (recommended when coming from Yuzu or Suyu)</source>
         <translation>清除着色器缓存（从 Yuzu 或 Suyu 迁移时建议执行）</translation>
+    </message>
+</context>
+
+<context>
+    <name>CropDialog</name>
+    <message>
+        <source>Crop icon</source>
+        <translation>裁剪图标</translation>
+    </message>
+    <message>
+        <source>Move the square with the D-pad. Confirm to adjust zoom.</source>
+        <translation>使用方向键移动方框。确认后可调整缩放。</translation>
+    </message>
+    <message>
+        <source>Drag the square to pick the part that becomes the icon.</source>
+        <translation>拖动方框，选择要用作图标的区域。</translation>
+    </message>
+    <message>
+        <source>Zoom</source>
+        <translation>缩放</translation>
+    </message>
+    <message>
+        <source>Zoom out</source>
+        <translation>缩小</translation>
+    </message>
+    <message>
+        <source>Zoom in</source>
+        <translation>放大</translation>
+    </message>
+    <message>
+        <source>Use this crop</source>
+        <translation>使用此裁剪结果</translation>
+    </message>
+</context>
+
+<context>
+    <name>ArchiveCardDialog</name>
+    <message>
+        <source>Cancel</source>
+        <translation>取消</translation>
+    </message>
+</context>
+
+<context>
+    <name>ArchiveConvertDialog</name>
+    <message>
+        <source>Convert to a single file</source>
+        <translation>转换为单个文件</translation>
+    </message>
+    <message>
+        <source>Packs this game into one archive. The game itself is not changed.</source>
+        <translation>将此游戏打包为一个归档文件，不会更改游戏本身。</translation>
+    </message>
+    <message>
+        <source>Convert to a single file · %1</source>
+        <translation>转换为单个文件 · %1</translation>
+    </message>
+    <message>
+        <source>NUP</source>
+        <translation>NUP</translation>
+    </message>
+    <message>
+        <source>NX</source>
+        <translation>NX</translation>
+    </message>
+    <message>
+        <source>Lichii archive for loose dumps. Fast to load, keeps updates.</source>
+        <translation>适用于松散导出文件的 Lichii 归档。加载速度快，并保留更新。</translation>
+    </message>
+    <message>
+        <source>Compressed archive from a dump, NUP, NSP or XCI.</source>
+        <translation>由导出文件、NUP、NSP 或 XCI 创建的压缩归档。</translation>
+    </message>
+    <message>
+        <source>Files</source>
+        <translation>文件</translation>
+    </message>
+    <message>
+        <source>Change…</source>
+        <translation>更改…</translation>
+    </message>
+    <message>
+        <source>From</source>
+        <translation>来源</translation>
+    </message>
+    <message>
+        <source>To</source>
+        <translation>目标</translation>
+    </message>
+    <message>
+        <source>Delete the original files while packing</source>
+        <translation>打包时删除原始文件</translation>
+    </message>
+    <message>
+        <source>Deletes each loose file once it is in the archive. This cannot be undone.</source>
+        <translation>每个文件成功加入归档后都会删除原文件。此操作无法撤销。</translation>
+    </message>
+    <message>
+        <source>Save the NUP as</source>
+        <translation>将 NUP 保存为</translation>
+    </message>
+    <message>
+        <source>Save the NX archive as</source>
+        <translation>将 NX 归档保存为</translation>
+    </message>
+    <message>
+        <source>NUP archive (*.nup)</source>
+        <translation>NUP 归档（*.nup）</translation>
+    </message>
+    <message>
+        <source>NX archive (*.nx)</source>
+        <translation>NX 归档（*.nx）</translation>
+    </message>
+    <message>
+        <source>A file with this name already exists.</source>
+        <translation>已存在同名文件。</translation>
+    </message>
+    <message>
+        <source>Not enough free space on this drive.</source>
+        <translation>此驱动器的可用空间不足。</translation>
+    </message>
+    <message>
+        <source>About %1 · %2 free on this drive</source>
+        <translation>约需 %1 · 此驱动器剩余 %2</translation>
+    </message>
+    <message>
+        <source>Also pack these, found in the same folder</source>
+        <translation>同时打包这些在同一文件夹中找到的文件</translation>
+    </message>
+    <message>
+        <source>Convert to NUP</source>
+        <translation>转换为 NUP</translation>
+    </message>
+    <message>
+        <source>Convert to NX</source>
+        <translation>转换为 NX</translation>
+    </message>
+</context>
+
+<context>
+    <name>NupConvertDialog</name>
+    <message>
+        <source>Crop again</source>
+        <translation>重新裁剪</translation>
+    </message>
+    <message>
+        <source>Choose image…</source>
+        <translation>选择图片…</translation>
+    </message>
+    <message>
+        <source>Use the game's icon</source>
+        <translation>使用游戏图标</translation>
+    </message>
+    <message>
+        <source>Game name</source>
+        <translation>游戏名称</translation>
+    </message>
+    <message>
+        <source>Auto-detect: not found</source>
+        <translation>自动检测：未找到</translation>
+    </message>
+    <message>
+        <source>Auto-detect: %1</source>
+        <translation>自动检测：%1</translation>
+    </message>
+    <message>
+        <source>from the %1</source>
+        <translation>来源：%1</translation>
+    </message>
+    <message>
+        <source>Set manually</source>
+        <translation>手动设置</translation>
+    </message>
+    <message>
+        <source>e.g. 1.2.0</source>
+        <translation>例如 1.2.0</translation>
+    </message>
+    <message>
+        <source>Version</source>
+        <translation>版本</translation>
+    </message>
+    <message>
+        <source>Packed into the NUP</source>
+        <translation>已打包到 NUP</translation>
+    </message>
+    <message>
+        <source>That image could not be read.</source>
+        <translation>无法读取该图片。</translation>
+    </message>
+    <message>
+        <source>Custom image · %1 × %1</source>
+        <translation>自定义图片 · %1 × %1</translation>
+    </message>
+    <message>
+        <source>No icon found. Drop an image on the square.</source>
+        <translation>未找到图标。请将图片拖到方框中。</translation>
+    </message>
+    <message>
+        <source>Detected from the game · %1 × %1</source>
+        <translation>从游戏中检测到 · %1 × %1</translation>
+    </message>
+</context>
+
+<context>
+    <name>ArchiveEditDialog</name>
+    <message>
+        <source>Title and icon</source>
+        <translation>标题和图标</translation>
+    </message>
+    <message>
+        <source>Saved into %1, so every app that reads the file shows them.</source>
+        <translation>已保存到 %1，所有读取此文件的应用都会显示这些信息。</translation>
+    </message>
+    <message>
+        <source>Title and icon · %1</source>
+        <translation>标题和图标 · %1</translation>
+    </message>
+    <message>
+        <source>Find online…</source>
+        <translation>在线查找…</translation>
+    </message>
+    <message>
+        <source>Restore</source>
+        <translation>恢复</translation>
+    </message>
+    <message>
+        <source>Searching…</source>
+        <translation>正在搜索…</translation>
+    </message>
+    <message>
+        <source>256 × 256</source>
+        <translation>256 × 256</translation>
+    </message>
+    <message>
+        <source>Pixels per side of the icon stored in the archive</source>
+        <translation>归档中图标每边的像素数</translation>
+    </message>
+    <message>
+        <source>%1 × %1</source>
+        <translation>%1 × %1</translation>
+    </message>
+    <message>
+        <source>Icon size</source>
+        <translation>图标尺寸</translation>
+    </message>
+    <message>
+        <source>Names in other languages</source>
+        <translation>其他语言的名称</translation>
+    </message>
+    <message>
+        <source>None set · every language uses the name above</source>
+        <translation>未设置 · 所有语言均使用上方名称</translation>
+    </message>
+    <message>
+        <source>%1 set · others use the name above</source>
+        <translation>已设置 %1 种语言 · 其他语言使用上方名称</translation>
+    </message>
+    <message>
+        <source>Save to file</source>
+        <translation>保存到文件</translation>
+    </message>
+    <message>
+        <source>That image could not be converted.</source>
+        <translation>无法转换该图片。</translation>
+    </message>
+    <message>
+        <source>NX archive</source>
+        <translation>NX 归档</translation>
+    </message>
+    <message>
+        <source>Removed from the %1 when you save</source>
+        <translation>保存时将从 %1 中移除</translation>
+    </message>
+    <message>
+        <source>Stored in the %1 · %2 × %2</source>
+        <translation>已存储在 %1 中 · %2 × %2</translation>
+    </message>
+    <message>
+        <source>No icon. Drop an image on the square.</source>
+        <translation>没有图标。请将图片拖到方框中。</translation>
+    </message>
+    <message>
+        <source>Undo the icon change</source>
+        <translation>撤销图标更改</translation>
+    </message>
+    <message>
+        <source>Use the icon the archive was made with</source>
+        <translation>使用创建归档时的图标</translation>
+    </message>
+</context>
+
+<context>
+    <name>ArchiveContentsDialog</name>
+    <message>
+        <source>Updates and DLC in this archive</source>
+        <translation>此归档中的更新和 DLC</translation>
+    </message>
+    <message>
+        <source>%1 · %2</source>
+        <translation>%1 · %2</translation>
+    </message>
+    <message>
+        <source>Base</source>
+        <translation>基础游戏</translation>
+    </message>
+    <message>
+        <source>Remove from the archive</source>
+        <translation>从归档中移除</translation>
+    </message>
+    <message>
+        <source>Remove %1</source>
+        <translation>移除 %1</translation>
+    </message>
+    <message>
+        <source>Add update folder…</source>
+        <translation>添加更新文件夹…</translation>
+    </message>
+    <message>
+        <source>Add NSP or XCI…</source>
+        <translation>添加 NSP 或 XCI…</translation>
+    </message>
+    <message>
+        <source>Changes rewrite the archive in place. Close the game first if it is running.</source>
+        <translation>更改会直接重写归档文件。如果游戏正在运行，请先关闭游戏。</translation>
+    </message>
+</context>
+
+<context>
+    <name>NupExtractDialog</name>
+    <message>
+        <source>Extract to a folder</source>
+        <translation>解压到文件夹</translation>
+    </message>
+    <message>
+        <source>Unpacks the archive into loose files. The .nup stays as it is.</source>
+        <translation>将归档解压为松散文件，不会更改 .nup 文件。</translation>
+    </message>
+    <message>
+        <source>Destination</source>
+        <translation>目标位置</translation>
+    </message>
+    <message>
+        <source>Browse…</source>
+        <translation>浏览…</translation>
+    </message>
+    <message>
+        <source>Extract</source>
+        <translation>解压</translation>
+    </message>
+    <message>
+        <source>Extract to</source>
+        <translation>解压到</translation>
+    </message>
+    <message>
+        <source>This folder already exists.</source>
+        <translation>此文件夹已存在。</translation>
+    </message>
+    <message>
+        <source>Not enough free space on this drive.</source>
+        <translation>此驱动器的可用空间不足。</translation>
+    </message>
+    <message>
+        <source>Needs about %1 · %2 free</source>
+        <translation>约需 %1 · 剩余 %2</translation>
     </message>
 </context>
 </TS>
