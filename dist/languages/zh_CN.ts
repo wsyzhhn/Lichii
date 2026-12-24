@@ -10292,6 +10292,43 @@ Debug Message: </source>
         <source>Precaching shaders %1 / %2</source>
         <translation>正在预缓存着色器 %1 / %2</translation>
     </message>
+
+    <message>
+        <source>Starting game</source>
+        <translation>正在启动游戏</translation>
+    </message>
+    <message>
+        <source>Estimated Time %1:%2</source>
+        <translation>预计剩余时间 %1:%2</translation>
+    </message>
+    <message>
+        <source>Loading…</source>
+        <translation>正在加载…</translation>
+    </message>
+    <message>
+        <source>Precaching shaders</source>
+        <translation>正在预缓存着色器</translation>
+    </message>
+    <message>
+        <source>Loading Shaders</source>
+        <translation>正在加载着色器</translation>
+    </message>
+    <message>
+        <source>Launching…</source>
+        <translation>正在启动…</translation>
+    </message>
+    <message>
+        <source>%1 / %2</source>
+        <translation>%1 / %2</translation>
+    </message>
+    <message>
+        <source>First launch after a driver update takes longer</source>
+        <translation>驱动程序更新后的首次启动会花费更长时间</translation>
+    </message>
+    <message>
+        <source>Precache Shaders is on in Graphics settings</source>
+        <translation>图形设置中已启用“预缓存着色器”</translation>
+    </message>
 </context>
 <context>
     <name>Lobby</name>
