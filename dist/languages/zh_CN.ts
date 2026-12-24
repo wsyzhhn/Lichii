@@ -9050,6 +9050,59 @@ Drag points to change position, or double-click table cells to edit values.</sou
         <source>Saves</source>
         <translation>存档</translation>
     </message>
+
+    <message>
+        <source>Storage</source>
+        <translation>存储</translation>
+    </message>
+    <message>
+        <source>Pipeline caches. Safe to clear; games rebuild them.</source>
+        <translation>管线缓存。可以安全清除，游戏会重新生成。</translation>
+    </message>
+    <message>
+        <source>Installed games, updates and DLC</source>
+        <translation>已安装的游戏、更新和 DLC</translation>
+    </message>
+    <message>
+        <source>Firmware and system</source>
+        <translation>固件和系统</translation>
+    </message>
+    <message>
+        <source>System NAND. Clearing removes firmware and applets.</source>
+        <translation>系统 NAND。清除后将移除固件和小程序。</translation>
+    </message>
+    <message>
+        <source>Mods, patches and cheats</source>
+        <translation>Mod、补丁和作弊文件</translation>
+    </message>
+    <message>
+        <source>Every profile’s saves. Export before clearing.</source>
+        <translation>所有配置的存档。清除前请先导出。</translation>
+    </message>
+    <message>
+        <source>Clearing cannot be undone. Export first if you might want it back.</source>
+        <translation>清除后无法撤销。如果以后可能需要，请先导出。</translation>
+    </message>
+    <message>
+        <source>Open · Export · Import · Clear</source>
+        <translation>打开 · 导出 · 导入 · 清除</translation>
+    </message>
+    <message>
+        <source>%1 used by Lichii</source>
+        <translation>Lichii 占用 %1</translation>
+    </message>
+    <message>
+        <source>Calculating…</source>
+        <translation>正在计算…</translation>
+    </message>
+    <message>
+        <source>%1: %2</source>
+        <translation>%1：%2</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>导出</translation>
+    </message>
 </context>
 <context>
     <name>DataWidget</name>
@@ -20564,6 +20617,58 @@ Try again without the recipe? The game still runs from the NX archive, but the o
     <message>
         <source>Artwork and catalog licensing</source>
         <translation>美术图和目录许可协议</translation>
+    </message>
+</context>
+
+<context>
+    <name>BugReporter</name>
+    <message>
+        <source>The game didn’t start</source>
+        <translation>游戏未能启动</translation>
+    </message>
+    <message>
+        <source>%1 didn’t start</source>
+        <translation>%1 未能启动</translation>
+    </message>
+    <message>
+        <source>%1 crashed</source>
+        <translation>%1 已崩溃</translation>
+    </message>
+    <message>
+        <source>A ZIP of %1 MiB is on this PC. Send it only to the Lichii maintainers.</source>
+        <translation>此电脑上有一个大小为 %1 MiB 的 ZIP 文件。请仅将其发送给 Lichii 维护者。</translation>
+    </message>
+    <message>
+        <source>No frame capture: %1.</source>
+        <translation>没有帧捕获：%1。</translation>
+    </message>
+    <message>
+        <source>Some files were left out to keep it small.</source>
+        <translation>为控制文件大小，已省略部分文件。</translation>
+    </message>
+    <message>
+        <source>Crash reported</source>
+        <translation>崩溃报告已提交</translation>
+    </message>
+    <message>
+        <source>Problem reported</source>
+        <translation>问题报告已提交</translation>
+    </message>
+    <message>
+        <source>It’s larger than the server takes.</source>
+        <translation>文件大小超过服务器允许的上限。</translation>
+    </message>
+    <message>
+        <source>It didn’t get through for a week.</source>
+        <translation>一周内始终未能发送成功。</translation>
+    </message>
+    <message>
+        <source>Its ZIP was moved, changed or deleted.</source>
+        <translation>其 ZIP 文件已被移动、更改或删除。</translation>
+    </message>
+    <message>
+        <source>The server refused it.</source>
+        <translation>服务器拒绝了此报告。</translation>
     </message>
 </context>
 </TS>
