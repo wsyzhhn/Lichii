@@ -19518,7 +19518,19 @@ Try again without the recipe? The game still runs from the NX archive, but the o
         <source>Tools &amp; Help</source>
         <translation>工具与帮助</translation>
     </message>
-</context>
+
+        <message>
+            <source>Minimize window</source>
+            <translation>最小化窗口</translation>
+        </message>
+        <message>
+            <source>Maximize or restore window</source>
+            <translation>最大化或还原窗口</translation>
+        </message>
+        <message>
+            <source>Close window</source>
+            <translation>关闭窗口</translation>
+        </message></context>
 <context>
     <name>InGameMenu</name>
     <message>
