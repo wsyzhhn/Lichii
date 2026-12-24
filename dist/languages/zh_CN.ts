@@ -21372,4 +21372,140 @@ Try again without the recipe? The game still runs from the NX archive, but the o
         <translation>正在关闭软件…</translation>
     </message>
 </context>
+
+    <context>
+        <name>QuickSettings</name>
+        <message>
+            <source>%1%</source>
+            <translation>%1%</translation>
+        </message>
+        <message>
+            <source>Unlimited</source>
+            <translation>不限制</translation>
+        </message>
+        <message>
+            <source>Game speed</source>
+            <translation>游戏速度</translation>
+        </message>
+        <message>
+            <source>Custom limit</source>
+            <translation>自定义上限</translation>
+        </message>
+        <message>
+            <source>Game speed (%)</source>
+            <translation>游戏速度（%）</translation>
+        </message>
+        <message>
+            <source>Custom FPS</source>
+            <translation>自定义帧率</translation>
+        </message>
+        <message>
+            <source>Enter a whole number from %1 to %2.</source>
+            <translation>请输入 %1 到 %2 之间的整数。</translation>
+        </message>
+        <message>
+            <source>%1–%2%</source>
+            <translation>%1–%2%</translation>
+        </message>
+        <message>
+            <source>%1–%2 FPS</source>
+            <translation>%1–%2 FPS</translation>
+        </message>
+        <message>
+            <source>Apply</source>
+            <translation>应用</translation>
+        </message>
+        <message>
+            <source>More</source>
+            <translation>更多</translation>
+        </message>
+        <message>
+            <source>%1×</source>
+            <translation>%1 倍</translation>
+        </message>
+        <message>
+            <source>Auto</source>
+            <translation>自动</translation>
+        </message>
+        <message>
+            <source>Custom</source>
+            <translation>自定义</translation>
+        </message>
+        <message>
+            <source>Resolution</source>
+            <translation>分辨率</translation>
+        </message>
+        <message>
+            <source>Keeps turf points and special gauge gain accurate.</source>
+            <translation>确保 turf 点数和特殊槽积累准确。</translation>
+        </message>
+        <message>
+            <source>Locked to 1×</source>
+            <translation>锁定为 1 倍</translation>
+        </message>
+        <message>
+            <source>%1p handheld · %2p docked</source>
+            <translation>掌机 %1p · 底座 %2p</translation>
+        </message>
+        <message>
+            <source>Max FPS</source>
+            <translation>最大帧率</translation>
+        </message>
+        <message>
+            <source>Auto follows the game</source>
+            <translation>自动跟随游戏</translation>
+        </message>
+        <message>
+            <source>100% is full speed</source>
+            <translation>100% 为正常速度</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>开启</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>关闭</translation>
+        </message>
+        <message>
+            <source>Frame rate</source>
+            <translation>帧率</translation>
+        </message>
+        <message>
+            <source>Picture &amp; speed</source>
+            <translation>画面与速度</translation>
+        </message>
+        <message>
+            <source>Frame generation</source>
+            <translation>帧生成</translation>
+        </message>
+        <message>
+            <source>Adds frames between rendered frames</source>
+            <translation>在已渲染的帧之间插入额外帧</translation>
+        </message>
+        <message>
+            <source>Advanced graphics</source>
+            <translation>高级图形</translation>
+        </message>
+        <message>
+            <source>Graphics</source>
+            <translation>图形</translation>
+        </message>
+        <message>
+            <source>Async shader compilation</source>
+            <translation>异步着色器编译</translation>
+        </message>
+        <message>
+            <source>Less stutter, but objects may briefly disappear.</source>
+            <translation>减少卡顿，但物体可能会短暂消失。</translation>
+        </message>
+        <message>
+            <source>Skip CPU inner invalidation</source>
+            <translation>跳过 CPU 内部失效处理</translation>
+        </message>
+        <message>
+            <source>Reduces CPU work but can cause games to hang.</source>
+            <translation>减少 CPU 开销，但可能导致游戏卡死。</translation>
+        </message>
+    </context>
 </TS>
