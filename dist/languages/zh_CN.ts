@@ -213,6 +213,15 @@ This would ban both their forum username and their IP address.</source>
 
 这将封禁他们的用户名和 IP 地址。</translation>
     </message>
+
+    <message>
+        <source>Chat</source>
+        <translation>聊天</translation>
+    </message>
+    <message>
+        <source>MEMBERS</source>
+        <translation>成员</translation>
+    </message>
 </context>
 <context>
     <name>ClientRoom</name>
@@ -8892,6 +8901,15 @@ Drag points to change position, or double-click table cells to edit values.</sou
         <source>Trigger rumble</source>
         <translation>扳机震动</translation>
     </message>
+
+    <message>
+        <source>Play HD Rumble through the DualSense haptic actuators, left and right apart. Works over USB (single wired DualSense) and Bluetooth (HID report 0x32); otherwise standard rumble is used.</source>
+        <translation>通过 DualSense 左右独立的触觉执行器播放 HD 震动。支持 USB（单个有线 DualSense）和蓝牙（HID 报告 0x32）；否则将使用标准震动。</translation>
+    </message>
+    <message>
+        <source>Trigger intensity: 1–100% in steps of 5. Available when Trigger rumble is on.</source>
+        <translation>扳机震动强度：1–100%，每次调整 5%。仅在启用扳机震动时可用。</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureWeb</name>
@@ -8963,6 +8981,23 @@ Drag points to change position, or double-click table cells to edit values.</sou
         <location line="+8"/>
         <source>Lichii Web Service</source>
         <translation>Lichii Web 服务</translation>
+    </message>
+
+    <message>
+        <source>Web Service configuration can only be changed when a public room isn't being hosted.</source>
+        <translation>仅在未主持公共房间时，才能更改网络服务配置。</translation>
+    </message>
+    <message>
+        <source>Mod Store</source>
+        <translation>Mod 商店</translation>
+    </message>
+    <message>
+        <source>&amp;API base URL:</source>
+        <translation>API 基础网址(&amp;A)：</translation>
+    </message>
+    <message>
+        <source>Leave blank to restore the default Mod Store address.</source>
+        <translation>留空即可恢复 Mod 商店的默认地址。</translation>
     </message>
 </context>
 <context>
@@ -9900,6 +9935,15 @@ Please go to Configure -&gt; System -&gt; Network and make a selection.</source>
         <location filename="../../src/lichii/multiplayer/host_room.ui" line="197"/>
         <source>Host Room</source>
         <translation>创建房间</translation>
+    </message>
+
+    <message>
+        <source>4–20 characters</source>
+        <translation>4–20 个字符</translation>
+    </message>
+    <message>
+        <source>2–16 players</source>
+        <translation>2–16 名玩家</translation>
     </message>
 </context>
 <context>
@@ -12938,6 +12982,63 @@ NUP 未发生更改。</translation>
         <source>Yes</source>
         <translation>是</translation>
     </message>
+
+    <message>
+        <source>Open &amp;Lichii Folders</source>
+        <translation>打开 Lichii 文件夹(&amp;L)</translation>
+    </message>
+    <message>
+        <source>&amp;Artwork Size</source>
+        <translation>美术图尺寸(&amp;A)</translation>
+    </message>
+    <message>
+        <source>Preserve Window Size Across Sessions</source>
+        <translation>在不同会话间保留窗口大小</translation>
+    </message>
+    <message>
+        <source>Keep the saved window size instead of resizing automatically when a game starts.</source>
+        <translation>保留已保存的窗口大小，而不是在游戏启动时自动调整。</translation>
+    </message>
+    <message>
+        <source>&amp;What's New in Lichii</source>
+        <translation>Lichii 更新内容(&amp;W)</translation>
+    </message>
+    <message>
+        <source>&amp;About Lichii</source>
+        <translation>关于 Lichii(&amp;A)</translation>
+    </message>
+    <message>
+        <source>Apply Recommended &amp;Settings...</source>
+        <translation>应用推荐设置(&amp;S)…</translation>
+    </message>
+    <message>
+        <source>Restore My &amp;Previous Settings</source>
+        <translation>恢复我&amp;之前的设置</translation>
+    </message>
+    <message>
+        <source>&amp;Lichii Dependencies</source>
+        <translation>Lichii 依赖项(&amp;L)</translation>
+    </message>
+    <message>
+        <source>&amp;Export Settings...</source>
+        <translation>导出设置(&amp;E)…</translation>
+    </message>
+    <message>
+        <source>&amp;Import Settings...</source>
+        <translation>导入设置(&amp;I)…</translation>
+    </message>
+    <message>
+        <source>&amp;Undo Settings Import</source>
+        <translation>撤销设置导入(&amp;U)</translation>
+    </message>
+    <message>
+        <source>&amp;Mod Store</source>
+        <translation>Mod 商店(&amp;M)</translation>
+    </message>
+    <message>
+        <source>Show Console &amp;Badges</source>
+        <translation>显示主机标记(&amp;B)</translation>
+    </message>
 </context>
 <context>
     <name>MigrationWorker</name>
@@ -13264,6 +13365,31 @@ Proceed anyway?</source>
         <location line="+7"/>
         <source>Lichii</source>
         <translation>Lichii</translation>
+    </message>
+
+    <message>
+        <source>Name</source>
+        <translation>名称</translation>
+    </message>
+    <message>
+        <source>Console avatars…</source>
+        <translation>主机头像…</translation>
+    </message>
+    <message>
+        <source>Image file…</source>
+        <translation>图片文件…</translation>
+    </message>
+    <message>
+        <source>Profile ID</source>
+        <translation>配置 ID</translation>
+    </message>
+    <message>
+        <source>Locked for existing profiles. 32 hex characters.</source>
+        <translation>现有配置不可更改。需要 32 位十六进制字符。</translation>
+    </message>
+    <message>
+        <source>Delete profile</source>
+        <translation>删除配置</translation>
     </message>
 </context>
 <context>
