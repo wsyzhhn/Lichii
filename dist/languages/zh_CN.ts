@@ -21864,4 +21864,11 @@ Try again without the recipe? The game still runs from the NX archive, but the o
             <translation>减少 CPU 开销，但可能导致游戏卡死。</translation>
         </message>
     </context>
+    <context>
+        <name>ConfirmDialog</name>
+        <message>
+            <source>Cancel</source>
+            <translation>取消</translation>
+        </message>
+    </context>
 </TS>
