@@ -9508,6 +9508,26 @@ Drag points to change position, or double-click table cells to edit values.</sou
         <source>Show Console Badges</source>
         <translation>显示主机标记</translation>
     </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Download artwork automatically</source>
+        <translation>自动下载游戏封面</translation>
+    </message>
+    <message>
+        <source>Looks up a banner for every game, and an icon for games without one, on steamgriddb.com. Art you choose yourself is never replaced, and art already downloaded is kept when this is off.</source>
+        <translation>在 steamgriddb.com 为每款游戏查找横幅；没有横幅的游戏则查找图标。不会替换你手动选择的图片；关闭此选项后，已下载的图片也会保留。</translation>
+    </message>
+    <message>
+        <source>Optional. Without a key, artwork comes through a shared proxy that needs none. With your own key, Lichii asks steamgriddb.com directly.</source>
+        <translation>此项可选。不填写密钥时，将通过无需密钥的共享代理获取图片。使用自己的密钥时，Lichii 会直接向 steamgriddb.com 请求图片。</translation>
+    </message>
+    <message>
+        <source>&lt;a href=&quot;%1&quot;&gt;Get a key&lt;/a&gt;</source>
+        <translation>&lt;a href=&quot;%1&quot;&gt;获取密钥&lt;/a&gt;</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureVibration</name>
