@@ -9451,7 +9451,7 @@ Drag points to change position, or double-click table cells to edit values.</sou
     <message>
         <location filename="../../src/lichii/configuration/configure_ui.cpp" line="227"/>
         <source>&lt;System&gt;</source>
-        <translation>&lt;System&gt;</translation>
+        <translation>跟随系统</translation>
     </message>
     <message>
         <location filename="../../src/lichii/configuration/configure_ui.cpp" line="228"/>
@@ -9527,6 +9527,10 @@ Drag points to change position, or double-click table cells to edit values.</sou
     <message>
         <source>&lt;a href=&quot;%1&quot;&gt;Get a key&lt;/a&gt;</source>
         <translation>&lt;a href=&quot;%1&quot;&gt;获取密钥&lt;/a&gt;</translation>
+    </message>
+    <message>
+        <source>Optional</source>
+        <translation>可选</translation>
     </message>
 </context>
 <context>
