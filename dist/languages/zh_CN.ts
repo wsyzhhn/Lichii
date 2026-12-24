@@ -14408,102 +14408,54 @@ Try again without the recipe? The game still runs from the NX archive, but the o
     </message>
 </context>
 
+
 <context>
     <name>Launcher</name>
     <message>
-        <source>Big Picture Menu</source>
-        <translation>大屏幕模式菜单</translation>
-    </message>
-    <message>
-        <source>Console</source>
-        <translation>主机</translation>
-    </message>
-    <message>
-        <source>Switch 2</source>
-        <translation>Switch 2</translation>
-    </message>
-    <message>
-        <source>Switch 1</source>
-        <translation>Switch 1</translation>
-    </message>
-    <message>
-        <source>Sort By</source>
-        <translation>排序方式</translation>
-    </message>
-    <message>
-        <source>Recent</source>
-        <translation>最近</translation>
-    </message>
-    <message>
-        <source>Play Time</source>
-        <translation>游玩时间</translation>
-    </message>
-    <message>
-        <source>Library</source>
-        <translation>游戏库</translation>
-    </message>
-    <message>
-        <source>Search Library</source>
-        <translation>搜索游戏库</translation>
-    </message>
-    <message>
-        <source>Add Game Folder…</source>
-        <translation>添加游戏文件夹…</translation>
-    </message>
-    <message>
-        <source>Load File…</source>
-        <translation>加载文件…</translation>
-    </message>
-    <message>
-        <source>Load Folder…</source>
-        <translation>加载文件夹…</translation>
-    </message>
-    <message>
-        <source>Install Files to NAND…</source>
-        <translation>安装文件到 NAND…</translation>
-    </message>
-    <message>
-        <source>Rescan Library</source>
-        <translation>重新扫描游戏库</translation>
-    </message>
-    <message>
-        <source>Multiplayer</source>
-        <translation>多人游戏</translation>
-    </message>
-    <message>
-        <source>Tools</source>
-        <translation>工具</translation>
-    </message>
-    <message>
-        <source>Help</source>
-        <translation>帮助</translation>
-    </message>
-    <message>
-        <source>Exit Big Picture Mode</source>
-        <translation>退出大屏幕模式</translation>
-    </message>
-    <message>
-        <source>Navigate</source>
-        <translation>导航</translation>
-    </message>
-    <message>
-        <source>Show menu bar</source>
-        <translation>显示菜单栏</translation>
+        <source>Show menu bar	Alt</source>
+        <translation>显示菜单栏	Alt</translation>
     </message>
     <message>
         <source>Add or load games</source>
         <translation>添加或加载游戏</translation>
     </message>
     <message>
+        <source>Add game folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load file…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
         <source>Tools &amp; help</source>
         <translation>工具与帮助</translation>
     </message>
     <message>
-        <source>Search games</source>
-        <translation>搜索游戏</translation>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出大屏幕模式</translation>
+    </message>
+    <message>
+        <source>Big Picture Menu</source>
+        <translation>大屏幕模式菜单</translation>
+    </message>
+    <message>
+        <source>Search games…</source>
+        <translation>搜索游戏…</translation>
     </message>
 </context>
-
 <context>
     <name>SettingsPage</name>
     <message>
@@ -14924,20 +14876,9 @@ Try again without the recipe? The game still runs from the NX archive, but the o
     </message>
 </context>
 
+
 <context>
     <name>TopBar</name>
-    <message>
-        <source>Minimize window</source>
-        <translation>最小化窗口</translation>
-    </message>
-    <message>
-        <source>Maximize or restore window</source>
-        <translation>最大化或还原窗口</translation>
-    </message>
-    <message>
-        <source>Close window</source>
-        <translation>关闭窗口</translation>
-    </message>
     <message>
         <source>Switch 2</source>
         <translation>Switch 2</translation>
@@ -14971,7 +14912,6 @@ Try again without the recipe? The game still runs from the NX archive, but the o
         <translation>搜索游戏</translation>
     </message>
 </context>
-
 <context>
     <name>InGameMenu</name>
     <message>
@@ -15320,11 +15260,16 @@ Try again without the recipe? The game still runs from the NX archive, but the o
     </message>
 </context>
 
+
 <context>
     <name>BugReportPrivacyDialog</name>
     <message>
         <source>Privacy of bug reports</source>
         <translation>错误报告隐私说明</translation>
+    </message>
+    <message>
+        <source>Read</source>
+        <translation>阅读</translation>
     </message>
     <message>
         <source>Privacy</source>
@@ -15337,10 +15282,94 @@ Try again without the recipe? The game still runs from the NX archive, but the o
 </context>
 
 <context>
-    <name>PillButton</name>
+    <name>QWidget</name>
     <message>
-        <source>Read</source>
-        <translation>阅读</translation>
+        <source>Big Picture Menu</source>
+        <translation>大屏幕模式菜单</translation>
+    </message>
+    <message>
+        <source>Console</source>
+        <translation>主机</translation>
+    </message>
+    <message>
+        <source>Switch 2</source>
+        <translation>Switch 2</translation>
+    </message>
+    <message>
+        <source>Switch 1</source>
+        <translation>Switch 1</translation>
+    </message>
+    <message>
+        <source>Sort By</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <source>Recent</source>
+        <translation>最近</translation>
+    </message>
+    <message>
+        <source>Play Time</source>
+        <translation>游玩时间</translation>
+    </message>
+    <message>
+        <source>Library</source>
+        <translation>游戏库</translation>
+    </message>
+    <message>
+        <source>Search Library</source>
+        <translation>搜索游戏库</translation>
+    </message>
+    <message>
+        <source>Add Game Folder…</source>
+        <translation>添加游戏文件夹…</translation>
+    </message>
+    <message>
+        <source>Load File…</source>
+        <translation>加载文件…</translation>
+    </message>
+    <message>
+        <source>Load Folder…</source>
+        <translation>加载文件夹…</translation>
+    </message>
+    <message>
+        <source>Install Files to NAND…</source>
+        <translation>安装文件到 NAND…</translation>
+    </message>
+    <message>
+        <source>Rescan Library</source>
+        <translation>重新扫描游戏库</translation>
+    </message>
+    <message>
+        <source>Multiplayer</source>
+        <translation>多人游戏</translation>
+    </message>
+    <message>
+        <source>Tools</source>
+        <translation>工具</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>帮助</translation>
+    </message>
+    <message>
+        <source>Exit Big Picture Mode</source>
+        <translation>退出大屏幕模式</translation>
+    </message>
+    <message>
+        <source>Navigate</source>
+        <translation>导航</translation>
+    </message>
+    <message>
+        <source>Minimize window</source>
+        <translation>最小化窗口</translation>
+    </message>
+    <message>
+        <source>Maximize or restore window</source>
+        <translation>最大化或还原窗口</translation>
+    </message>
+    <message>
+        <source>Close window</source>
+        <translation>关闭窗口</translation>
     </message>
 </context>
 </TS>
