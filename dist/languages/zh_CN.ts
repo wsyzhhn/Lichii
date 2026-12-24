@@ -12339,7 +12339,7 @@ NUP 未发生更改。</translation>
     </message>
     <message>
         <source>Raw amiibo images (%1);;All Files (*)</source>
-        <translation>Amiibo 原始图像（%1）；；所有文件（*）</translation>
+        <translation>Amiibo 原始图像（%1）;;所有文件（*）</translation>
     </message>
     <message>
         <source>Lichii settings (*.%1)</source>
@@ -12347,7 +12347,7 @@ NUP 未发生更改。</translation>
     </message>
     <message>
         <source>Lichii settings (*.%1);;All files (*)</source>
-        <translation>Lichii 设置（*.%1）；；所有文件（*）</translation>
+        <translation>Lichii 设置（*.%1）;;所有文件（*）</translation>
     </message>
     <message>
         <source>ExeFS and RomFS of the dump</source>
@@ -18338,9 +18338,9 @@ Try again without the recipe? The game still runs from the NX archive, but the o
         <source>%1 on thread %2</source>
         <translation>%1（线程 %2）</translation>
     </message>
-    <message>
+    <message numerus="yes">
         <source>%1 and %n more</source>
-        <translation>%1 等另外 %n 处</translation>
+        <translation><numerusform>%1 等另外 %n 处</numerusform></translation>
     </message>
     <message>
         <source>%1, changed settings: %2</source>
