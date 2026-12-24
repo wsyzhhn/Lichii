@@ -14455,6 +14455,7 @@ Try again without the recipe? The game still runs from the NX archive, but the o
         <source>Search games…</source>
         <translation>搜索游戏…</translation>
     </message>
+
 </context>
 <context>
     <name>SettingsPage</name>
@@ -14670,6 +14671,71 @@ Try again without the recipe? The game still runs from the NX archive, but the o
         <source>Reduces CPU work but can cause games to hang.</source>
         <translation>减少 CPU 开销，但可能导致游戏卡死。</translation>
     </message>
+
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开启</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Select</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Next</source>
+        <translation>下一步</translation>
+    </message>
+    <message>
+        <source>LSFG</source>
+        <translation>LSFG</translation>
+    </message>
+    <message>
+        <source>Optical Flow</source>
+        <translation>光流</translation>
+    </message>
+    <message>
+        <source>DLSS FG</source>
+        <translation>DLSS 帧生成</translation>
+    </message>
+    <message>
+        <source>FSR 1</source>
+        <translation>FSR 1</translation>
+    </message>
+    <message>
+        <source>FSR 1 Soft</source>
+        <translation>FSR 1 柔和</translation>
+    </message>
+    <message>
+        <source>SGSR</source>
+        <translation>SGSR</translation>
+    </message>
+    <message>
+        <source>SGSR EdgeDir</source>
+        <translation>SGSR EdgeDir</translation>
+    </message>
+    <message>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <source>Apply</source>
+        <translation>应用</translation>
+    </message>
+    <message>
+        <source>Graphics</source>
+        <translation>图形</translation>
+    </message>
 </context>
 
 <context>
@@ -14874,6 +14940,11 @@ Try again without the recipe? The game still runs from the NX archive, but the o
         <source>Done</source>
         <translation>完成</translation>
     </message>
+
+    <message>
+        <source>Skip</source>
+        <translation>跳过</translation>
+    </message>
 </context>
 
 
@@ -14910,6 +14981,19 @@ Try again without the recipe? The game still runs from the NX archive, but the o
     <message>
         <source>Search games</source>
         <translation>搜索游戏</translation>
+    </message>
+
+    <message>
+        <source>All</source>
+        <translation>全部</translation>
+    </message>
+    <message>
+        <source>Lichii</source>
+        <translation>Lichii</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
     </message>
 </context>
 <context>
@@ -15050,6 +15134,63 @@ Try again without the recipe? The game still runs from the NX archive, but the o
         <source>Resolution · Scaling filter</source>
         <translation>分辨率 · 缩放滤镜</translation>
     </message>
+
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <source>On</source>
+        <translation>开启</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Capture</source>
+        <translation>截图</translation>
+    </message>
+    <message>
+        <source>Fullscreen</source>
+        <translation>全屏</translation>
+    </message>
+    <message>
+        <source>FX</source>
+        <translation>特效</translation>
+    </message>
+    <message>
+        <source>Turbo</source>
+        <translation>加速</translation>
+    </message>
+    <message>
+        <source>Auto</source>
+        <translation>自动</translation>
+    </message>
+    <message>
+        <source>Docked</source>
+        <translation>底座模式</translation>
+    </message>
+    <message>
+        <source>Handheld</source>
+        <translation>掌机模式</translation>
+    </message>
+    <message>
+        <source>%1 · %2</source>
+        <translation>%1 · %2</translation>
+    </message>
+    <message>
+        <source>Select</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Audio</source>
+        <translation>音频</translation>
+    </message>
 </context>
 
 <context>
@@ -15061,6 +15202,15 @@ Try again without the recipe? The game still runs from the NX archive, but the o
     <message>
         <source>Show the bar</source>
         <translation>显示状态栏</translation>
+    </message>
+
+    <message>
+        <source>%1 · %2</source>
+        <translation>%1 · %2</translation>
+    </message>
+    <message>
+        <source>%1 ms</source>
+        <translation>%1 毫秒</translation>
     </message>
 </context>
 
@@ -15129,6 +15279,23 @@ Try again without the recipe? The game still runs from the NX archive, but the o
     <message>
         <source>Replace “%1”?</source>
         <translation>要替换“%1”吗？</translation>
+    </message>
+
+    <message>
+        <source>File type</source>
+        <translation>文件类型</translation>
+    </message>
+    <message>
+        <source>Save</source>
+        <translation>保存</translation>
+    </message>
+    <message>
+        <source>Select</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>取消</translation>
     </message>
 </context>
 
@@ -15258,6 +15425,19 @@ Try again without the recipe? The game still runs from the NX archive, but the o
         <source>%1 of them with players right now</source>
         <translation>其中 %1 款目前有玩家在线</translation>
     </message>
+
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>All</source>
+        <translation>全部</translation>
+    </message>
+    <message>
+        <source>Games on Nextendo, %1 of them with players right now</source>
+        <translation>Nextendo 上的游戏，其中 %1 款目前有玩家在线</translation>
+    </message>
 </context>
 
 
@@ -15370,6 +15550,39 @@ Try again without the recipe? The game still runs from the NX archive, but the o
     <message>
         <source>Close window</source>
         <translation>关闭窗口</translation>
+    </message>
+
+    <message>
+        <source>Lichii</source>
+        <translation>Lichii</translation>
+    </message>
+    <message>
+        <source>All</source>
+        <translation>全部</translation>
+    </message>
+    <message>
+        <source>Name</source>
+        <translation>名称</translation>
+    </message>
+    <message>
+        <source>Size</source>
+        <translation>大小</translation>
+    </message>
+    <message>
+        <source>System</source>
+        <translation>系统</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>设置</translation>
+    </message>
+    <message>
+        <source>Select</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
     </message>
 </context>
 </TS>
