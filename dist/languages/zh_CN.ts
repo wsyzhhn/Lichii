@@ -16454,6 +16454,39 @@ or click to browse</source>
         <source>Searching for an icon failed unexpectedly: %1</source>
         <translation>查找图标发生意外错误：%1</translation>
     </message>
+
+    <message>
+        <source>Enter a game name first so the icon can be found.</source>
+        <translation>请先输入游戏名称，以便查找图标。</translation>
+    </message>
+    <message>
+        <source>Icon %1</source>
+        <translation>图标 %1</translation>
+    </message>
+    <message>
+        <source>Select an icon, then choose OK.</source>
+        <translation>选择一个图标，然后点击“确定”。</translation>
+    </message>
+    <message>
+        <source>Double-click an icon to accept it.</source>
+        <translation>双击图标以确认选择。</translation>
+    </message>
+    <message>
+        <source>SteamGridDB rejected the saved API key. Clear it to search without a key.</source>
+        <translation>SteamGridDB 拒绝了已保存的 API 密钥。清除密钥后可不使用密钥进行搜索。</translation>
+    </message>
+    <message>
+        <source>Empty: search without a key</source>
+        <translation>留空：不使用密钥搜索</translation>
+    </message>
+    <message>
+        <source>Could not reach the icon sources. Check your connection and try again.</source>
+        <translation>无法连接到图标来源。请检查网络连接后重试。</translation>
+    </message>
+    <message>
+        <source>Searching for an icon failed unexpectedly: %1.</source>
+        <translation>搜索图标时发生意外错误：%1。</translation>
+    </message>
 </context>
 <context>
     <name>NupEditDialog</name>
