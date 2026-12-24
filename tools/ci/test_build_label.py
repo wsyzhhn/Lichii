@@ -51,9 +51,9 @@ class BuildLabelTest(unittest.TestCase):
         api.assert_called_once_with("actions/runs/101")
 
     @patch("build_label.api")
-    def test_only_unpublished_manual_runs_are_testers(self, api):
+    def test_unpublished_manual_runs_keep_normal_application_title(self, api):
         os.environ.update(PUBLISH_RELEASE="false", GITHUB_REF="refs/heads/test/fix")
-        self.assertEqual(build_label(), ("Test build 710", ""))
+        self.assertEqual(build_label(), ("Lichii", ""))
         os.environ["NIGHTLY"] = "true"
         self.assertEqual(build_label(), ("Test build 710", ""))
         os.environ["PUBLISH_RELEASE"] = "true"
