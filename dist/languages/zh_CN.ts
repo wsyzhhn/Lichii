@@ -5641,6 +5641,35 @@ Would you like to delete the old save data?</source>
         <source>The default key sequence is already assigned to: %1</source>
         <translation>默认的按键序列已分配给: %1</translation>
     </message>
+
+    <message>
+        <source>%1 is already assigned to %2. %3 remains unbound.</source>
+        <translation>%1 已分配给 %2。%3 将保持未绑定状态。</translation>
+    </message>
+    <message>
+        <source>%1 is already assigned to %2. %3 still uses %4.</source>
+        <translation>%1 已分配给 %2。%3 仍使用 %4。</translation>
+    </message>
+    <message>
+        <source>Controller binding</source>
+        <translation>控制器按键绑定</translation>
+    </message>
+    <message>
+        <source>Press a controller chord</source>
+        <translation>按下控制器组合键</translation>
+    </message>
+    <message>
+        <source>Waiting…</source>
+        <translation>等待输入…</translation>
+    </message>
+    <message>
+        <source>Lichii restores the prior binding if no input arrives within 2.5 seconds.</source>
+        <translation>如果 2.5 秒内没有输入，Lichii 将恢复之前的按键绑定。</translation>
+    </message>
+    <message>
+        <source>%1 is already assigned to %2. The previous binding was kept.</source>
+        <translation>%1 已分配给 %2。已保留之前的绑定。</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureInput</name>
@@ -7790,6 +7819,55 @@ Once deleted, these can NOT be recovered. Are you 100% sure you want to delete t
         <source>No usable ReShade FX effects were found. Place .fx files in the post_shaders folder.</source>
         <translation>找不到可用的 ReShade FX 效果。请将 .fx 文件放到 post_shaders 文件夹中。</translation>
     </message>
+
+    <message>
+        <source>Installed techniques</source>
+        <translation>已安装的特效技术</translation>
+    </message>
+    <message>
+        <source>Effect chain</source>
+        <translation>特效链</translation>
+    </message>
+    <message>
+        <source>Rendered in order</source>
+        <translation>按顺序渲染</translation>
+    </message>
+    <message>
+        <source>Preset name</source>
+        <translation>预设名称</translation>
+    </message>
+    <message>
+        <source>Enter a name</source>
+        <translation>输入名称</translation>
+    </message>
+    <message>
+        <source>Collapse</source>
+        <translation>折叠</translation>
+    </message>
+    <message>
+        <source>Expand</source>
+        <translation>展开</translation>
+    </message>
+    <message>
+        <source>Effect file missing</source>
+        <translation>特效文件缺失</translation>
+    </message>
+    <message>
+        <source>Effect failed to compile</source>
+        <translation>特效编译失败</translation>
+    </message>
+    <message>
+        <source>Technique</source>
+        <translation>技术</translation>
+    </message>
+    <message>
+        <source>The file for this effect, %1, is no longer in the post_shaders folder.</source>
+        <translation>此特效对应的文件 %1 已不在 post_shaders 文件夹中。</translation>
+    </message>
+    <message>
+        <source>Effect values</source>
+        <translation>特效参数</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureProfileManager</name>
@@ -7896,6 +7974,27 @@ Once deleted, these can NOT be recovered. Are you 100% sure you want to delete t
         <source>Edit User</source>
         <translation>编辑用户</translation>
     </message>
+
+    <message>
+        <source>Switch user: %1</source>
+        <translation>切换用户：%1</translation>
+    </message>
+    <message>
+        <source>Current profile</source>
+        <translation>当前配置</translation>
+    </message>
+    <message>
+        <source>Switch user</source>
+        <translation>切换用户</translation>
+    </message>
+    <message>
+        <source>Manage profiles</source>
+        <translation>管理配置</translation>
+    </message>
+    <message>
+        <source>Edit profile</source>
+        <translation>编辑配置</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureProfileManagerDeleteDialog</name>
@@ -7915,6 +8014,19 @@ Once deleted, these can NOT be recovered. Are you 100% sure you want to delete t
 UUID: %2</source>
         <translation>名称: %1
 UUID: %2</translation>
+    </message>
+
+    <message>
+        <source>Every game save of this profile is deleted from this PC. This cannot be undone.</source>
+        <translation>此配置下的所有游戏存档都将从这台电脑中删除。此操作无法撤销。</translation>
+    </message>
+    <message>
+        <source>Delete profile</source>
+        <translation>删除配置</translation>
+    </message>
+    <message>
+        <source>Delete %1?</source>
+        <translation>要删除 %1 吗？</translation>
     </message>
 </context>
 <context>
