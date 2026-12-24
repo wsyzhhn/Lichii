@@ -7720,6 +7720,174 @@ Current values are %1% and %2% respectively.</source>
         <source>Show the game's own icon again. Saved when you close Game Settings.</source>
         <translation>重新显示游戏自带图标。关闭“游戏设置”时保存。</translation>
     </message>
+    <message>
+      <source>Game Settings</source>
+      <translation>游戏设置</translation>
+    </message>
+    <message>
+      <source>Edit title and icon in the file</source>
+      <translation>在游戏文件中编辑名称和图标</translation>
+    </message>
+    <message>
+      <source>Saves and closes Game Settings, then opens the editor</source>
+      <translation>保存并关闭游戏设置，然后打开编辑器</translation>
+    </message>
+    <message>
+      <source>Input profiles</source>
+      <translation>输入配置档</translation>
+    </message>
+    <message>
+      <source>What Lichii knows about this game and its file</source>
+      <translation>Lichii 识别到的游戏及文件信息</translation>
+    </message>
+    <message>
+      <source>Remove this game's custom configuration</source>
+      <translation>删除此游戏的自定义配置</translation>
+    </message>
+    <message>
+      <source>Add ZIP</source>
+      <translation>添加 ZIP 压缩包</translation>
+    </message>
+    <message>
+      <source>Your own files</source>
+      <translation>本地文件</translation>
+    </message>
+    <message>
+      <source>Cheats included</source>
+      <translation>包含金手指</translation>
+    </message>
+    <message>
+      <source>From the Mod Store</source>
+      <translation>来自 Mod 商店</translation>
+    </message>
+    <message>
+      <source>Use Install update or DLC… in the game's menu</source>
+      <translation>请在游戏菜单中使用“安装更新或 DLC…”功能。</translation>
+    </message>
+    <message>
+      <source>Default input</source>
+      <translation>默认输入</translation>
+    </message>
+    <message>
+      <source>Extra graphics</source>
+      <translation>额外图形选项</translation>
+    </message>
+    <message>
+      <source>30 FPS mode</source>
+      <translation>30 FPS 模式</translation>
+    </message>
+    <message>
+      <source>60 FPS mode</source>
+      <translation>60 FPS 模式</translation>
+    </message>
+    <message>
+      <source>Drop to 30 FPS when slow</source>
+      <translation>性能不足时降至 30 FPS</translation>
+    </message>
+    <message>
+      <source>Dynamic FPS</source>
+      <translation>动态 FPS</translation>
+    </message>
+    <message>
+      <source>Experimental</source>
+      <translation>实验性功能</translation>
+    </message>
+    <message>
+      <source>Hyrule Warriors: Age of Imprisonment</source>
+      <translation>塞尔达无双：封印战记</translation>
+    </message>
+    <message>
+      <source>The Legend of Zelda: Ocarina of Time</source>
+      <translation>塞尔达传说：时之笛</translation>
+    </message>
+    <message>
+      <source>Overrides Max FPS on the host presenter; Auto follows Max FPS</source>
+      <translation>覆盖主机呈现器的最高帧率；自动模式跟随“最高 FPS”设置</translation>
+    </message>
+    <message>
+      <source>On supported builds and devices</source>
+      <translation>仅适用于支持此功能的版本和设备</translation>
+    </message>
+    <message>
+      <source>Use the game's own DLSS</source>
+      <translation>使用游戏自带的 DLSS</translation>
+    </message>
+    <message>
+      <source>Auto flow scale</source>
+      <translation>自动光流缩放</translation>
+    </message>
+    <message>
+      <source>Only for this game</source>
+      <translation>仅对此游戏生效</translation>
+    </message>
+    <message>
+      <source>Intel GPUs only</source>
+      <translation>仅限 Intel 显卡</translation>
+    </message>
+    <message>
+      <source>Custom RTC date</source>
+      <translation>自定义 RTC 日期</translation>
+    </message>
+    <message>
+      <source>Limit speed percent</source>
+      <translation>速度限制百分比</translation>
+    </message>
+    <message>
+      <source>Synchronize core speed</source>
+      <translation>同步核心速度</translation>
+    </message>
+    <message>
+      <source>77–65535</source>
+      <translation>77–65535</translation>
+    </message>
+    <message>
+      <source>The output engine determines the device list</source>
+      <translation>输出引擎决定可用设备列表</translation>
+    </message>
+    <message>
+      <source>Real applets need their firmware files</source>
+      <translation>真实应用程序需要对应的固件文件</translation>
+    </message>
+    <message>
+      <source>NUP archive</source>
+      <translation>NUP 归档文件</translation>
+    </message>
+    <message>
+      <source>Info and file</source>
+      <translation>信息与文件</translation>
+    </message>
+    <message>
+      <source>Use the name from the game file</source>
+      <translation>使用游戏文件中的名称</translation>
+    </message>
+    <message>
+      <source>Banner</source>
+      <translation>横幅图片</translation>
+    </message>
+    <message>
+      <source>Choose image</source>
+      <translation>选择图片</translation>
+    </message>
+    <message>
+      <source>Change match</source>
+      <translation>更改匹配结果</translation>
+    </message>
+    <message>
+      <source>Use automatic</source>
+      <translation>恢复自动选择</translation>
+    </message>
+    <message>
+      <source>Select Banner</source>
+      <translation>选择横幅图片</translation>
+    </message>
+    <message>
+      <source>No banner</source>
+      <translation>没有横幅图片</translation>
+    </message>
+    <message>
+      <source>Looking for a banner…</source>
+      <translation>正在查找横幅图片…</translation>
+    </message>
 </context>
 <context>
     <name>ConfigurePerGameAddons</name>
@@ -7865,6 +8033,38 @@ Once deleted, these can NOT be recovered. Are you 100% sure you want to delete t
     <message>
         <source>This update is part of the game file.</source>
         <translation>此更新已包含在游戏文件中。</translation>
+    </message>
+    <message>
+      <source>Currently detected version</source>
+      <translation>当前检测到的版本</translation>
+    </message>
+    <message>
+      <source>Embedded</source>
+      <translation>内置</translation>
+    </message>
+    <message>
+      <source>Local mod actions</source>
+      <translation>本地 Mod 操作</translation>
+    </message>
+    <message>
+      <source>Browse</source>
+      <translation>浏览</translation>
+    </message>
+    <message>
+      <source>No Mod Store mods yet</source>
+      <translation>尚无 Mod 商店内容</translation>
+    </message>
+    <message>
+      <source>No mods yet</source>
+      <translation>尚无 Mod</translation>
+    </message>
+    <message>
+      <source>No updates or DLC</source>
+      <translation>没有更新或 DLC</translation>
+    </message>
+    <message>
+      <source>Detecting icon…</source>
+      <translation>正在检测图标…</translation>
     </message>
 </context>
 <context>
