@@ -5483,6 +5483,11 @@ Would you like to delete the old save data?</source>
         <source> Hz</source>
         <translation> Hz</translation>
     </message>
+
+    <message>
+        <source>Resolution: Locked to 1x so turf points and the special gauge count correctly.</source>
+        <translation>分辨率：锁定为 1 倍，以确保 turf 点数和特殊槽计数正确。</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureGraphicsAdvanced</name>
@@ -8179,6 +8184,11 @@ UUID: %2</translation>
         <location filename="../../src/lichii/configuration/configure_system.cpp" line="71"/>
         <source>Warning: &quot;%1&quot; is not a valid language for region &quot;%2&quot;</source>
         <translation>警告：“ %1 ”并不是“ %2 ”地区的有效语言</translation>
+    </message>
+
+    <message>
+        <source>Warning: "%1" is not a valid language for region "%2"</source>
+        <translation>警告：“%1”不是地区“%2”适用的有效语言。</translation>
     </message>
 </context>
 <context>
