@@ -8182,6 +8182,46 @@ Once deleted, these can NOT be recovered. Are you 100% sure you want to delete t
       <source>The game name could not be saved. Game Settings remains open </source>
       <translation>无法保存游戏名称。游戏设置窗口仍保持打开</translation>
     </message>
+    <message>
+      <source>Your own files</source>
+      <translation>本地文件</translation>
+    </message>
+    <message>
+      <source>From the Mod Store</source>
+      <translation>来自 Mod 商店</translation>
+    </message>
+    <message>
+      <source>Updates and DLC</source>
+      <translation>更新和 DLC</translation>
+    </message>
+    <message>
+      <source>Mods you install from the Mod Store show here.</source>
+      <translation>从 Mod 商店安装的 Mod 会显示在这里。</translation>
+    </message>
+    <message>
+      <source>Add a folder or ZIP, or browse the Mod Store.</source>
+      <translation>添加文件夹或 ZIP 压缩包，或浏览 Mod 商店。</translation>
+    </message>
+    <message>
+      <source>Use Install update or DLC… in the game's menu.</source>
+      <translation>请在游戏菜单中使用“安装更新或 DLC…”功能。</translation>
+    </message>
+    <message>
+      <source>More for %1</source>
+      <translation>更多：%1</translation>
+    </message>
+    <message>
+      <source>Unverified</source>
+      <translation>未经验证</translation>
+    </message>
+    <message>
+      <source>Unknown</source>
+      <translation>未知</translation>
+    </message>
+    <message>
+      <source>by %1</source>
+      <translation>作者：%1</translation>
+    </message>
 </context>
 <context>
     <name>ConfigurePostProcessing</name>
@@ -8355,10 +8395,6 @@ Once deleted, these can NOT be recovered. Are you 100% sure you want to delete t
     <message>
         <source>Effect values</source>
         <translation>特效参数</translation>
-    </message>
-    <message>
-        <source>No usable ReShade FX effects were found. Place .fx files in the </source>
-        <translation>未找到可用的 ReShade FX 特效。请将 .fx 文件放入指定目录。</translation>
     </message>
 </context>
 <context>
@@ -16806,14 +16842,6 @@ Error code: %2.</source>
         <location line="+36"/>
         <source>%1%</source>
         <translation>%1%</translation>
-    </message>
-    <message>
-        <source>Choose the microphone used by games. Start a test and speak </source>
-        <translation>选择游戏使用的麦克风。开始测试并说话，</translation>
-    </message>
-    <message>
-        <source>Unable to open the microphone. Check the device and microphone </source>
-        <translation>无法打开麦克风。请检查设备和麦克风</translation>
     </message>
 </context>
 <context>
