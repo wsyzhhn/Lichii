@@ -12,7 +12,9 @@
 #include <QCheckBox>
 #include <QComboBox>
 #include <QCoreApplication>
+#include <QDir>
 #include <QDirIterator>
+#include <QFileInfo>
 #include <QHBoxLayout>
 #include <QLabel>
 #include <QLineEdit>
@@ -108,7 +110,21 @@ QStringList BuiltInLanguages() {
         QString locale = it.next();
         locale.truncate(locale.lastIndexOf(QLatin1Char{'.'}));
         locale.remove(0, locale.lastIndexOf(QLatin1Char{'/'}) + 1);
-        locales.append(locale);
+        if (!locales.contains(locale)) {
+            locales.append(locale);
+        }
+    }
+
+    // Also expose translation packs placed in <application directory>/translations.
+    const QString external_dir =
+        QDir(QCoreApplication::applicationDirPath()).filePath(QStringLiteral("translations"));
+    QDirIterator external_it(external_dir, QStringList{QStringLiteral("*.qm")},
+                             QDir::Files, QDirIterator::NoIteratorFlags);
+    while (external_it.hasNext()) {
+        const QString locale = QFileInfo(external_it.next()).completeBaseName();
+        if (!locales.contains(locale)) {
+            locales.append(locale);
+        }
     }
     return locales;
 }
@@ -266,7 +282,10 @@ void ConfigureUi::SetConfiguration() {
         // back to the base language (de.qm for de_AT), and shows English without one.
         QTranslator probe;
         QString name = LanguageName(language, BuiltInLanguages());
-        if (!probe.load(language, QStringLiteral(":/languages/"))) {
+        const QString external_dir =
+            QDir(QCoreApplication::applicationDirPath()).filePath(QStringLiteral("translations"));
+        if (!probe.load(language, external_dir + QLatin1Char('/')) &&
+            !probe.load(language, QStringLiteral(":/languages/"))) {
             name = tr("%1 - not in this build").arg(name);
         }
         ui->language_combobox->addItem(name, language);

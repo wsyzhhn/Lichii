@@ -525,7 +525,7 @@ private slots:
             QPointer<BugReportPrivacyDialog> privacy = shown(*panel);
             QVERIFY(privacy);
             const QString page = text(*privacy);
-            for (const char* const part : {"not anonymous", "Cloudflare", "Capy", "90 days",
+            for (const char* const part : {"报告并非匿名", "Cloudflare", "Capy", "90 days",
                                            "github.com/zortos293"}) {
                 QVERIFY2(page.contains(QLatin1String(part)), part);
             }

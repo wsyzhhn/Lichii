@@ -47,7 +47,8 @@ def build_label():
     if os.environ["GITHUB_EVENT_NAME"] != "workflow_dispatch":
         return "", ""
     if os.environ["PUBLISH_RELEASE"] == "false":
-        return f"Test build {number}", ""
+        # Non-release builds keep the normal application identity in the window title.
+        return "Lichii", ""
     if os.environ["PUBLISH_RELEASE"] != "true" or os.environ["GITHUB_REF"] != "refs/heads/nx2":
         return "", ""
 

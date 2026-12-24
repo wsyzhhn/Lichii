@@ -1,65 +1,65 @@
-# Privacy of bug reports
+# 错误报告隐私说明
 
-Lichii has two kinds of reports: the ones you make with **Ctrl+F12** or **Help → Report a Bug**, and small automatic ones that are off until you turn them on.
+Lichii 有两类错误报告：一类是你通过 **Ctrl+F12** 或 **帮助 → 报告错误** 主动提交的报告；另一类是默认关闭、需要你主动启用的简短自动报告。
 
-## Automatic reports
+## 自动报告
 
-Lichii asks once whether it may send these. You can change your answer in **Settings → Diagnostics → Send automatic reports**. With a yes, Lichii sends a small report when a game crashes, the graphics driver fails or a game doesn't start. A card gives you 8 seconds to stop it.
+Lichii 只会询问一次是否允许发送自动报告。你可以在 **设置 → 诊断 → 发送自动报告** 中更改选择。如果你允许发送，当游戏崩溃、显卡驱动发生故障或游戏无法启动时，Lichii 会发送一份简短报告。发送前会显示一个提示卡片，你有 8 秒时间取消。
 
-It holds:
+自动报告包含：
 
-- what went wrong, and where in the code of Lichii, the system or the graphics driver
-- the game's ID and version, and the Lichii build
-- the Lichii settings that affect games, if you changed them
-- your processor, memory size, graphics card, driver and system
-- the date, without the time. The server also keeps when the report arrived
+- 出错情况，以及 Lichii、系统或显卡驱动代码中发生问题的位置
+- 游戏 ID、游戏版本和 Lichii 构建版本
+- 可能影响游戏运行的 Lichii 设置（仅限你修改过的设置）
+- 处理器、内存容量、显卡、驱动程序和操作系统信息
+- 日期，不包含具体时间；服务器也会记录报告到达的时间
 
-It never holds your name, your PC's user name, file paths, screenshots, logs, save files or accounts, and it has no ID of you or your PC.
+自动报告不会包含你的姓名、电脑用户名、文件路径、屏幕截图、日志、存档或账户信息，也不会包含能够识别你或你的电脑的 ID。
 
-You can read and delete each one that was sent in **Settings → Diagnostics → Bug reports**. Lichii keeps the last 50 reports there.
+你可以在 **设置 → 诊断 → 错误报告** 中查看并删除已发送的自动报告。Lichii 最多保留最近 50 份报告。
 
-The rest of this page is about the reports you make yourself, except where it says all reports.
+除非另有说明，本页面其余内容均针对你主动提交的报告。
 
-## You decide what is sent
+## 由你决定发送什么
 
-Lichii sends a report you make only after you press **Send**. When the panel opens, it asks the server how large a report may be, and that request holds only Lichii's version. You can save the ZIP on your PC instead. Some builds can only save.
+只有在你点击 **发送** 后，Lichii 才会提交你主动创建的报告。打开报告面板时，Lichii 会向服务器查询报告大小限制；该请求只包含 Lichii 的版本信息。你也可以选择将报告 ZIP 文件保存到自己的电脑。部分构建版本仅支持保存报告。
 
-## What is in a report
+## 报告包含哪些内容
 
-- the text you type
-- if a game is running: a screenshot, and the game's images and shaders from that moment
-- Lichii's logs, also from the last time you used it, with the names of folders, game files and mods
-- your settings, and your PC's hardware and system
-- what Lichii was doing, and its recent crashes
+- 你填写的文字
+- 如果当时正在运行游戏：一张屏幕截图，以及该时刻游戏的图像和着色器
+- Lichii 的日志（也包括你上一次使用软件时留下的日志），其中可能包含文件夹名称、游戏文件名称和 Mod 名称
+- 你的设置，以及电脑硬件和系统信息
+- Lichii 当时正在执行的操作和近期崩溃记录
 
-## A report is not anonymous
+## 报告并非匿名
 
-Lichii removes your PC's user name, your Lichii and profile names, room chat, and your Web Service and Multiplayer settings. It can miss something, a name can be visible in the screenshot, and the text you type is sent as it is. Your saves and keys are not included.
+Lichii 会从报告中移除电脑用户名、Lichii 用户名和个人资料名称、房间聊天记录，以及网络服务和多人游戏设置。但清理可能并不完全：屏幕截图中仍可能出现名称，而你填写的文字会原样发送。报告不会包含你的存档和密钥。
 
-## Why we ask for it
+## 收集报告的目的
 
-To find and fix problems in Lichii.
+帮助我们发现并修复 Lichii 中的问题。
 
-## Who can see it
+## 谁可以查看报告
 
-This is the same for all reports.
+以下规则适用于所有报告。
 
-- Zortos runs the private report server. Only Lichii's maintainers can sign in to it.
-- Reports go through Cloudflare, which sees your IP address. The report server doesn't store your address.
-- A maintainer can send a summary of a problem to Capy, an AI coding service. It has the game, the Lichii build, the graphics card and driver, the system, the crash line and its call stack, each report's ID and time, and the first 300 characters you typed. It doesn't have the ZIP, the screenshot, your settings or the rest of the log. If the summary isn't enough, a maintainer can also give an AI tool parts of the report.
+- Zortos 负责运行私有报告服务器。只有 Lichii 维护者能够登录该服务器。
+- 报告会经过 Cloudflare，因此 Cloudflare 可以看到你的 IP 地址。报告服务器不会存储你的 IP 地址。
+- 维护者可能会将问题摘要发送给 AI 编程服务 Capy。摘要包含游戏、Lichii 构建版本、显卡及驱动、系统信息、崩溃行及其调用堆栈、每份报告的 ID 和时间，以及你填写内容的前 300 个字符。摘要不包含 ZIP 文件、屏幕截图、你的设置或完整日志。如果摘要不足以定位问题，维护者也可能向 AI 工具提供报告中的部分内容。
 
-## How long we keep it
+## 报告会保留多久
 
-Every report is deleted 90 days after it arrives. If the server runs out of space, the oldest ZIPs are deleted sooner. Your text and a short summary then stay until the 90 days are over. A summary that was already sent to Capy is not deleted with the report.
+每份报告会在服务器收到后的 90 天删除。如果服务器空间不足，也可能提前删除最早的 ZIP 文件。此时，你填写的文字和简短摘要会继续保留，直到 90 天期限结束。已经发送给 Capy 的摘要不会随原始报告一起删除。
 
-## How to delete a report
+## 如何删除报告
 
-While a report is being sent, **Cancel** stops it and asks the server to delete what arrived. After that, Lichii can only delete automatic reports. For the others, contact us with the report ID, which looks like LR-XXXX-XXXX. The latest ones are in **Settings → Diagnostics → Bug reports**.
+报告发送过程中，点击 **取消** 可以停止发送，并要求服务器删除已经收到的内容。发送完成后，Lichii 只能直接删除自动报告。对于其他报告，请向我们提供报告 ID 以申请删除，ID 格式类似 LR-XXXX-XXXX。最近的报告 ID 可以在 **设置 → 诊断 → 错误报告** 中找到。
 
-## Your rights
+## 你的权利
 
-Sending a report is your choice. You can ask us for a copy of your report or to delete it. You can also complain to your data protection authority. In the Netherlands, that is the Autoriteit Persoonsgegevens.
+是否发送报告由你决定。你可以向我们索取报告副本，也可以要求删除报告。你还可以向数据保护监管机构投诉。在荷兰，该机构是 Autoriteit Persoonsgegevens。
 
-## Contact
+## 联系方式
 
-Zortos: [github.com/zortos293](https://github.com/zortos293)
+Zortos：[github.com/zortos293](https://github.com/zortos293)

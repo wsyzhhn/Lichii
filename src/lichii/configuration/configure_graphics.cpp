@@ -571,13 +571,13 @@ const QString ConfigureGraphics::TranslateVSyncMode(VkPresentModeKHR mode,
                                                     Settings::RendererBackend) const {
     switch (mode) {
     case VK_PRESENT_MODE_IMMEDIATE_KHR:
-        return QStringLiteral("Immediate (%1)").arg(tr("VSync Off"));
+        return tr("Immediate (%1)").arg(tr("VSync Off"));
     case VK_PRESENT_MODE_MAILBOX_KHR:
-        return QStringLiteral("Mailbox (%1)").arg(tr("Recommended"));
+        return tr("Mailbox (%1)").arg(tr("Recommended"));
     case VK_PRESENT_MODE_FIFO_KHR:
-        return QStringLiteral("FIFO (%1)").arg(tr("VSync On"));
+        return tr("FIFO (%1)").arg(tr("VSync On"));
     case VK_PRESENT_MODE_FIFO_RELAXED_KHR:
-        return QStringLiteral("FIFO Relaxed");
+        return tr("FIFO Relaxed");
     default:
         return {};
     }

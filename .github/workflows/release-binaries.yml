@@ -26,6 +26,13 @@ on:
         description: Build for the nightly channel; with publish_release, update today's nightly pre-release or roll over on a new UTC day (nx2 only)
         type: boolean
         default: false
+      build_target:
+        description: Select which platform to build. The default is the Windows x64 PGO release binary.
+        type: choice
+        options:
+          - windows-x86_64-pgo
+          - all
+        default: windows-x86_64-pgo
   push:
     branches:
       - nx2-experimental
@@ -186,7 +193,7 @@ jobs:
       # A pgo_train run builds only the PGO entries. The runner is looked up from the platform
       # above, because an include entry for a platform the list leaves out would add it back.
       matrix:
-        platform: ${{ fromJSON(inputs.pgo_train && '["linux-x86_64-pgo","windows-x86_64-pgo"]' || '["linux-x86_64","linux-x86_64-pgo","windows-x86_64","windows-x86_64-pgo","linux-aarch64","macos-arm64"]') }}
+        platform: ${{ fromJSON(inputs.pgo_train && '["linux-x86_64-pgo","windows-x86_64-pgo"]' || (inputs.build_target == 'all' && '["linux-x86_64","linux-x86_64-pgo","windows-x86_64","windows-x86_64-pgo","linux-aarch64","macos-arm64"]' || '["windows-x86_64-pgo"]')) }}
         include:
           # Linux x86-64 PGO builds the same programs with clang against eglantine.profdata (see
           # docs/CI.md). Eden's profile (Eden-CI/PGO) comes from Switch 1 games: with it Mario
@@ -431,7 +438,7 @@ jobs:
         run: ./tools/windows/install-llvm.ps1
 
       - name: Save LLVM cache on Windows
-        if: startsWith(matrix.platform, 'windows') && github.ref == 'refs/heads/nx2' && (!matrix.pgo || inputs.pgo_train) && steps.llvm-cache.outputs.cache-hit != 'true'
+        if: startsWith(matrix.platform, 'windows') && (github.ref == 'refs/heads/nx2' || github.ref == 'refs/heads/translation/zh-cn-complete') && (!matrix.pgo || inputs.pgo_train || github.ref == 'refs/heads/translation/zh-cn-complete') && steps.llvm-cache.outputs.cache-hit != 'true'
         continue-on-error: true
         uses: actions/cache/save@v5
         with:
@@ -451,7 +458,7 @@ jobs:
           cache: false
 
       - name: Save Qt cache on Windows
-        if: startsWith(matrix.platform, 'windows') && github.ref == 'refs/heads/nx2' && (!matrix.pgo || inputs.pgo_train) && steps.qt-cache.outputs.cache-hit != 'true'
+        if: startsWith(matrix.platform, 'windows') && (github.ref == 'refs/heads/nx2' || github.ref == 'refs/heads/translation/zh-cn-complete') && (!matrix.pgo || inputs.pgo_train || github.ref == 'refs/heads/translation/zh-cn-complete') && steps.qt-cache.outputs.cache-hit != 'true'
         continue-on-error: true
         uses: actions/cache/save@v5
         with:
@@ -747,21 +754,21 @@ jobs:
             -DLICHII_SRC_COMPILE_OPTIONS=-gline-tables-only
 
       - name: Export CMake feature probes
-        if: github.ref == 'refs/heads/nx2' && steps.probe-cache.outputs.cache-hit != 'true'
+        if: (github.ref == 'refs/heads/nx2' || github.ref == 'refs/heads/translation/zh-cn-complete') && steps.probe-cache.outputs.cache-hit != 'true'
         shell: bash
         run: |
           if command -v python >/dev/null 2>&1 && python --version >/dev/null 2>&1; then py=python; else py=python3; fi
           "$py" tools/ci/cmake_probe_cache.py build/release/CMakeCache.txt "$RUNNER_TEMP/cmake-probes.cmake"
 
       - name: Save CMake feature probes
-        if: github.ref == 'refs/heads/nx2' && steps.probe-cache.outputs.cache-hit != 'true'
+        if: (github.ref == 'refs/heads/nx2' || github.ref == 'refs/heads/translation/zh-cn-complete') && steps.probe-cache.outputs.cache-hit != 'true'
         uses: actions/cache/save@v5
         with:
           path: ${{ runner.temp }}/cmake-probes.cmake
           key: ${{ steps.probe-cache.outputs.cache-primary-key }}
 
       - name: Save CPM downloads
-        if: github.ref == 'refs/heads/nx2' && (!matrix.pgo || inputs.pgo_train) && steps.cpm-cache.outputs.cache-hit != 'true'
+        if: (github.ref == 'refs/heads/nx2' || github.ref == 'refs/heads/translation/zh-cn-complete') && (!matrix.pgo || inputs.pgo_train || github.ref == 'refs/heads/translation/zh-cn-complete') && steps.cpm-cache.outputs.cache-hit != 'true'
         continue-on-error: true
         uses: actions/cache/save@v5
         with:
@@ -862,7 +869,7 @@ jobs:
 
       # An instrumented build's objects would replace the ones the next release build restores.
       - name: Save compiler objects
-        if: github.ref == 'refs/heads/nx2' && !inputs.pgo_train && !cancelled() && steps.compiler-cache.outcome == 'success'
+        if: (github.ref == 'refs/heads/nx2' || github.ref == 'refs/heads/translation/zh-cn-complete') && !inputs.pgo_train && !cancelled() && steps.compiler-cache.outcome == 'success'
         uses: actions/cache/save@v5
         with:
           path: |
