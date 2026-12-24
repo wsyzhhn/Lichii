@@ -5881,6 +5881,21 @@ Would you like to delete the old save data?</source>
         <source>Resolution: Locked to 1x so turf points and the special gauge count correctly.</source>
         <translation>分辨率：锁定为 1 倍，以确保 turf 点数和特殊槽计数正确。</translation>
     </message>
+    <message>
+        <location filename="../../src/lichii/configuration/configure_graphics.cpp" line="574"/>
+        <source>Immediate (%1)</source>
+        <translation>立即模式（%1）</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/configuration/configure_graphics.cpp" line="576"/>
+        <source>Mailbox (%1)</source>
+        <translation>邮箱模式（%1）</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/configuration/configure_graphics.cpp" line="580"/>
+        <source>FIFO Relaxed</source>
+        <translation>FIFO 宽松模式</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureGraphicsAdvanced</name>
