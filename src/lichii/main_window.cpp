@@ -9318,17 +9318,19 @@ void MainWindow::LoadTranslation() {
     const QString external_languages =
         QDir(QCoreApplication::applicationDirPath()).filePath(QStringLiteral("translations"));
     if (language.empty()) {
-        // Prefer an external translation next to the executable, then use the built-in one.
-        loaded = translator.load(QLocale(), {}, {}, external_languages + QLatin1Char('/'));
+        // Prefer the translation embedded in this executable. An older external .qm left next
+        // to a replaced executable can otherwise shadow newer strings in the embedded catalog.
+        loaded = translator.load(QLocale(), {}, {}, QStringLiteral(":/languages/"));
         if (!loaded) {
-            loaded = translator.load(QLocale(), {}, {}, QStringLiteral(":/languages/"));
+            loaded = translator.load(QLocale(), {}, {}, external_languages + QLatin1Char('/'));
         }
     } else {
         const QString locale = QString::fromStdString(language);
-        // External .qm files override built-in translations without replacing the executable.
-        loaded = translator.load(locale, external_languages + QLatin1Char('/'));
+        // The embedded catalog matches this build; use an external translation only when this
+        // build does not contain the requested locale.
+        loaded = translator.load(locale, QStringLiteral(":/languages/"));
         if (!loaded) {
-            loaded = translator.load(locale, QStringLiteral(":/languages/"));
+            loaded = translator.load(locale, external_languages + QLatin1Char('/'));
         }
     }
 
