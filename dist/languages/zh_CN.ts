@@ -6584,6 +6584,111 @@ To invert the axes, first move your joystick vertically, and then horizontally.<
         <source>Failed to save the input profile &quot;%1&quot;</source>
         <translation>保存输入配置文件 &quot;%1&quot; 失败</translation>
     </message>
+
+    <message>
+        <source>GL</source>
+        <translation>GL</translation>
+    </message>
+    <message>
+        <source>GR</source>
+        <translation>GR</translation>
+    </message>
+    <message>
+        <source>Set second binding</source>
+        <translation>设置第二个按键绑定</translation>
+    </message>
+    <message>
+        <source>Clear second binding</source>
+        <translation>清除第二个按键绑定</translation>
+    </message>
+    <message>
+        <source>Left SL</source>
+        <translation>左侧 SL</translation>
+    </message>
+    <message>
+        <source>Left SR</source>
+        <translation>左侧 SR</translation>
+    </message>
+    <message>
+        <source>Right SL</source>
+        <translation>右侧 SL</translation>
+    </message>
+    <message>
+        <source>Right SR</source>
+        <translation>右侧 SR</translation>
+    </message>
+    <message>
+        <source>D-pad up</source>
+        <translation>方向键上</translation>
+    </message>
+    <message>
+        <source>D-pad down</source>
+        <translation>方向键下</translation>
+    </message>
+    <message>
+        <source>D-pad left</source>
+        <translation>方向键左</translation>
+    </message>
+    <message>
+        <source>D-pad right</source>
+        <translation>方向键右</translation>
+    </message>
+    <message>
+        <source>%1 up</source>
+        <translation>%1 上</translation>
+    </message>
+    <message>
+        <source>%1 down</source>
+        <translation>%1 下</translation>
+    </message>
+    <message>
+        <source>%1 right</source>
+        <translation>%1 右</translation>
+    </message>
+    <message>
+        <source>Press left stick</source>
+        <translation>按下左摇杆</translation>
+    </message>
+    <message>
+        <source>Press right stick</source>
+        <translation>按下右摇杆</translation>
+    </message>
+    <message>
+        <source>L / ZL</source>
+        <translation>L / ZL</translation>
+    </message>
+    <message>
+        <source>R / ZR</source>
+        <translation>R / ZR</translation>
+    </message>
+    <message>
+        <source>ZL threshold</source>
+        <translation>ZL 触发阈值</translation>
+    </message>
+    <message>
+        <source>ZR threshold</source>
+        <translation>ZR 触发阈值</translation>
+    </message>
+    <message>
+        <source>ONLY WHEN THE GAME SUPPORTS THEM</source>
+        <translation>仅在游戏支持时使用</translation>
+    </message>
+    <message>
+        <source>Failed to create the input profile "%1"</source>
+        <translation>无法创建输入配置“%1”</translation>
+    </message>
+    <message>
+        <source>Failed to delete the input profile "%1"</source>
+        <translation>无法删除输入配置“%1”</translation>
+    </message>
+    <message>
+        <source>Failed to load the input profile "%1"</source>
+        <translation>无法加载输入配置“%1”</translation>
+    </message>
+    <message>
+        <source>Failed to save the input profile "%1"</source>
+        <translation>无法保存输入配置“%1”</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureInputProfileDialog</name>
