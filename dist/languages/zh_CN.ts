@@ -10683,7 +10683,15 @@ Please go to Configure -&gt; System -&gt; Network and make a selection.</source>
         <source>Clear search</source>
         <translation>清除搜索</translation>
     </message>
-</context>
+
+        <message>
+            <source>Search</source>
+            <translation>搜索</translation>
+        </message>
+        <message>
+            <source>Search games</source>
+            <translation>搜索游戏</translation>
+        </message></context>
 <context>
     <name>HostRoom</name>
     <message>
@@ -21590,7 +21598,31 @@ Try again without the recipe? The game still runs from the NX archive, but the o
         <source>Select a game</source>
         <translation>选择游戏</translation>
     </message>
-</context>
+
+        <message>
+            <source>Switch 2</source>
+            <translation>Switch 2</translation>
+        </message>
+        <message>
+            <source>Switch 1</source>
+            <translation>Switch 1</translation>
+        </message>
+        <message>
+            <source>Not played yet</source>
+            <translation>尚未游玩</translation>
+        </message>
+        <message>
+            <source>%1h %2m played</source>
+            <translation>已游玩 %1 小时 %2 分钟</translation>
+        </message>
+        <message>
+            <source>%1m played</source>
+            <translation>已游玩 %1 分钟</translation>
+        </message>
+        <message>
+            <source>Version %1</source>
+            <translation>版本 %1</translation>
+        </message></context>
 
 <context>
     <name>LibraryHeader</name>
