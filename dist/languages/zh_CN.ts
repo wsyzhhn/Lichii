@@ -254,6 +254,11 @@ This would ban both their forum username and their IP address.</source>
         <source>%1 - %2 (%3/%4 members) - connected</source>
         <translation>%1 - %2 (%3/%4 个成员) - 已连接</translation>
     </message>
+
+    <message>
+        <source>%1/%2 members · connected</source>
+        <translation>%1/%2 名成员 · 已连接</translation>
+    </message>
 </context>
 <context>
     <name>ConfigurationShared</name>
@@ -8979,6 +8984,11 @@ Drag points to change position, or double-click table cells to edit values.</sou
         <source>Connect</source>
         <translation>连接</translation>
     </message>
+
+    <message>
+        <source>Server address of the host</source>
+        <translation>主机的服务器地址</translation>
+    </message>
 </context>
 <context>
     <name>ErrorManager</name>
@@ -9593,6 +9603,11 @@ Please go to Configure -&gt; System -&gt; Network and make a selection.</source>
         <source>Failed to announce the room to the public lobby. In order to host a room publicly, you must have a valid Eden account configured in Emulation -&gt; Configure -&gt; Web. If you do not want to publish a room in the public lobby, then select Unlisted instead.
 Debug Message: </source>
         <translation> </translation>
+    </message>
+
+    <message>
+        <source>Visibility</source>
+        <translation>可见性</translation>
     </message>
 </context>
 <context>
@@ -18728,6 +18743,466 @@ Try again without the recipe? The game still runs from the NX archive, but the o
     <message>
         <source>Your settings from before the import are back.</source>
         <translation>已恢复导入前的设置。</translation>
+    </message>
+</context>
+
+<context>
+    <name>ModStore::Dialog</name>
+    <message>
+        <source>Close Mod Store</source>
+        <translation>关闭 Mod 商店</translation>
+    </message>
+    <message>
+        <source>Installed mods</source>
+        <translation>已安装的 Mod</translation>
+    </message>
+    <message>
+        <source>Refresh catalog</source>
+        <translation>刷新目录</translation>
+    </message>
+    <message>
+        <source>More Mod Store actions</source>
+        <translation>更多 Mod 商店操作</translation>
+    </message>
+    <message>
+        <source>Installed mods and catalog refresh</source>
+        <translation>已安装的 Mod 和目录刷新</translation>
+    </message>
+    <message>
+        <source>Search mods</source>
+        <translation>搜索 Mod</translation>
+    </message>
+    <message>
+        <source>Name, author or description</source>
+        <translation>名称、作者或描述</translation>
+    </message>
+    <message>
+        <source>Back to mod list</source>
+        <translation>返回 Mod 列表</translation>
+    </message>
+    <message>
+        <source>All types</source>
+        <translation>所有类型</translation>
+    </message>
+    <message>
+        <source>Mod category</source>
+        <translation>Mod 类别</translation>
+    </message>
+    <message>
+        <source>Sort mods</source>
+        <translation>Mod 排序方式</translation>
+    </message>
+    <message>
+        <source>Recently updated</source>
+        <translation>最近更新</translation>
+    </message>
+    <message>
+        <source>Name A–Z</source>
+        <translation>名称 A–Z</translation>
+    </message>
+    <message>
+        <source>Load more</source>
+        <translation>加载更多</translation>
+    </message>
+    <message>
+        <source>Turn mods on or off. Changes apply on the next launch.</source>
+        <translation>启用或禁用 Mod。更改将在下次启动时生效。</translation>
+    </message>
+    <message>
+        <source>Browse the Mod Store</source>
+        <translation>浏览 Mod 商店</translation>
+    </message>
+    <message>
+        <source>Installed mods are available offline.</source>
+        <translation>已安装的 Mod 可离线使用。</translation>
+    </message>
+    <message>
+        <source>Mod preview</source>
+        <translation>Mod 预览</translation>
+    </message>
+    <message>
+        <source>Target game</source>
+        <translation>目标游戏</translation>
+    </message>
+    <message>
+        <source>Game to install this mod for</source>
+        <translation>要为哪款游戏安装此 Mod</translation>
+    </message>
+    <message>
+        <source>Release or file</source>
+        <translation>版本或文件</translation>
+    </message>
+    <message>
+        <source>Uninstall</source>
+        <translation>卸载</translation>
+    </message>
+    <message>
+        <source>Not verified by the catalog</source>
+        <translation>目录尚未验证</translation>
+    </message>
+    <message>
+        <source>Show full description</source>
+        <translation>显示完整说明</translation>
+    </message>
+    <message>
+        <source>Cheats</source>
+        <translation>作弊</translation>
+    </message>
+    <message>
+        <source>Translation</source>
+        <translation>汉化</translation>
+    </message>
+    <message>
+        <source>Gameplay</source>
+        <translation>游戏玩法</translation>
+    </message>
+    <message>
+        <source>Match</source>
+        <translation>匹配</translation>
+    </message>
+    <message>
+        <source>Unverified</source>
+        <translation>未验证</translation>
+    </message>
+    <message>
+        <source>Mismatch</source>
+        <translation>不匹配</translation>
+    </message>
+    <message>
+        <source>All games</source>
+        <translation>所有游戏</translation>
+    </message>
+    <message>
+        <source>today</source>
+        <translation>今天</translation>
+    </message>
+    <message>
+        <source>yesterday</source>
+        <translation>昨天</translation>
+    </message>
+    <message>
+        <source>by %1 · %2 · updated %3</source>
+        <translation>作者：%1 · %2 · 更新于 %3</translation>
+    </message>
+    <message>
+        <source>by %1 · %2 · %3</source>
+        <translation>作者：%1 · %2 · %3</translation>
+    </message>
+    <message>
+        <source>Installed</source>
+        <translation>已安装</translation>
+    </message>
+    <message>
+        <source>Loading mods…</source>
+        <translation>正在加载 Mod…</translation>
+    </message>
+    <message>
+        <source>1 result</source>
+        <translation>1 个结果</translation>
+    </message>
+    <message>
+        <source>No matching mods. Change the game, type, or search filter.</source>
+        <translation>没有匹配的 Mod。请更改游戏、类型或搜索筛选条件。</translation>
+    </message>
+    <message>
+        <source>View details for %1</source>
+        <translation>查看 %1 的详情</translation>
+    </message>
+    <message>
+        <source>by %1</source>
+        <translation>作者：%1</translation>
+    </message>
+    <message>
+        <source>Release %1</source>
+        <translation>版本 %1</translation>
+    </message>
+    <message>
+        <source>Enable %1</source>
+        <translation>启用 %1</translation>
+    </message>
+    <message>
+        <source>Enable or disable %1</source>
+        <translation>启用或禁用 %1</translation>
+    </message>
+    <message>
+        <source>Actions for %1</source>
+        <translation>%1 的操作</translation>
+    </message>
+    <message>
+        <source>View details</source>
+        <translation>查看详情</translation>
+    </message>
+    <message>
+        <source>No installed store mods match this filter.</source>
+        <translation>没有符合此筛选条件的已安装商店 Mod。</translation>
+    </message>
+    <message>
+        <source>Installed release: %1</source>
+        <translation>已安装版本：%1</translation>
+    </message>
+    <message>
+        <source>Could not load details: %1</source>
+        <translation>无法加载详情：%1</translation>
+    </message>
+    <message>
+        <source>Preview %1</source>
+        <translation>预览 %1</translation>
+    </message>
+    <message>
+        <source>Preview %1 of %2</source>
+        <translation>预览 %1 / %2</translation>
+    </message>
+    <message>
+        <source>Loading preview…</source>
+        <translation>正在加载预览…</translation>
+    </message>
+    <message>
+        <source>Preview unavailable</source>
+        <translation>预览不可用</translation>
+    </message>
+    <message>
+        <source>%1 · %2 · %3</source>
+        <translation>%1 · %2 · %3</translation>
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation>未知</translation>
+    </message>
+    <message>
+        <source>Source</source>
+        <translation>来源</translation>
+    </message>
+    <message>
+        <source>%1 @ %2</source>
+        <translation>%1 @ %2</translation>
+    </message>
+    <message>
+        <source>License</source>
+        <translation>许可证</translation>
+    </message>
+    <message>
+        <source>Not declared</source>
+        <translation>未声明</translation>
+    </message>
+    <message>
+        <source>File</source>
+        <translation>文件</translation>
+    </message>
+    <message>
+        <source>Uploaded</source>
+        <translation>上传时间</translation>
+    </message>
+    <message>
+        <source>Patch build IDs</source>
+        <translation>补丁构建 ID</translation>
+    </message>
+    <message>
+        <source>Target game version</source>
+        <translation>目标游戏版本</translation>
+    </message>
+    <message>
+        <source>Target build ID</source>
+        <translation>目标构建 ID</translation>
+    </message>
+    <message>
+        <source>Minimum Lichii</source>
+        <translation>最低 Lichii 版本</translation>
+    </message>
+    <message>
+        <source>Main build ID prefix</source>
+        <translation>主构建 ID 前缀</translation>
+    </message>
+    <message>
+        <source>Main build ID</source>
+        <translation>主构建 ID</translation>
+    </message>
+    <message>
+        <source>Patch build ID</source>
+        <translation>补丁构建 ID</translation>
+    </message>
+    <message>
+        <source>Installed version</source>
+        <translation>已安装版本</translation>
+    </message>
+    <message>
+        <source>Installed build ID</source>
+        <translation>已安装构建 ID</translation>
+    </message>
+    <message>
+        <source>Running Lichii</source>
+        <translation>当前运行的 Lichii</translation>
+    </message>
+    <message>
+        <source>Release number unavailable</source>
+        <translation>版本号不可用</translation>
+    </message>
+    <message>
+        <source>Change mods</source>
+        <translation>更改 Mod</translation>
+    </message>
+    <message>
+        <source>Reinstall</source>
+        <translation>重新安装</translation>
+    </message>
+    <message>
+        <source>Installed and enabled</source>
+        <translation>已安装并启用</translation>
+    </message>
+    <message>
+        <source>Installed and disabled</source>
+        <translation>已安装但已禁用</translation>
+    </message>
+    <message>
+        <source>Not installed</source>
+        <translation>未安装</translation>
+    </message>
+    <message>
+        <source>Disable</source>
+        <translation>禁用</translation>
+    </message>
+    <message>
+        <source>This listing has no file the Mod Store can install.</source>
+        <translation>此条目没有可由 Mod 商店安装的文件。</translation>
+    </message>
+    <message>
+        <source>This sample is not available for installation.</source>
+        <translation>此示例不可安装。</translation>
+    </message>
+    <message>
+        <source>This listing does not target the selected game.</source>
+        <translation>此条目并非面向当前所选游戏。</translation>
+    </message>
+    <message>
+        <source>This release does not match the installed game or Lichii build.</source>
+        <translation>此版本与已安装的游戏或 Lichii 构建版本不匹配。</translation>
+    </message>
+    <message>
+        <source>Add this game to your library to install its mods.</source>
+        <translation>请先将此游戏添加到游戏库，再安装其 Mod。</translation>
+    </message>
+    <message>
+        <source>The installed game or Lichii build could not be verified.</source>
+        <translation>无法验证已安装的游戏或 Lichii 构建版本。</translation>
+    </message>
+    <message>
+        <source>Installed: %1</source>
+        <translation>已安装：%1</translation>
+    </message>
+    <message>
+        <source>This download holds several mods. You choose which to install.</source>
+        <translation>此下载包含多个 Mod。你可以选择要安装的项目。</translation>
+    </message>
+    <message>
+        <source>A different release is available.</source>
+        <translation>有其他版本可用。</translation>
+    </message>
+    <message>
+        <source>1 file</source>
+        <translation>1 个文件</translation>
+    </message>
+    <message>
+        <source>%1 files</source>
+        <translation>%1 个文件</translation>
+    </message>
+    <message>
+        <source>%1  ·  %2</source>
+        <translation>%1  ·  %2</translation>
+    </message>
+    <message>
+        <source>%1 and %2 replace the same files. Choose one of them.</source>
+        <translation>%1 和 %2 会替换相同文件。请选择其中一个。</translation>
+    </message>
+    <message>
+        <source>Compatibility unverified</source>
+        <translation>兼容性尚未验证</translation>
+    </message>
+    <message>
+        <source>Starting the download…</source>
+        <translation>正在开始下载…</translation>
+    </message>
+    <message>
+        <source>Downloading from %1…</source>
+        <translation>正在从 %1 下载…</translation>
+    </message>
+    <message>
+        <source>Retrying from %1, attempt %2 of %3…</source>
+        <translation>正在从 %1 重试，第 %2 次，共 %3 次…</translation>
+    </message>
+    <message>
+        <source>Download interrupted</source>
+        <translation>下载中断</translation>
+    </message>
+    <message>
+        <source>Retrying from another %1 server…</source>
+        <translation>正在尝试其他 %1 服务器…</translation>
+    </message>
+    <message>
+        <source>Could not download the mod: %1</source>
+        <translation>无法下载 Mod：%1</translation>
+    </message>
+    <message>
+        <source>Checking the download…</source>
+        <translation>正在检查下载内容…</translation>
+    </message>
+    <message>
+        <source>Verifying SHA-256…</source>
+        <translation>正在验证 SHA-256…</translation>
+    </message>
+    <message>
+        <source>Then checking the archive and installing the mod…</source>
+        <translation>随后将检查压缩包并安装 Mod…</translation>
+    </message>
+    <message>
+        <source>%1 of %2</source>
+        <translation>%1 / %2</translation>
+    </message>
+    <message>
+        <source>Checking and installing the patch…</source>
+        <translation>正在检查并安装补丁…</translation>
+    </message>
+    <message>
+        <source>Checking the archive and installing the mod…</source>
+        <translation>正在检查压缩包并安装 Mod…</translation>
+    </message>
+    <message>
+        <source>Installation canceled. No add-ons were changed.</source>
+        <translation>安装已取消。没有更改任何附加内容。</translation>
+    </message>
+    <message>
+        <source>Installation complete. The mod is available in Add-Ons.</source>
+        <translation>安装完成。可在“附加内容”中使用此 Mod。</translation>
+    </message>
+    <message>
+        <source>Download canceled. No add-ons were changed.</source>
+        <translation>下载已取消。没有更改任何附加内容。</translation>
+    </message>
+    <message>
+        <source>Could not save the change to this mod.</source>
+        <translation>无法保存此 Mod 的更改。</translation>
+    </message>
+    <message>
+        <source>Mod enabled.</source>
+        <translation>Mod 已启用。</translation>
+    </message>
+    <message>
+        <source>Mod disabled.</source>
+        <translation>Mod 已禁用。</translation>
+    </message>
+    <message>
+        <source>Uninstall mod</source>
+        <translation>卸载 Mod</translation>
+    </message>
+    <message>
+        <source>Uninstall %1?</source>
+        <translation>要卸载 %1 吗？</translation>
+    </message>
+    <message>
+        <source>Mod uninstalled.</source>
+        <translation>Mod 已卸载。</translation>
+    </message>
+    <message>
+        <source>Mod uninstalled, but Lichii could not clear its saved disabled state.</source>
+        <translation>Mod 已卸载，但 Lichii 无法清除保存的禁用状态。</translation>
     </message>
 </context>
 </TS>
