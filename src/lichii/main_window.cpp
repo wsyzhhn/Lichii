@@ -134,6 +134,7 @@
 #include <QActionGroup>
 #include <QCheckBox>
 #include <QClipboard>
+#include <QCoreApplication>
 #include <QComboBox>
 #include <QDate>
 #include <QDesktopServices>
@@ -9521,31 +9522,34 @@ void MainWindow::UpdateUITheme() {
 
 void MainWindow::LoadTranslation() {
     bool loaded;
+    const QString external_dir =
+        QCoreApplication::applicationDirPath() + QStringLiteral("/languages/");
 
     const std::string language = UISettings::values.language.GetValue();
     if (language.empty()) {
-        // If the selected language is empty, use system locale
-        loaded = translator.load(QLocale(), {}, {}, QStringLiteral(":/languages/"));
+        // If the selected language is empty, prefer an external pack, then the embedded one.
+        loaded = translator.load(QLocale(), {}, {}, external_dir);
+        if (!loaded) {
+            loaded = translator.load(QLocale(), {}, {}, QStringLiteral(":/languages/"));
+        }
     } else {
-        // Otherwise load from the specified file
-        loaded = translator.load(QString::fromStdString(language), QStringLiteral(":/languages/"));
+        // External language packs take priority over translations embedded in the build.
+        const QString locale = QString::fromStdString(language);
+        loaded = translator.load(locale, external_dir);
+        if (!loaded) {
+            loaded = translator.load(locale, QStringLiteral(":/languages/"));
+        }
     }
 
     if (loaded) {
         qApp->installTranslator(&translator);
-        // Qt's own texts (standard buttons, the macOS application menu), from the qtbase .qm the
-        // build embeds, in the language of the file the app translation actually loaded. With
-        // <System>, walking the system's languages again could land on another one.
+        // Keep Qt's own texts in the language of the translation file that actually loaded.
         const QString qt_name = QtBaseTranslation::NameFor(translator.filePath());
         if (!qt_name.isEmpty() && qt_translator.load(qt_name, QStringLiteral(":/qt_languages/"))) {
             qApp->installTranslator(&qt_translator);
         }
     } else if (!language.empty() && language != "en") {
-        // A language this build has no translation for shows English, but the setting is kept
-        // (the language list marks it as missing), so a build that has the translation shows it
-        // again. Likewise <System> stays when the system's language has no translation. English
-        // works without its file (en.qm only holds plurals, and builds without translations lack
-        // it), so it gets no warning.
+        // Keep the selected language if neither external nor embedded translation is available.
         LOG_WARNING(Frontend, "No UI translation for \"{}\" in this build, showing English",
                     language);
     }
