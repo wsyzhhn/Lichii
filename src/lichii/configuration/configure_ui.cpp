@@ -326,11 +326,30 @@ void ConfigureUi::RetranslateUI() {
 
 void ConfigureUi::InitializeLanguageComboBox() {
     ui->language_combobox->addItem(tr("<System>"), QString{});
-    const QStringList locales = BuiltInLanguages();
+    QStringList locales = BuiltInLanguages();
+
+    // Also expose .qm packs placed beside the executable in <app>/languages/.
+    const QString external_dir =
+        QCoreApplication::applicationDirPath() + QStringLiteral("/languages");
+    QDirIterator it(external_dir, QDir::Files);
+    while (it.hasNext()) {
+        it.next();
+        QString locale = it.fileName();
+        if (!locale.endsWith(QStringLiteral(".qm"), Qt::CaseInsensitive)) {
+            continue;
+        }
+        locale.chop(3);
+        if (!locale.isEmpty() && !locales.contains(locale)) {
+            locales.append(locale);
+        }
+    }
+
     // By its own name, as the others are (Qt's native name for "en" is "American English").
     ui->language_combobox->addItem(QStringLiteral("English"), QStringLiteral("en"));
     for (const QString& locale : locales) {
-        ui->language_combobox->addItem(LanguageName(locale, locales), locale);
+        if (locale != QStringLiteral("en")) {
+            ui->language_combobox->addItem(LanguageName(locale, locales), locale);
+        }
     }
 
     // Unlike other configuration changes, interface language changes need to be reflected on the
